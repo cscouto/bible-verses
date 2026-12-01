@@ -59,6 +59,7 @@ My Bible Verses is rebuilt from the first page.
 
 • The daily notification is fixed, and it now shows the verse itself
 • You choose the time of the notification
+• A widget shows the verse of the day on your home screen
 • A new design: a printed page, a ribbon for today and pages that turn
 • Six translations in English, Portuguese and Spanish
 • Mark verses and find them in one list
@@ -118,6 +119,7 @@ O app foi refeito desde a primeira página.
 
 • A notificação diária foi corrigida e agora traz o próprio versículo
 • Você escolhe o horário da notificação
+• Um widget mostra o versículo do dia na tela inicial
 • Novo visual: uma página impressa, uma fita para o dia de hoje e páginas que viram
 • Seis traduções em português, inglês e espanhol
 • Marque versículos e encontre todos em uma lista
@@ -179,6 +181,7 @@ La app se rehízo desde la primera página.
 
 • La notificación diaria está corregida y ahora trae el versículo
 • Tú eliges la hora de la notificación
+• Un widget muestra el versículo del día en la pantalla de inicio
 • Nuevo diseño: una página impresa, una cinta para el día de hoy y páginas que se pasan
 • Seis traducciones en español, inglés y portugués
 • Marca versículos y encuéntralos en una lista
