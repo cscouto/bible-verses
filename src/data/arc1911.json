@@ -1,0 +1,3423 @@
+{
+ "id": "arc1911",
+ "name": "Almeida Revista e Corrigida (Lisbon, 1911)",
+ "language": "Portuguese",
+ "verses": [
+  {
+   "ref": "2TI.1.7",
+   "book": "2 Timóteo",
+   "chapter": 1,
+   "verses": "7",
+   "text": "Porque Deus não nos deu o espirito de temor, mas de fortaleza, e de amor, e de moderação."
+  },
+  {
+   "ref": "PSA.37.5",
+   "book": "Salmos",
+   "chapter": 37,
+   "verses": "5",
+   "text": "Entrega o teu caminho ao Senhor; confia n’elle, e elle o fará."
+  },
+  {
+   "ref": "ECC.4.9-10",
+   "book": "Eclesiastes",
+   "chapter": 4,
+   "verses": "9-10",
+   "text": "Melhores são dois do que um, porque teem melhor paga do seu trabalho. Porque se vierem a cair, um levanta ao seu companheiro: mas ai do que estiver só; pois, caindo, não haverá outro que o levante."
+  },
+  {
+   "ref": "MAT.6.34",
+   "book": "Mateus",
+   "chapter": 6,
+   "verses": "34",
+   "text": "Não vos inquieteis pois pelo dia d’ámanhã, porque o dia d’ámanhã cuidará de si mesmo. Basta a cada dia o seu mal."
+  },
+  {
+   "ref": "JOL.2.13",
+   "book": "Joel",
+   "chapter": 2,
+   "verses": "13",
+   "text": "E rasgae o vosso coração, e não os vossos vestidos, e convertei-vos ao Senhor vosso Deus; porque elle é misericordioso, e é clemente, e tardio em irar-se, e grande em beneficencia, e se arrepende do mal."
+  },
+  {
+   "ref": "MAT.18.20",
+   "book": "Mateus",
+   "chapter": 18,
+   "verses": "20",
+   "text": "Porque onde estiverem dois ou tres reunidos em meu nome, ahi estou eu no meio d’elles."
+  },
+  {
+   "ref": "COL.4.6",
+   "book": "Colossenses",
+   "chapter": 4,
+   "verses": "6",
+   "text": "A vossa palavra seja sempre agradavel, adubada com sal, para que saibaes como vos convém responder a cada um."
+  },
+  {
+   "ref": "PSA.118.24",
+   "book": "Salmos",
+   "chapter": 118,
+   "verses": "24",
+   "text": "Este é o dia que fez o Senhor: regozijemo-nos, e alegremo-nos n’elle."
+  },
+  {
+   "ref": "JHN.16.33",
+   "book": "João",
+   "chapter": 16,
+   "verses": "33",
+   "text": "Tenho-vos dito estas coisas, para que em mim tenhaes paz; no mundo tereis afflicção, mas tende bom animo, eu venci o mundo."
+  },
+  {
+   "ref": "PSA.42.1-2",
+   "book": "Salmos",
+   "chapter": 42,
+   "verses": "1-2",
+   "text": "Assim como o cervo brama pelas correntes das aguas, assim brama a minha alma por ti, ó Deus! A minha alma tem sêde de Deus, do Deus vivo: quando entrarei e me apresentarei ante a face de Deus?"
+  },
+  {
+   "ref": "1PE.2.9",
+   "book": "1 Pedro",
+   "chapter": 2,
+   "verses": "9",
+   "text": "Mas vós sois a geração eleita, o sacerdocio real, a nação sancta, o povo adquirido, para que annuncieis as virtudes d’aquelle que vos chamou das trevas para a sua maravilhosa luz."
+  },
+  {
+   "ref": "ISA.65.24",
+   "book": "Isaías",
+   "chapter": 65,
+   "verses": "24",
+   "text": "E será que antes que clamem eu responderei: estando elles ainda fallando, eu os ouvirei."
+  },
+  {
+   "ref": "ZEP.3.17",
+   "book": "Sofonias",
+   "chapter": 3,
+   "verses": "17",
+   "text": "O Senhor teu Deus está no meio de ti, poderoso te salvará; elle se deleitará em ti com alegria; calar-se-ha por seu amor, regozijar-se-ha em ti com jubilo."
+  },
+  {
+   "ref": "PSA.121.7-8",
+   "book": "Salmos",
+   "chapter": 121,
+   "verses": "7-8",
+   "text": "O Senhor te guardará de todo o mal: guardará a tua alma. O Senhor guardará a tua entrada e a tua saida, desde agora e para sempre."
+  },
+  {
+   "ref": "MAT.6.19-21",
+   "book": "Mateus",
+   "chapter": 6,
+   "verses": "19-21",
+   "text": "Não ajunteis thesouros na terra, onde a traça e a ferrugem tudo consomem, e onde os ladrões minam e roubam; Mas ajuntae thesouros no céu, onde nem a traça nem a ferrugem corrompe, e onde os ladrões não minam nem roubam. Porque onde estiver o vosso thesouro, ahi estará tambem o vosso coração."
+  },
+  {
+   "ref": "COL.3.14",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "14",
+   "text": "E, sobre tudo isto, revesti-vos de caridade, que é o vinculo da perfeição."
+  },
+  {
+   "ref": "ISA.41.10",
+   "book": "Isaías",
+   "chapter": 41,
+   "verses": "10",
+   "text": "Não temas, porque eu estou comtigo; não te assombres, porque eu sou teu Deus: eu te esforço, e te ajudo, e te sustento com a dextra da minha justiça."
+  },
+  {
+   "ref": "2TI.4.7-8",
+   "book": "2 Timóteo",
+   "chapter": 4,
+   "verses": "7-8",
+   "text": "Combati o bom combate, acabei a carreira, guardei a fé. Pelo demais, a corôa da justiça está-me guardada, a qual o Senhor, justo juiz, me dará n’aquelle dia; e não sómente a mim, mas tambem a todos os que amarem a sua vinda."
+  },
+  {
+   "ref": "COL.3.1-2",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "1-2",
+   "text": "Portanto, se já resuscitastes com Christo, buscae as coisas que são de cima, onde Christo está assentado á dextra de Deus. Pensae nas coisas que são de cima, e não nas que são da terra."
+  },
+  {
+   "ref": "JER.17.7-8",
+   "book": "Jeremias",
+   "chapter": 17,
+   "verses": "7-8",
+   "text": "Porém bemdito o varão que confia no Senhor, e cuja confiança é o Senhor. Porque será como a arvore plantada junto ás aguas, que estende as suas raizes para o ribeiro, e não sente quando vem o calor, e a sua folha fica verde, e no anno de sequidão não se afadiga, nem deixa de dar fructo."
+  },
+  {
+   "ref": "PSA.119.105",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "105",
+   "text": "A tua palavra é uma lampada para os meus pés e uma luz para o meu caminho."
+  },
+  {
+   "ref": "ACT.20.24",
+   "book": "Atos",
+   "chapter": 20,
+   "verses": "24",
+   "text": "Mas de nenhuma coisa faço caso, e nem a minha vida tenho por preciosa, comtanto que cumpra com alegria a minha carreira, e o ministerio que recebi do Senhor Jesus, para dar testemunho do evangelho da graça de Deus."
+  },
+  {
+   "ref": "TIT.2.11-12",
+   "book": "Tito",
+   "chapter": 2,
+   "verses": "11-12",
+   "text": "Porque a graça de Deus se ha manifestado, trazendo salvação a todos os homens, Ensinando-nos que, renunciando á impiedade e ás concupiscencias mundanas, vivamos n’este presente seculo sobria, e justa, e piamente."
+  },
+  {
+   "ref": "1JN.3.16",
+   "book": "1 João",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Conhecemos a caridade n’isto, que elle deu a sua vida por nós, e nós devemos dar a vida pelos irmãos."
+  },
+  {
+   "ref": "1JN.1.7",
+   "book": "1 João",
+   "chapter": 1,
+   "verses": "7",
+   "text": "Porém, se andarmos na luz, como elle na luz está, temos communhão uns com os outros, e o sangue de Jesus Christo, seu Filho, nos purifica de todo o peccado."
+  },
+  {
+   "ref": "ROM.15.13",
+   "book": "Romanos",
+   "chapter": 15,
+   "verses": "13",
+   "text": "Ora o Deus de esperança vos encha de todo o gozo e paz na fé, para que abundeis em esperança pela virtude do Espirito Sancto."
+  },
+  {
+   "ref": "GAL.2.20",
+   "book": "Gálatas",
+   "chapter": 2,
+   "verses": "20",
+   "text": "Já estou crucificado com Christo; e vivo, não mais eu, mas Christo vive em mim; e a vida que agora vivo na carne vivo a na fé do Filho de Deus, o qual me amou, e se entregou a si mesmo por mim."
+  },
+  {
+   "ref": "2CO.5.21",
+   "book": "2 Coríntios",
+   "chapter": 5,
+   "verses": "21",
+   "text": "Áquelle que não conheceu peccado, fel-o peccado por nós; para que n’elle fossemos feitos justiça de Deus."
+  },
+  {
+   "ref": "ISA.53.5",
+   "book": "Isaías",
+   "chapter": 53,
+   "verses": "5",
+   "text": "Porém elle foi ferido pelas nossas transgressões, e moido pelas nossas iniquidades: o castigo que nos traz a paz estava sobre elle, e pelas suas pisaduras fomos sarados."
+  },
+  {
+   "ref": "PSA.119.18",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "18",
+   "text": "Abre tu os meus olhos, para que veja as maravilhas da tua lei."
+  },
+  {
+   "ref": "1TI.2.5",
+   "book": "1 Timóteo",
+   "chapter": 2,
+   "verses": "5",
+   "text": "Porque ha um só Deus, e um só Mediador entre Deus e os homens, Jesus Christo homem."
+  },
+  {
+   "ref": "PSA.119.165",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "165",
+   "text": "Muita paz teem os que amam a tua lei, e para elles não ha tropeço."
+  },
+  {
+   "ref": "PSA.16.11",
+   "book": "Salmos",
+   "chapter": 16,
+   "verses": "11",
+   "text": "Far-me-has ver a vereda da vida; na tua presença ha fartura de alegrias; á tua mão direita ha delicias perpetuamente."
+  },
+  {
+   "ref": "COL.3.23-24",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "23-24",
+   "text": "E, tudo quanto fizerdes, fazei-o do coração, como ao Senhor, e não aos homens: Sabendo que recebereis do Senhor o galardão da herança, porque a Christo, o Senhor, servis."
+  },
+  {
+   "ref": "HAB.3.19",
+   "book": "Habacuque",
+   "chapter": 3,
+   "verses": "19",
+   "text": "JEHOVAH, o Senhor, é minha força, e fará os meus pés como os das cervas, e me fará andar sobre as minhas alturas. Para o cantor-mór sobre os meus instrumentos de musica."
+  },
+  {
+   "ref": "ROM.8.37",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "37",
+   "text": "Mas em todas estas coisas somos mais do que vencedores, por aquelle que nos amou."
+  },
+  {
+   "ref": "PSA.111.10",
+   "book": "Salmos",
+   "chapter": 111,
+   "verses": "10",
+   "text": "O temor do Senhor é o principio da sabedoria: bom entendimento teem todos os que cumprem os seus mandamentos: o seu louvor permanece para sempre."
+  },
+  {
+   "ref": "MRK.16.15",
+   "book": "Marcos",
+   "chapter": 16,
+   "verses": "15",
+   "text": "E disse-lhes: Ide por todo o mundo, prégae o evangelho a toda a creatura."
+  },
+  {
+   "ref": "PRO.16.3",
+   "book": "Provérbios",
+   "chapter": 16,
+   "verses": "3",
+   "text": "Confia do Senhor as tuas obras, e teus pensamentos serão estabelecidos."
+  },
+  {
+   "ref": "ISA.55.6",
+   "book": "Isaías",
+   "chapter": 55,
+   "verses": "6",
+   "text": "Buscae ao Senhor emquanto se pode achar, invocae-o emquanto está perto."
+  },
+  {
+   "ref": "PSA.143.8",
+   "book": "Salmos",
+   "chapter": 143,
+   "verses": "8",
+   "text": "Faze-me ouvir a tua benignidade pela manhã, pois em ti confio; faze-me saber o caminho que devo seguir, porque a ti levanto a minha alma."
+  },
+  {
+   "ref": "JHN.15.12-13",
+   "book": "João",
+   "chapter": 15,
+   "verses": "12-13",
+   "text": "O meu mandamento é este: Que vos ameis uns aos outros, assim como eu vos amei. Ninguem tem maior amor do que este: de dar alguem a sua vida pelos seus amigos."
+  },
+  {
+   "ref": "1PE.1.3",
+   "book": "1 Pedro",
+   "chapter": 1,
+   "verses": "3",
+   "text": "Bemdito seja o Deus e Pae de nosso Senhor Jesus Christo, que, segundo a sua grande misericordia, nos gerou de novo para uma viva esperança, pela resurreição de Jesus Christo d’entre os mortos."
+  },
+  {
+   "ref": "2CO.12.9",
+   "book": "2 Coríntios",
+   "chapter": 12,
+   "verses": "9",
+   "text": "E disse-me: A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza. De boa vontade pois me gloriarei nas minhas fraquezas, para que em mim habite o poder de Christo."
+  },
+  {
+   "ref": "PSA.147.3",
+   "book": "Salmos",
+   "chapter": 147,
+   "verses": "3",
+   "text": "Sara os quebrantados de coração, e lhes ata as suas feridas."
+  },
+  {
+   "ref": "LUK.12.32",
+   "book": "Lucas",
+   "chapter": 12,
+   "verses": "32",
+   "text": "Não temas, ó pequeno rebanho, porque a vosso Pae agradou dar-vos o reino."
+  },
+  {
+   "ref": "DAN.2.20-21",
+   "book": "Daniel",
+   "chapter": 2,
+   "verses": "20-21",
+   "text": "Fallou Daniel, e disse: Seja bemdito o nome de Deus desde o seculo até ao seculo, porque d’elle é a sabedoria e a força; E elle muda os tempos e as horas; elle remove os reis e estabelece os reis: elle dá sabedoria aos sabios e sciencia aos entendidos."
+  },
+  {
+   "ref": "MAT.7.7-8",
+   "book": "Mateus",
+   "chapter": 7,
+   "verses": "7-8",
+   "text": "Pedi, e dar-se-vos-ha; buscae, e encontrareis; batei, e abrir-se-vos-ha. Porque, aquelle que pede, recebe; e, o que busca, encontra; e, ao que bate, se abre."
+  },
+  {
+   "ref": "MIC.6.8",
+   "book": "Miquéias",
+   "chapter": 6,
+   "verses": "8",
+   "text": "Elle te declarou, ó homem, o que é bom; e que é o que o Senhor pede de ti, senão que pratiques a justiça, e ames a beneficencia, e andes humildemente com o teu Deus?"
+  },
+  {
+   "ref": "JHN.8.36",
+   "book": "João",
+   "chapter": 8,
+   "verses": "36",
+   "text": "Se pois o Filho vos libertar, verdadeiramente sereis livres."
+  },
+  {
+   "ref": "MRK.10.27",
+   "book": "Marcos",
+   "chapter": 10,
+   "verses": "27",
+   "text": "Jesus, porém, olhando para elles, disse: Para os homens é impossivel, mas não para Deus, porque para Deus todas as coisas são possiveis."
+  },
+  {
+   "ref": "ROM.12.21",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "21",
+   "text": "Não te deixes vencer do mal, mas vence o mal com o bem."
+  },
+  {
+   "ref": "2CO.1.3-4",
+   "book": "2 Coríntios",
+   "chapter": 1,
+   "verses": "3-4",
+   "text": "Bemdito seja o Deus e Pae de nosso Senhor Jesus Christo, o Pae das misericordias e o Deus de toda a consolação; Que nos consola em toda a nossa tribulação, para que tambem possamos consolar os que estiverem em alguma tribulação, com a consolação com que nós mesmos somos consolados de Deus."
+  },
+  {
+   "ref": "1JN.4.19",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "19",
+   "text": "Nós o amamos a elle porque elle nos amou primeiro."
+  },
+  {
+   "ref": "EPH.6.10-11",
+   "book": "Efésios",
+   "chapter": 6,
+   "verses": "10-11",
+   "text": "No demais, irmãos meus, fortalecei-vos no Senhor e na força do seu poder. Revesti-vos de toda a armadura de Deus, para que possaes estar firmes contra as astutas ciladas do diabo."
+  },
+  {
+   "ref": "MAL.3.6",
+   "book": "Malaquias",
+   "chapter": 3,
+   "verses": "6",
+   "text": "Porque eu, o Senhor, não mudo; por isso vós, ó filhos de Jacob, não sois consumidos."
+  },
+  {
+   "ref": "PSA.121.1-2",
+   "book": "Salmos",
+   "chapter": 121,
+   "verses": "1-2",
+   "text": "Levantarei os meus olhos para os montes, de onde vem a minha salvação. O meu soccorro vem do Senhor, que fez o céu e a terra."
+  },
+  {
+   "ref": "PHP.4.19",
+   "book": "Filipenses",
+   "chapter": 4,
+   "verses": "19",
+   "text": "Porém o meu Deus, segundo as suas riquezas, supprirá todas as vossas necessidades em gloria, por Christo Jesus."
+  },
+  {
+   "ref": "1CH.16.34",
+   "book": "1 Crônicas",
+   "chapter": 16,
+   "verses": "34",
+   "text": "Louvae ao Senhor, porque é bom; pois a sua benignidade dura perpetuamente."
+  },
+  {
+   "ref": "ISA.25.1",
+   "book": "Isaías",
+   "chapter": 25,
+   "verses": "1",
+   "text": "Ó Senhor, tu és o meu Deus; exaltar-te-hei a ti, e louvarei o teu nome, porque fizeste maravilhas: os teus conselhos antigos são verdade e firmeza."
+  },
+  {
+   "ref": "MAT.5.9",
+   "book": "Mateus",
+   "chapter": 5,
+   "verses": "9",
+   "text": "Bemaventurados os pacificadores, porque elles serão chamados filhos de Deus."
+  },
+  {
+   "ref": "GAL.5.1",
+   "book": "Gálatas",
+   "chapter": 5,
+   "verses": "1",
+   "text": "Estae pois firmes na liberdade com que Christo nos libertou, e não torneis a metter-vos debaixo do jugo da servidão."
+  },
+  {
+   "ref": "ISA.54.10",
+   "book": "Isaías",
+   "chapter": 54,
+   "verses": "10",
+   "text": "Porque os montes se desviarão, e os outeiros tremerão; porém a minha benignidade se não desviará de ti, e o concerto da minha paz se não mudará, diz o Senhor, que se compadece de ti."
+  },
+  {
+   "ref": "2CH.16.9",
+   "book": "2 Crônicas",
+   "chapter": 16,
+   "verses": "9",
+   "text": "Porque, quanto ao Senhor, seus olhos passam por toda a terra, para mostrar-se forte para com aquelles cujo coração é perfeito para com elle; n’isto pois fizeste loucamente porque desde agora haverá guerras contra ti."
+  },
+  {
+   "ref": "PSA.71.5",
+   "book": "Salmos",
+   "chapter": 71,
+   "verses": "5",
+   "text": "Pois tu és a minha esperança, Senhor Deus; tu és a minha confiança desde a minha mocidade."
+  },
+  {
+   "ref": "PHP.2.14-15",
+   "book": "Filipenses",
+   "chapter": 2,
+   "verses": "14-15",
+   "text": "Fazei todas as coisas sem murmurações nem contendas; Para que sejaes irreprehensiveis e sinceros, filhos de Deus, inculpaveis no meio d’uma geração corrompida e perversa, no meio da qual resplandeceis como luminares no mundo."
+  },
+  {
+   "ref": "PSA.29.11",
+   "book": "Salmos",
+   "chapter": 29,
+   "verses": "11",
+   "text": "O Senhor dará força ao seu povo; o Senhor abençoará o seu povo com paz."
+  },
+  {
+   "ref": "NAM.1.7",
+   "book": "Naum",
+   "chapter": 1,
+   "verses": "7",
+   "text": "O Senhor é bom, elle serve de fortaleza no dia da angustia, e conhece aos que confiam n’elle."
+  },
+  {
+   "ref": "PHP.1.6",
+   "book": "Filipenses",
+   "chapter": 1,
+   "verses": "6",
+   "text": "Tendo por certo isto mesmo, que aquelle que em vós começou a boa obra, a aperfeiçoará até ao dia de Jesus Christo."
+  },
+  {
+   "ref": "JHN.15.4",
+   "book": "João",
+   "chapter": 15,
+   "verses": "4",
+   "text": "Estae em mim, e eu em vós: como a vara de si mesma não pode dar fructo, se não estiver na videira, assim nem vós, se não estiverdes em mim."
+  },
+  {
+   "ref": "MAT.5.8",
+   "book": "Mateus",
+   "chapter": 5,
+   "verses": "8",
+   "text": "Bemaventurados os limpos de coração, porque elles verão a Deus."
+  },
+  {
+   "ref": "MAT.25.40",
+   "book": "Mateus",
+   "chapter": 25,
+   "verses": "40",
+   "text": "E, respondendo o Rei, lhes dirá: Em verdade vos digo que, quando o fizestes a um d’estes meus pequeninos irmãos, a mim o fizestes."
+  },
+  {
+   "ref": "PSA.100.4-5",
+   "book": "Salmos",
+   "chapter": 100,
+   "verses": "4-5",
+   "text": "Entrae pelas portas d’elle com louvor, e em seus atrios com hymno: louvae-o, e bemdizei o seu nome. Porque o Senhor é bom, e eterna a sua misericordia; e a sua verdade dura de geração em geração."
+  },
+  {
+   "ref": "PSA.34.4",
+   "book": "Salmos",
+   "chapter": 34,
+   "verses": "4",
+   "text": "Busquei ao Senhor, e elle me respondeu: livrou-me de todos os meus temores."
+  },
+  {
+   "ref": "DEU.6.4-5",
+   "book": "Deuteronômio",
+   "chapter": 6,
+   "verses": "4-5",
+   "text": "Ouve, Israel, o Senhor nosso Deus é o unico Senhor. Amarás pois o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu poder."
+  },
+  {
+   "ref": "PSA.33.20-22",
+   "book": "Salmos",
+   "chapter": 33,
+   "verses": "20-22",
+   "text": "A nossa alma espera no Senhor: elle é o nosso auxilio e o nosso escudo. Pois n’elle se alegra o nosso coração; porquanto temos confiado no seu sancto nome. Seja a tua misericordia, Senhor, sobre nós, como em ti esperamos."
+  },
+  {
+   "ref": "JHN.20.29",
+   "book": "João",
+   "chapter": 20,
+   "verses": "29",
+   "text": "Disse-lhe Jesus: Porque me viste, Thomé, creste; bemaventurados os que não viram, e creram."
+  },
+  {
+   "ref": "PSA.90.12",
+   "book": "Salmos",
+   "chapter": 90,
+   "verses": "12",
+   "text": "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sabios."
+  },
+  {
+   "ref": "ROM.6.23",
+   "book": "Romanos",
+   "chapter": 6,
+   "verses": "23",
+   "text": "Porque o salario do peccado é a morte, mas o dom gratuito de Deus é a vida eterna, por Christo Jesus nosso Senhor."
+  },
+  {
+   "ref": "HEB.13.6",
+   "book": "Hebreus",
+   "chapter": 13,
+   "verses": "6",
+   "text": "De maneira que com confiança ousemos dizer: O Senhor é o meu ajudador, e não temerei o que o homem me possa fazer."
+  },
+  {
+   "ref": "PRO.3.24",
+   "book": "Provérbios",
+   "chapter": 3,
+   "verses": "24",
+   "text": "Quando te deitares, não temerás: mas te deitarás e o teu somno será suave."
+  },
+  {
+   "ref": "PRO.21.21",
+   "book": "Provérbios",
+   "chapter": 21,
+   "verses": "21",
+   "text": "O que segue a justiça e a beneficencia achará a vida, a justiça e a honra."
+  },
+  {
+   "ref": "PSA.118.14",
+   "book": "Salmos",
+   "chapter": 118,
+   "verses": "14",
+   "text": "O Senhor é a minha força e o meu cantico; e se fez a minha salvação."
+  },
+  {
+   "ref": "HEB.12.1-2",
+   "book": "Hebreus",
+   "chapter": 12,
+   "verses": "1-2",
+   "text": "Portanto nós tambem, pois que estamos rodeados de uma tão grande nuvem de testemunhas, deixemos toda a carga, e o peccado que tão commodamente nos rodeia, e corramos com paciencia a carreira que nos está proposta: Olhando para Jesus, auctor e consummador da fé, o qual pelo gozo que lhe estava proposto supportou a cruz, desprezando a affronta, e assentou-se á dextra do throno de Deus."
+  },
+  {
+   "ref": "PSA.127.1",
+   "book": "Salmos",
+   "chapter": 127,
+   "verses": "1",
+   "text": "Se o Senhor não edificar a casa, em vão trabalham os que edificam: se o Senhor não guardar a cidade, em vão vigia a sentinella."
+  },
+  {
+   "ref": "ISA.26.4",
+   "book": "Isaías",
+   "chapter": 26,
+   "verses": "4",
+   "text": "Confiae no Senhor perpetuamente; porque em Deus Senhor ha uma rocha eterna."
+  },
+  {
+   "ref": "MAT.7.24",
+   "book": "Mateus",
+   "chapter": 7,
+   "verses": "24",
+   "text": "Todo aquelle, pois, que escuta estas minhas palavras e as pratica, assimilhal-o-hei ao homem prudente, que edificou a sua casa sobre a rocha."
+  },
+  {
+   "ref": "PRO.30.5",
+   "book": "Provérbios",
+   "chapter": 30,
+   "verses": "5",
+   "text": "Toda a palavra de Deus é pura; escudo é para os que confiam n’elle."
+  },
+  {
+   "ref": "JHN.15.5",
+   "book": "João",
+   "chapter": 15,
+   "verses": "5",
+   "text": "Eu sou a videira, vós as varas: quem está em mim, e eu n’elle, esse dá muito fructo; porque sem mim nada podeis fazer."
+  },
+  {
+   "ref": "2PE.1.3",
+   "book": "2 Pedro",
+   "chapter": 1,
+   "verses": "3",
+   "text": "Como o seu divino poder nos deu tudo o que diz respeito á vida e piedade, pelo conhecimento d’aquelle que nos chamou por sua gloria e virtude."
+  },
+  {
+   "ref": "MRK.10.45",
+   "book": "Marcos",
+   "chapter": 10,
+   "verses": "45",
+   "text": "Porque o Filho do homem tambem não veiu para ser servido, mas para servir e dar a sua vida em resgate por muitos."
+  },
+  {
+   "ref": "LUK.12.34",
+   "book": "Lucas",
+   "chapter": 12,
+   "verses": "34",
+   "text": "Porque, onde estiver o vosso thesouro, ali estará tambem o vosso coração."
+  },
+  {
+   "ref": "ROM.13.10",
+   "book": "Romanos",
+   "chapter": 13,
+   "verses": "10",
+   "text": "O amor não faz mal ao proximo. De sorte que o cumprimento da lei é o amor."
+  },
+  {
+   "ref": "PSA.107.8-9",
+   "book": "Salmos",
+   "chapter": 107,
+   "verses": "8-9",
+   "text": "Louvem ao Senhor pela sua bondade, e pelas suas maravilhas para com os filhos dos homens. Pois fartou a alma sedenta, e encheu de bondade a alma faminta."
+  },
+  {
+   "ref": "PSA.40.1-2",
+   "book": "Salmos",
+   "chapter": 40,
+   "verses": "1-2",
+   "text": "Esperei com paciencia ao Senhor, e elle se inclinou para mim, e ouviu o meu clamor. Tirou-me d’um lago horrivel, d’um charco de lodo, poz os meus pés sobre uma rocha, firmou os meus passos."
+  },
+  {
+   "ref": "PRO.18.10",
+   "book": "Provérbios",
+   "chapter": 18,
+   "verses": "10",
+   "text": "Torre forte é o nome do Senhor; a elle correrá o justo, e estará em alto retiro."
+  },
+  {
+   "ref": "ISA.9.6",
+   "book": "Isaías",
+   "chapter": 9,
+   "verses": "6",
+   "text": "Porque um menino nos nasceu, um filho se nos deu, e o principado está sobre os seus hombros, e o seu nome se chama Maravilhoso, Conselheiro, Deus forte, Pae da eternidade, Principe da paz."
+  },
+  {
+   "ref": "2CO.9.6",
+   "book": "2 Coríntios",
+   "chapter": 9,
+   "verses": "6",
+   "text": "E digo isto: Que o que semeia pouco, pouco tambem ceifará; e o que semeia em abundancia, em abundancia tambem ceifará."
+  },
+  {
+   "ref": "PRO.16.9",
+   "book": "Provérbios",
+   "chapter": 16,
+   "verses": "9",
+   "text": "O coração do homem considera o seu caminho, mas o Senhor lhe dirige os passos."
+  },
+  {
+   "ref": "EPH.4.32",
+   "book": "Efésios",
+   "chapter": 4,
+   "verses": "32",
+   "text": "Antes sêde uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como tambem Deus vos perdoou em Christo."
+  },
+  {
+   "ref": "ISA.40.28-29",
+   "book": "Isaías",
+   "chapter": 40,
+   "verses": "28-29",
+   "text": "Porventura não sabes, porventura não ouviste que o eterno Deus, o Senhor, o Creador dos fins da terra, nem se cança nem se fatiga? não ha esquadrinhação do seu entendimento. Dá esforço ao cançado, e multiplica as forças ao que não tem nenhum vigor."
+  },
+  {
+   "ref": "1CO.10.31",
+   "book": "1 Coríntios",
+   "chapter": 10,
+   "verses": "31",
+   "text": "De sorte que, quer comaes quer bebaes, ou façaes outra qualquer coisa, fazei tudo para gloria de Deus."
+  },
+  {
+   "ref": "LAM.3.22-23",
+   "book": "Lamentações",
+   "chapter": 3,
+   "verses": "22-23",
+   "text": "As misericordias do Senhor são a causa de não sermos consumidos; porque as suas misericordias não teem fim. Novas são cada manhã; grande é a tua fidelidade."
+  },
+  {
+   "ref": "2CO.9.7",
+   "book": "2 Coríntios",
+   "chapter": 9,
+   "verses": "7",
+   "text": "Cada um contribua segundo propoz no seu coração; não com tristeza, ou por necessidade; porque Deus ama ao que dá com alegria."
+  },
+  {
+   "ref": "ISA.30.21",
+   "book": "Isaías",
+   "chapter": 30,
+   "verses": "21",
+   "text": "E os teus ouvidos ouvirão a palavra do que está por detraz de ti, dizendo: Este é o caminho, andae n’elle, sem vos desviardes nem para a direita nem para a esquerda."
+  },
+  {
+   "ref": "ISA.60.1",
+   "book": "Isaías",
+   "chapter": 60,
+   "verses": "1",
+   "text": "Levanta-te, esclarece, porque já vem a tua luz, e a gloria do Senhor já vae nascendo sobre ti."
+  },
+  {
+   "ref": "LUK.6.37",
+   "book": "Lucas",
+   "chapter": 6,
+   "verses": "37",
+   "text": "Não julgueis, e não sereis julgados: não condemneis, e não sereis condemnados: soltae, e soltar-vos-hão."
+  },
+  {
+   "ref": "1JN.2.17",
+   "book": "1 João",
+   "chapter": 2,
+   "verses": "17",
+   "text": "E o mundo passa, e a sua concupiscencia; mas aquelle que faz a vontade de Deus permanece para sempre."
+  },
+  {
+   "ref": "ISA.40.8",
+   "book": "Isaías",
+   "chapter": 40,
+   "verses": "8",
+   "text": "Secca-se a herva, e caem as flores, porém a palavra de nosso Deus subsiste eternamente."
+  },
+  {
+   "ref": "JHN.15.9",
+   "book": "João",
+   "chapter": 15,
+   "verses": "9",
+   "text": "Como o Pae me amou, tambem eu vos amei a vós; permanecei n’este meu amor."
+  },
+  {
+   "ref": "1JN.5.4",
+   "book": "1 João",
+   "chapter": 5,
+   "verses": "4",
+   "text": "Porque todo o que é nascido de Deus vence o mundo; e esta é a victoria que vence o mundo, a nossa fé."
+  },
+  {
+   "ref": "JHN.17.17",
+   "book": "João",
+   "chapter": 17,
+   "verses": "17",
+   "text": "Sanctifica-os na tua verdade: a tua palavra é a verdade."
+  },
+  {
+   "ref": "PSA.95.1-2",
+   "book": "Salmos",
+   "chapter": 95,
+   "verses": "1-2",
+   "text": "Vinde, cantemos ao Senhor: jubilemos á rocha da nossa salvação. Apresentemo-nos ante a sua face com louvores, e celebremol-o com psalmos."
+  },
+  {
+   "ref": "ROM.8.38-39",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "38-39",
+   "text": "Porque estou certo de que, nem a morte, nem a vida, nem os anjos, nem os principados, nem as potestades, nem o presente, nem o porvir, Nem a altura, nem a profundidade, nem alguma outra creatura nos poderá separar do amor de Deus, que está em Christo Jesus nosso Senhor."
+  },
+  {
+   "ref": "JHN.14.1",
+   "book": "João",
+   "chapter": 14,
+   "verses": "1",
+   "text": "Não se turbe o vosso coração: crêdes em Deus, crêde tambem em mim."
+  },
+  {
+   "ref": "1JN.3.18",
+   "book": "1 João",
+   "chapter": 3,
+   "verses": "18",
+   "text": "Meus filhinhos, não amemos de palavra, nem de lingua, senão de obra e de verdade."
+  },
+  {
+   "ref": "MAT.16.26",
+   "book": "Mateus",
+   "chapter": 16,
+   "verses": "26",
+   "text": "Pois que aproveita ao homem, se ganhar o mundo inteiro, e perder a sua alma? ou que dará o homem em recompensa da sua alma?"
+  },
+  {
+   "ref": "ROM.1.16",
+   "book": "Romanos",
+   "chapter": 1,
+   "verses": "16",
+   "text": "Porque não me envergonho do evangelho de Christo, pois é o poder de Deus para salvação a todo aquelle que crê; primeiro ao judeo, e tambem ao grego."
+  },
+  {
+   "ref": "PSA.9.9-10",
+   "book": "Salmos",
+   "chapter": 9,
+   "verses": "9-10",
+   "text": "O Senhor será tambem um alto refugio para o opprimido; um alto refugio em tempos de angustia. E em ti confiarão os que conhecem o teu nome; porque tu, Senhor, nunca desamparaste aos que te buscam."
+  },
+  {
+   "ref": "JOB.12.10",
+   "book": "Jó",
+   "chapter": 12,
+   "verses": "10",
+   "text": "Em cuja mão está a alma de tudo quanto vive, e o espirito de toda a carne humana."
+  },
+  {
+   "ref": "ROM.12.18",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "18",
+   "text": "Se fôr possivel, quanto estiver em vós, tende paz com todos os homens."
+  },
+  {
+   "ref": "PRO.3.5-6",
+   "book": "Provérbios",
+   "chapter": 3,
+   "verses": "5-6",
+   "text": "Confia no Senhor com todo o teu coração, e não te estribes no teu proprio entendimento. Reconhece-o em todos os teus caminhos, e elle endireitará as tuas veredas."
+  },
+  {
+   "ref": "PSA.68.19",
+   "book": "Salmos",
+   "chapter": 68,
+   "verses": "19",
+   "text": "Bemdito seja o Senhor, que de dia em dia nos carrega de beneficios: o Deus que é a nossa salvação (Selah)."
+  },
+  {
+   "ref": "PRO.12.25",
+   "book": "Provérbios",
+   "chapter": 12,
+   "verses": "25",
+   "text": "A solicitude no coração do homem o abate, mas uma boa palavra o alegra."
+  },
+  {
+   "ref": "1CO.9.24",
+   "book": "1 Coríntios",
+   "chapter": 9,
+   "verses": "24",
+   "text": "Não sabeis vós que os que correm no estadio, todos, na verdade, correm, mas um só leva o premio? Correi de tal maneira que o alcanceis."
+  },
+  {
+   "ref": "PSA.84.10",
+   "book": "Salmos",
+   "chapter": 84,
+   "verses": "10",
+   "text": "Porque vale mais um dia nos teus atrios do que mil. Preferiria estar á porta da casa do meu Deus, a habitar nas tendas dos impios."
+  },
+  {
+   "ref": "ISA.44.22",
+   "book": "Isaías",
+   "chapter": 44,
+   "verses": "22",
+   "text": "Desfaço as tuas transgressões como a nevoa, e os teus peccados como a nuvem: torna-te para mim, porque já eu te remi."
+  },
+  {
+   "ref": "1TI.1.15",
+   "book": "1 Timóteo",
+   "chapter": 1,
+   "verses": "15",
+   "text": "Esta é uma palavra fiel, e digna de toda a acceitação, que Christo Jesus veiu ao mundo, para salvar os peccadores, dos quaes eu sou o principal."
+  },
+  {
+   "ref": "JAS.1.22",
+   "book": "Tiago",
+   "chapter": 1,
+   "verses": "22",
+   "text": "E sêde obradores da palavra, e não sómente ouvintes, enganando-vos com falsos discursos."
+  },
+  {
+   "ref": "PSA.34.18",
+   "book": "Salmos",
+   "chapter": 34,
+   "verses": "18",
+   "text": "Perto está o Senhor dos que teem o coração quebrantado, e salva os contritos de espirito."
+  },
+  {
+   "ref": "NUM.6.24-26",
+   "book": "Números",
+   "chapter": 6,
+   "verses": "24-26",
+   "text": "O Senhor te abençoe e te guarde: O Senhor faça resplandecer o seu rosto sobre ti, e tenha misericordia de ti: O Senhor sobre ti levante o seu rosto, e te dê a paz."
+  },
+  {
+   "ref": "REV.22.13",
+   "book": "Apocalipse",
+   "chapter": 22,
+   "verses": "13",
+   "text": "Eu sou o Alpha e o Omega, o principio e o fim, o primeiro e o derradeiro."
+  },
+  {
+   "ref": "2CO.3.17",
+   "book": "2 Coríntios",
+   "chapter": 3,
+   "verses": "17",
+   "text": "Ora o Senhor é o Espirito; e onde está o Espirito do Senhor ahi ha liberdade."
+  },
+  {
+   "ref": "PSA.103.8",
+   "book": "Salmos",
+   "chapter": 103,
+   "verses": "8",
+   "text": "Misericordioso e piedoso é o Senhor; longanimo e grande em benignidade."
+  },
+  {
+   "ref": "EZK.36.26",
+   "book": "Ezequiel",
+   "chapter": 36,
+   "verses": "26",
+   "text": "E vos darei um coração novo, e porei dentro de vós um espirito novo; e tirarei o coração de pedra da vossa carne, e vos darei um coração de carne."
+  },
+  {
+   "ref": "1CO.13.1",
+   "book": "1 Coríntios",
+   "chapter": 13,
+   "verses": "1",
+   "text": "Ainda que eu fallasse as linguas dos homens e dos anjos, e não tivesse caridade, seria como o metal que soa ou como o sino que tine."
+  },
+  {
+   "ref": "JAS.1.12",
+   "book": "Tiago",
+   "chapter": 1,
+   "verses": "12",
+   "text": "Bemaventurado o varão que soffre a tentação; porque, quando fôr provado, receberá a corôa da vida, a qual o Senhor tem promettido aos que o amam."
+  },
+  {
+   "ref": "HOS.6.3",
+   "book": "Oséias",
+   "chapter": 6,
+   "verses": "3",
+   "text": "Então conheceremos, e proseguiremos em conhecer, ao Senhor: como a alva, está apparelhada a sua saida: e elle a nós virá como a chuva, como chuva serodia que rega a terra."
+  },
+  {
+   "ref": "ROM.12.2",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "2",
+   "text": "E não vos conformeis com este mundo, mas transformae-vos pela renovação do vosso entendimento, para que experimenteis qual seja a boa, agradavel, e perfeita vontade de Deus."
+  },
+  {
+   "ref": "JHN.8.12",
+   "book": "João",
+   "chapter": 8,
+   "verses": "12",
+   "text": "Fallou-lhes pois Jesus outra vez, dizendo: Eu sou a luz do mundo; quem me segue não andará em trevas, mas terá a luz da vida."
+  },
+  {
+   "ref": "MAT.7.12",
+   "book": "Mateus",
+   "chapter": 7,
+   "verses": "12",
+   "text": "Portanto, tudo o que vós quereis que os homens vos façam, fazei-lh’o tambem vós, porque esta é a lei e os prophetas."
+  },
+  {
+   "ref": "MAT.11.28-30",
+   "book": "Mateus",
+   "chapter": 11,
+   "verses": "28-30",
+   "text": "Vinde a mim, todos os que estaes cançados e opprimidos, e eu vos alliviarei. Tomae sobre vós o meu jugo, e aprendei de mim, que sou manso e humilde de coração; e encontrareis descanço para as vossas almas. Porque o meu jugo é suave e o meu fardo é leve."
+  },
+  {
+   "ref": "COL.4.2",
+   "book": "Colossenses",
+   "chapter": 4,
+   "verses": "2",
+   "text": "Perseverae em oração, velando n’ella com acção de graças."
+  },
+  {
+   "ref": "1JN.5.14-15",
+   "book": "1 João",
+   "chapter": 5,
+   "verses": "14-15",
+   "text": "E esta é a confiança que temos para com elle, que, se pedirmos alguma coisa, segundo a sua vontade, elle nos ouve. E, se sabemos que nos ouve em tudo o que pedimos, sabemos que alcançamos as petições que lhe pedimos."
+  },
+  {
+   "ref": "PRO.10.12",
+   "book": "Provérbios",
+   "chapter": 10,
+   "verses": "12",
+   "text": "O odio excita contendas, mas o amor cobre todas as transgressões."
+  },
+  {
+   "ref": "PSA.118.6",
+   "book": "Salmos",
+   "chapter": 118,
+   "verses": "6",
+   "text": "O Senhor está comigo: não temerei o que me pode fazer o homem."
+  },
+  {
+   "ref": "PSA.23.6",
+   "book": "Salmos",
+   "chapter": 23,
+   "verses": "6",
+   "text": "Certamente que a bondade e a misericordia me seguirão todos os dias da minha vida: e habitarei na casa do Senhor por longos dias."
+  },
+  {
+   "ref": "PSA.1.1-2",
+   "book": "Salmos",
+   "chapter": 1,
+   "verses": "1-2",
+   "text": "Bemaventurado o varão que não anda no conselho dos impios, nem está no caminho dos peccadores, nem se assenta no assento dos escarnecedores. Antes tem o seu prazer na lei do Senhor, e na sua lei medita de dia e de noite."
+  },
+  {
+   "ref": "PSA.50.15",
+   "book": "Salmos",
+   "chapter": 50,
+   "verses": "15",
+   "text": "E invoca-me no dia da angustia: eu te livrarei, e tu me glorificarás."
+  },
+  {
+   "ref": "PSA.139.13-14",
+   "book": "Salmos",
+   "chapter": 139,
+   "verses": "13-14",
+   "text": "Pois possuiste os meus rins; cobriste-me no ventre de minha mãe. Eu te louvarei, porque de um modo terrivel, e tão maravilhoso fui feito; maravilhosas são as tuas obras, e a minha alma o sabe muito bem."
+  },
+  {
+   "ref": "EPH.4.29",
+   "book": "Efésios",
+   "chapter": 4,
+   "verses": "29",
+   "text": "Não saia da vossa bocca nenhuma palavra torpe, mas só a que fôr boa para utilidade da edificação, para que dê graça aos que a ouvem."
+  },
+  {
+   "ref": "MAT.19.26",
+   "book": "Mateus",
+   "chapter": 19,
+   "verses": "26",
+   "text": "E Jesus, olhando para elles, disse-lhes: Aos homens é isso impossivel, mas a Deus tudo é possivel."
+  },
+  {
+   "ref": "MAT.6.26",
+   "book": "Mateus",
+   "chapter": 6,
+   "verses": "26",
+   "text": "Olhae para as aves do céu, que nem semeiam, nem segam, nem ajuntam em celleiros; e vosso Pae celestial as alimenta. Não tendes vós muito mais valor do que ellas?"
+  },
+  {
+   "ref": "ROM.14.8",
+   "book": "Romanos",
+   "chapter": 14,
+   "verses": "8",
+   "text": "Porque, se vivemos, para o Senhor vivemos: se morremos, para o Senhor morremos. De sorte que, ou vivamos ou morramos, somos do Senhor."
+  },
+  {
+   "ref": "DEU.31.8",
+   "book": "Deuteronômio",
+   "chapter": 31,
+   "verses": "8",
+   "text": "O Senhor pois é aquelle que vae diante de ti; elle será comtigo, não te deixará, nem te desamparará; não temas, nem te espantes."
+  },
+  {
+   "ref": "PSA.37.23-24",
+   "book": "Salmos",
+   "chapter": 37,
+   "verses": "23-24",
+   "text": "Os passos de um homem bom são confirmados pelo Senhor, e deleita-se no seu caminho. Ainda que caia, não ficará prostrado, pois o Senhor o sustem com a sua mão."
+  },
+  {
+   "ref": "JHN.8.31-32",
+   "book": "João",
+   "chapter": 8,
+   "verses": "31-32",
+   "text": "Jesus dizia pois aos judeos que criam n’elle: Se vós permanecerdes na minha palavra, verdadeiramente sereis meus discipulos; E conhecereis a verdade, e a verdade vos libertará."
+  },
+  {
+   "ref": "2SA.22.2-3",
+   "book": "2 Samuel",
+   "chapter": 22,
+   "verses": "2-3",
+   "text": "Disse pois: O Senhor é o meu rochedo, e o meu logar forte, e o meu libertador. Deus é o meu rochedo, n’elle confiarei: o meu escudo, e a força da minha salvação, o meu alto retiro, e o meu refugio. O meu Salvador, de violencia me salvaste."
+  },
+  {
+   "ref": "HEB.4.16",
+   "book": "Hebreus",
+   "chapter": 4,
+   "verses": "16",
+   "text": "Cheguemos pois com confiança ao throno da graça, para que possamos alcançar misericordia e achar graça, para sermos ajudados em tempo opportuno."
+  },
+  {
+   "ref": "EXO.33.14",
+   "book": "Êxodo",
+   "chapter": 33,
+   "verses": "14",
+   "text": "Disse pois: Irá a minha face comtigo para te fazer descançar."
+  },
+  {
+   "ref": "ROM.5.8",
+   "book": "Romanos",
+   "chapter": 5,
+   "verses": "8",
+   "text": "Mas Deus recommenda o seu amor para comnosco, em que Christo morreu por nós, sendo nós ainda peccadores."
+  },
+  {
+   "ref": "EPH.1.7",
+   "book": "Efésios",
+   "chapter": 1,
+   "verses": "7",
+   "text": "Em quem temos a redempção pelo seu sangue, a saber, a remissão das offensas, segundo as riquezas da sua graça."
+  },
+  {
+   "ref": "JHN.4.24",
+   "book": "João",
+   "chapter": 4,
+   "verses": "24",
+   "text": "Deus é Espirito, e importa que os que o adoram o adorem em espirito e em verdade."
+  },
+  {
+   "ref": "PSA.32.8",
+   "book": "Salmos",
+   "chapter": 32,
+   "verses": "8",
+   "text": "Instruir-te-hei, e ensinar-te-hei o caminho que deves seguir; guiar-te-hei com os meus olhos."
+  },
+  {
+   "ref": "GAL.6.2",
+   "book": "Gálatas",
+   "chapter": 6,
+   "verses": "2",
+   "text": "Levae as cargas um dos outros, e assim cumprireis a lei de Christo."
+  },
+  {
+   "ref": "TIT.3.4-5",
+   "book": "Tito",
+   "chapter": 3,
+   "verses": "4-5",
+   "text": "Mas quando appareceu a benignidade e caridade de Deus, nosso Salvador, para com os homens, Não pelas obras de justiça que houvessemos feito, mas segundo a sua misericordia, nos salvou pela lavagem da regeneração e da renovação do Espirito Sancto."
+  },
+  {
+   "ref": "PSA.62.8",
+   "book": "Salmos",
+   "chapter": 62,
+   "verses": "8",
+   "text": "Confiae n’elle, ó povo, em todos os tempos; derramae perante elle o vosso coração; Deus é o nosso refugio (Selah)."
+  },
+  {
+   "ref": "ROM.12.15",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "15",
+   "text": "Alegrae-vos com os que se alegram; e chorae com os que choram."
+  },
+  {
+   "ref": "2CO.5.17",
+   "book": "2 Coríntios",
+   "chapter": 5,
+   "verses": "17",
+   "text": "Assim que, se alguem está em Christo, nova creatura é: as coisas velhas já passaram; eis que tudo está feito novo."
+  },
+  {
+   "ref": "1PE.4.10",
+   "book": "1 Pedro",
+   "chapter": 4,
+   "verses": "10",
+   "text": "Cada um administre aos outros o dom como o recebeu, como bons dispenseiros da multiforme graça de Deus."
+  },
+  {
+   "ref": "ISA.64.8",
+   "book": "Isaías",
+   "chapter": 64,
+   "verses": "8",
+   "text": "Porém agora, ó Senhor, tu és nosso Pae: nós o barro, e tu o nosso oleiro; e todos nós a obra das tuas mãos."
+  },
+  {
+   "ref": "1CO.1.18",
+   "book": "1 Coríntios",
+   "chapter": 1,
+   "verses": "18",
+   "text": "Porque a palavra da cruz é loucura para os que perecem; mas para nós, que somos salvos, é o poder de Deus."
+  },
+  {
+   "ref": "PRO.19.21",
+   "book": "Provérbios",
+   "chapter": 19,
+   "verses": "21",
+   "text": "Muitos propositos ha no coração do homem, porém o conselho do Senhor permanecerá."
+  },
+  {
+   "ref": "LUK.1.46-47",
+   "book": "Lucas",
+   "chapter": 1,
+   "verses": "46-47",
+   "text": "Disse então Maria: A minha alma engrandece ao Senhor, E o meu espirito se alegra em Deus meu Salvador."
+  },
+  {
+   "ref": "MAT.6.6",
+   "book": "Mateus",
+   "chapter": 6,
+   "verses": "6",
+   "text": "Mas tu, quando orares, entra no teu aposento, e, fechando a tua porta, ora a teu Pae que está em occulto; e teu Pae, que vê secretamente, te recompensará."
+  },
+  {
+   "ref": "JOB.19.25",
+   "book": "Jó",
+   "chapter": 19,
+   "verses": "25",
+   "text": "Porque eu sei que o meu Redemptor vive, e que estará em pé no derradeiro dia sobre o pó."
+  },
+  {
+   "ref": "PSA.37.4",
+   "book": "Salmos",
+   "chapter": 37,
+   "verses": "4",
+   "text": "Deleita-te tambem no Senhor, e te concederá os desejos do teu coração."
+  },
+  {
+   "ref": "JER.32.27",
+   "book": "Jeremias",
+   "chapter": 32,
+   "verses": "27",
+   "text": "Eis que eu sou o Senhor Deus de toda a carne: porventura ser-me-hia coisa alguma maravilhosa?"
+  },
+  {
+   "ref": "JHN.1.1",
+   "book": "João",
+   "chapter": 1,
+   "verses": "1",
+   "text": "No principio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus."
+  },
+  {
+   "ref": "JHN.4.14",
+   "book": "João",
+   "chapter": 4,
+   "verses": "14",
+   "text": "Mas aquelle que beber da agua que eu lhe der nunca terá sêde, porque a agua que eu lhe der se fará n’elle uma fonte d’agua que salte para a vida eterna."
+  },
+  {
+   "ref": "ISA.55.8-9",
+   "book": "Isaías",
+   "chapter": 55,
+   "verses": "8-9",
+   "text": "Porque os meus pensamentos não são os vossos pensamentos, nem os vossos caminhos os meus caminhos, diz o Senhor. Porque, assim como os céus são mais altos do que a terra, assim são os meus caminhos mais altos do que os vossos caminhos, e os meus pensamentos mais altos do que os vossos pensamentos."
+  },
+  {
+   "ref": "ROM.10.17",
+   "book": "Romanos",
+   "chapter": 10,
+   "verses": "17",
+   "text": "De sorte que a fé é pelo ouvir, e o ouvir pela palavra de Deus."
+  },
+  {
+   "ref": "ACT.1.8",
+   "book": "Atos",
+   "chapter": 1,
+   "verses": "8",
+   "text": "Mas recebereis a virtude do Espirito Sancto, que ha de vir sobre vós; e ser-me-heis testemunhas, tanto em Jerusalem como em toda a Judea e Samaria, e até aos confins da terra."
+  },
+  {
+   "ref": "1TH.5.23-24",
+   "book": "1 Tessalonicenses",
+   "chapter": 5,
+   "verses": "23-24",
+   "text": "E o mesmo Deus de paz vos sanctifique em tudo; e todo o vosso sincero espirito, e alma, e corpo, sejam conservados irreprehensiveis para a vinda de nosso Senhor Jesus Christo. Fiel é o que vos chama, o qual tambem o fará."
+  },
+  {
+   "ref": "PSA.42.11",
+   "book": "Salmos",
+   "chapter": 42,
+   "verses": "11",
+   "text": "Porque estás abatida, ó alma minha, e porque te perturbas dentro de mim? espera em Deus, pois ainda o louvarei, o qual é a salvação da minha face, e o meu Deus."
+  },
+  {
+   "ref": "EXO.14.14",
+   "book": "Êxodo",
+   "chapter": 14,
+   "verses": "14",
+   "text": "O Senhor pelejará por vós, e vos calareis."
+  },
+  {
+   "ref": "ROM.8.26",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "26",
+   "text": "E da mesma maneira tambem o Espirito ajuda as nossas fraquezas; porque não sabemos o que havemos de pedir como convem, mas o mesmo Espirito intercede por nós com gemidos inexprimiveis."
+  },
+  {
+   "ref": "PSA.145.18",
+   "book": "Salmos",
+   "chapter": 145,
+   "verses": "18",
+   "text": "Perto está o Senhor de todos os que o invocam, de todos os que o invocam em verdade."
+  },
+  {
+   "ref": "REV.1.8",
+   "book": "Apocalipse",
+   "chapter": 1,
+   "verses": "8",
+   "text": "Eu sou o Alpha e o Omega, o principio e o fim, diz o Senhor, que é, e que era, e que ha de vir, o Todo-poderoso."
+  },
+  {
+   "ref": "1JN.4.18",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "18",
+   "text": "Na caridade não ha temor, antes a perfeita caridade lança fóra o temor; porque o temor tem a pena, e o que teme não está perfeito em caridade."
+  },
+  {
+   "ref": "2TI.2.15",
+   "book": "2 Timóteo",
+   "chapter": 2,
+   "verses": "15",
+   "text": "Procura apresentar-te a Deus approvado, como obreiro que não tem de que se envergonhar, que maneja bem a palavra da verdade."
+  },
+  {
+   "ref": "JHN.6.37",
+   "book": "João",
+   "chapter": 6,
+   "verses": "37",
+   "text": "Tudo o que o Pae me dá virá a mim; e o que vem a mim de maneira nenhuma o lançarei fóra."
+  },
+  {
+   "ref": "PRO.18.24",
+   "book": "Provérbios",
+   "chapter": 18,
+   "verses": "24",
+   "text": "O homem que tem amigos haja-se amigavelmente, e ha amigo mais chegado do que um irmão."
+  },
+  {
+   "ref": "EXO.15.2",
+   "book": "Êxodo",
+   "chapter": 15,
+   "verses": "2",
+   "text": "O Senhor é a minha força, e o meu cantico; elle me foi por salvação; este é o meu Deus, portanto lhe farei uma habitação; elle é o Deus de meu pae, por isso o exaltarei."
+  },
+  {
+   "ref": "JHN.15.7",
+   "book": "João",
+   "chapter": 15,
+   "verses": "7",
+   "text": "Se vós estiverdes em mim, e as minhas palavras estiverem em vós, pedireis tudo o que quizerdes, e vos será feito."
+  },
+  {
+   "ref": "1TH.5.11",
+   "book": "1 Tessalonicenses",
+   "chapter": 5,
+   "verses": "11",
+   "text": "Pelo que exhortae-vos uns aos outros, e edificae-vos uns aos outros, como tambem o fazeis."
+  },
+  {
+   "ref": "1PE.4.8",
+   "book": "1 Pedro",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Mas, sobretudo, tende ardente caridade uns para com os outros; porque a caridade cobrirá a multidão de peccados."
+  },
+  {
+   "ref": "PSA.46.1",
+   "book": "Salmos",
+   "chapter": 46,
+   "verses": "1",
+   "text": "Deus é o nosso refugio e fortaleza, soccorro bem presente na angustia."
+  },
+  {
+   "ref": "MAT.22.37-39",
+   "book": "Mateus",
+   "chapter": 22,
+   "verses": "37-39",
+   "text": "E Jesus disse-lhe: Amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu pensamento. Este é o primeiro e grande mandamento. E o segundo, similhante a este, é: Amarás o teu proximo como a ti mesmo."
+  },
+  {
+   "ref": "PSA.19.14",
+   "book": "Salmos",
+   "chapter": 19,
+   "verses": "14",
+   "text": "Sejam agradaveis as palavras da minha bocca e a meditação do meu coração perante a tua face, Senhor, Rocha minha e Libertador meu!"
+  },
+  {
+   "ref": "ACT.20.35",
+   "book": "Atos",
+   "chapter": 20,
+   "verses": "35",
+   "text": "Tenho-vos mostrado em tudo que, trabalhando assim, é necessario supportar os enfermos, e lembrar as palavras do Senhor Jesus, que disse: Mais bemaventurada coisa é dar do que receber."
+  },
+  {
+   "ref": "JER.29.12-13",
+   "book": "Jeremias",
+   "chapter": 29,
+   "verses": "12-13",
+   "text": "Então me invocareis, e ireis, e orareis a mim, e eu vos ouvirei. E buscar-me-heis, e me achareis, quando me buscardes com todo o vosso coração."
+  },
+  {
+   "ref": "2CO.9.8",
+   "book": "2 Coríntios",
+   "chapter": 9,
+   "verses": "8",
+   "text": "E Deus é poderoso para fazer abundar em vós toda a graça, para que tendo sempre, em tudo, toda a sufficiencia, abundeis em toda a boa obra."
+  },
+  {
+   "ref": "PSA.91.4",
+   "book": "Salmos",
+   "chapter": 91,
+   "verses": "4",
+   "text": "Elle te cobrirá com as suas pennas, e debaixo das suas azas te confiarás: a sua verdade será o teu escudo e rodella."
+  },
+  {
+   "ref": "ROM.13.8",
+   "book": "Romanos",
+   "chapter": 13,
+   "verses": "8",
+   "text": "A ninguem devaes coisa alguma, senão o amor com que vos ameis uns aos outros; porque quem ama aos outros cumpriu a lei."
+  },
+  {
+   "ref": "ISA.43.2",
+   "book": "Isaías",
+   "chapter": 43,
+   "verses": "2",
+   "text": "Quando passares pelas aguas estarei comtigo, e quando pelos rios, não te submergirão: quando passares pelo fogo, não te queimarás, nem a chamma arderá em ti."
+  },
+  {
+   "ref": "1CO.2.9",
+   "book": "1 Coríntios",
+   "chapter": 2,
+   "verses": "9",
+   "text": "Mas, como está escripto: As coisas que o olho não viu, e o ouvido não ouviu, e não subiram ao coração do homem, são as que Deus preparou para os que o amam."
+  },
+  {
+   "ref": "COL.3.12",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "12",
+   "text": "Revesti-vos pois, como eleitos de Deus, sanctos, e amados, de entranhas de misericordia, da benignidade, humildade, mansidão, longanimidade."
+  },
+  {
+   "ref": "PSA.145.8-9",
+   "book": "Salmos",
+   "chapter": 145,
+   "verses": "8-9",
+   "text": "Piedoso e benigno é o Senhor, soffredor e de grande misericordia. O Senhor é bom para todos, e as suas misericordias são sobre todas as suas obras."
+  },
+  {
+   "ref": "PSA.112.7",
+   "book": "Salmos",
+   "chapter": 112,
+   "verses": "7",
+   "text": "Não temerá maus rumores: o seu coração está firme, confiando no Senhor."
+  },
+  {
+   "ref": "PSA.63.3",
+   "book": "Salmos",
+   "chapter": 63,
+   "verses": "3",
+   "text": "Porque a tua benignidade é melhor do que a vida; os meus labios te louvarão."
+  },
+  {
+   "ref": "1TI.6.12",
+   "book": "1 Timóteo",
+   "chapter": 6,
+   "verses": "12",
+   "text": "Milita a boa milicia da fé, lança mão da vida eterna, para a qual tambem foste chamado, tendo já feito boa confissão diante de muitas testemunhas."
+  },
+  {
+   "ref": "PHP.2.3-4",
+   "book": "Filipenses",
+   "chapter": 2,
+   "verses": "3-4",
+   "text": "Nada façaes por contenda ou por vangloria, mas por humildade; cada um considere os outros superiores a si mesmo. Não attente cada um para o que é seu, mas cada qual tambem para o que é dos outros."
+  },
+  {
+   "ref": "ISA.12.2",
+   "book": "Isaías",
+   "chapter": 12,
+   "verses": "2",
+   "text": "Eis que Deus é a minha salvação; n’elle confiarei, e não temerei; porque a minha força e o meu cantico é Deus JEHOVAH, e elle foi a minha salvação."
+  },
+  {
+   "ref": "PHP.3.20",
+   "book": "Filipenses",
+   "chapter": 3,
+   "verses": "20",
+   "text": "Mas a nossa cidade está nos céus, d’onde tambem esperamos o Salvador, o Senhor Jesus Christo."
+  },
+  {
+   "ref": "ISA.46.4",
+   "book": "Isaías",
+   "chapter": 46,
+   "verses": "4",
+   "text": "E até á velhice eu serei o mesmo, e ainda até ás cãs eu vos trarei: eu o fiz, e eu vos levarei, e eu vos trarei, e vos guardarei."
+  },
+  {
+   "ref": "PSA.139.9-10",
+   "book": "Salmos",
+   "chapter": 139,
+   "verses": "9-10",
+   "text": "Se tomar as azas da alva, se habitar nas extremidades do mar, Até ali a tua mão me guiará e a tua dextra me susterá."
+  },
+  {
+   "ref": "PRO.31.25",
+   "book": "Provérbios",
+   "chapter": 31,
+   "verses": "25",
+   "text": "Ain. A força e a gloria são os seus vestidos, e ri-se do dia futuro."
+  },
+  {
+   "ref": "ACT.2.38",
+   "book": "Atos",
+   "chapter": 2,
+   "verses": "38",
+   "text": "E disse-lhes Pedro: Arrependei-vos, e cada um de vós seja baptizado em nome de Jesus Christo, para perdão dos peccados; e recebereis o dom do Espirito Sancto."
+  },
+  {
+   "ref": "AMO.5.24",
+   "book": "Amós",
+   "chapter": 5,
+   "verses": "24",
+   "text": "Corra porém o juizo como as aguas, e a justiça como o ribeiro impetuoso."
+  },
+  {
+   "ref": "PHP.4.11",
+   "book": "Filipenses",
+   "chapter": 4,
+   "verses": "11",
+   "text": "Não o digo como por necessidade, porque já aprendi a contentar-me com o que tenho."
+  },
+  {
+   "ref": "ROM.8.1",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "1",
+   "text": "Assim que agora nenhuma condemnação ha para os que estão em Christo Jesus, que não andam segundo a carne, mas segundo o espirito."
+  },
+  {
+   "ref": "PSA.103.11-12",
+   "book": "Salmos",
+   "chapter": 103,
+   "verses": "11-12",
+   "text": "Pois assim como o céu está elevado acima da terra, assim é grande a sua misericordia para com os que o temem. Assim como está longe o oriente do occidente, assim affasta de nós as nossas transgressões."
+  },
+  {
+   "ref": "JER.1.5",
+   "book": "Jeremias",
+   "chapter": 1,
+   "verses": "5",
+   "text": "Antes que te formasse no ventre, te conheci, e antes que saisses da madre, te sanctifiquei; ás nações te dei por propheta."
+  },
+  {
+   "ref": "1CO.6.19-20",
+   "book": "1 Coríntios",
+   "chapter": 6,
+   "verses": "19-20",
+   "text": "Ou não sabeis que o nosso corpo é o templo do Espirito Sancto, que habita em vós, o qual tendes de Deus, e que não sois de vós mesmos? Porque fostes comprados por preço; glorificae pois a Deus no vosso corpo, e no vosso espirito, os quaes pertencem a Deus."
+  },
+  {
+   "ref": "NUM.23.19",
+   "book": "Números",
+   "chapter": 23,
+   "verses": "19",
+   "text": "Deus não é homem, para que minta; nem filho do homem, para que se arrependa: porventura diria elle, e não o faria? ou fallaria, e não o confirmaria?"
+  },
+  {
+   "ref": "COL.3.15",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "15",
+   "text": "E a paz de Deus domine em vossos corações para a qual tambem fostes chamados em um corpo, e sêde agradecidos."
+  },
+  {
+   "ref": "PHP.1.21",
+   "book": "Filipenses",
+   "chapter": 1,
+   "verses": "21",
+   "text": "Porque para mim o viver é Christo, e o morrer é ganho."
+  },
+  {
+   "ref": "PSA.107.1",
+   "book": "Salmos",
+   "chapter": 107,
+   "verses": "1",
+   "text": "Louvae ao Senhor, porque elle é bom, porque a sua benignidade dura para sempre."
+  },
+  {
+   "ref": "MIC.7.18-19",
+   "book": "Miquéias",
+   "chapter": 7,
+   "verses": "18-19",
+   "text": "Quem é Deus similhante a ti, que perdoa a iniquidade, e que passa pela rebellião do restante da sua herança? não retem a sua ira para sempre, porque tem prazer na benignidade. Tornará a apiedar-se de nós: sujeitará as nossas iniquidades, e tu lançarás todos os seus peccados nas profundezas do mar."
+  },
+  {
+   "ref": "PSA.23.1-3",
+   "book": "Salmos",
+   "chapter": 23,
+   "verses": "1-3",
+   "text": "O Senhor é o meu pastor, nada me faltará. Deitar-me faz em verdes pastos, guia-me mansamente a aguas mui quietas. Refrigera a minha alma; guia-me pelas veredas da justiça, por amor do seu nome."
+  },
+  {
+   "ref": "2PE.3.9",
+   "book": "2 Pedro",
+   "chapter": 3,
+   "verses": "9",
+   "text": "O Senhor não retarda a sua promessa, como alguns a teem por tardia; mas é longanimo para comnosco, não querendo que alguns se percam, senão que todos venham a arrepender-se."
+  },
+  {
+   "ref": "PRO.1.7",
+   "book": "Provérbios",
+   "chapter": 1,
+   "verses": "7",
+   "text": "O temor do Senhor é o principio da sciencia: os loucos desprezam a sabedoria e a instrucção."
+  },
+  {
+   "ref": "MAT.5.6",
+   "book": "Mateus",
+   "chapter": 5,
+   "verses": "6",
+   "text": "Bemaventurados os que teem fome e sêde de justiça, porque elles serão fartos."
+  },
+  {
+   "ref": "PSA.18.30",
+   "book": "Salmos",
+   "chapter": 18,
+   "verses": "30",
+   "text": "O caminho de Deus é perfeito; a palavra do Senhor é provada: é um escudo para todos os que n’elle confiam."
+  },
+  {
+   "ref": "1TH.5.16-18",
+   "book": "1 Tessalonicenses",
+   "chapter": 5,
+   "verses": "16-18",
+   "text": "Regozijae-vos sempre. Orae sem cessar. Em tudo dae graças; porque esta é a vontade de Deus em Christo Jesus para comvosco."
+  },
+  {
+   "ref": "1JN.4.11",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "11",
+   "text": "Amados, se Deus assim nos amou, tambem nos devemos amar uns aos outros."
+  },
+  {
+   "ref": "ISA.40.31",
+   "book": "Isaías",
+   "chapter": 40,
+   "verses": "31",
+   "text": "Mas os que esperam no Senhor renovarão as forças, subirão com azas como aguias: correrão, e não se cançarão; caminharão, e não se fatigarão."
+  },
+  {
+   "ref": "MAL.3.10",
+   "book": "Malaquias",
+   "chapter": 3,
+   "verses": "10",
+   "text": "Trazei todos os dizimos á casa do thesouro, para que haja mantimento na minha casa, e provae-me n’isto, diz o Senhor dos Exercitos, se eu então não vos abrirei as janellas do céu, e não vasarei sobre vós uma benção até que não caiba mais."
+  },
+  {
+   "ref": "MAT.10.29-31",
+   "book": "Mateus",
+   "chapter": 10,
+   "verses": "29-31",
+   "text": "Não se vendem dois passarinhos por um ceitil? e nenhum d’elles cairá em terra sem a vontade de vosso Pae. E até mesmo os cabellos da vossa cabeça estão todos contados. Não temaes pois: mais valeis vós do que muitos passarinhos."
+  },
+  {
+   "ref": "PSA.94.19",
+   "book": "Salmos",
+   "chapter": 94,
+   "verses": "19",
+   "text": "Na multidão dos meus pensamentos dentro de mim, as tuas consolações recrearam a minha alma."
+  },
+  {
+   "ref": "1JN.4.10",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "10",
+   "text": "N’isto está a caridade, não que nós tenhamos amado a Deus, mas que elle nos amou a nós, e enviou seu Filho para propiciação pelos nossos peccados."
+  },
+  {
+   "ref": "PRO.4.23",
+   "book": "Provérbios",
+   "chapter": 4,
+   "verses": "23",
+   "text": "Sobre tudo o que se deve guardar, guarda o teu coração, porque d’elle procedem as saidas da vida."
+  },
+  {
+   "ref": "JHN.16.24",
+   "book": "João",
+   "chapter": 16,
+   "verses": "24",
+   "text": "Até agora nada pedistes em meu nome; pedi, e recebereis, para que o vosso gozo se cumpra."
+  },
+  {
+   "ref": "GAL.6.9",
+   "book": "Gálatas",
+   "chapter": 6,
+   "verses": "9",
+   "text": "E não nos cancemos de fazer bem, porque a seu tempo ceifaremos, se não houvermos desfallecido."
+  },
+  {
+   "ref": "PSA.73.26",
+   "book": "Salmos",
+   "chapter": 73,
+   "verses": "26",
+   "text": "A minha carne e o meu coração desfallecem; mas Deus é a fortaleza do meu coração, e a minha porção para sempre."
+  },
+  {
+   "ref": "PRO.17.22",
+   "book": "Provérbios",
+   "chapter": 17,
+   "verses": "22",
+   "text": "O coração alegre serve de bom remedio, mas o espirito abatido virá a seccar os ossos."
+  },
+  {
+   "ref": "JHN.3.16",
+   "book": "João",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Porque Deus amou o mundo de tal maneira, que deu o seu Filho unigenito, para que todo aquelle que n’elle crê não pereça, mas tenha a vida eterna."
+  },
+  {
+   "ref": "DEU.31.6",
+   "book": "Deuteronômio",
+   "chapter": 31,
+   "verses": "6",
+   "text": "Esforçae-vos, e animae-vos; não temaes, nem vos espanteis diante d’elles: porque o Senhor teu Deus é o que vae comtigo: não te deixará nem te desamparará."
+  },
+  {
+   "ref": "JHN.10.27-28",
+   "book": "João",
+   "chapter": 10,
+   "verses": "27-28",
+   "text": "As minhas ovelhas ouvem a minha voz, e eu conheço-as, e ellas me seguem; E dou-lhes a vida eterna, e nunca perecerão, e ninguem as arrebatará da minha mão."
+  },
+  {
+   "ref": "ROM.14.17",
+   "book": "Romanos",
+   "chapter": 14,
+   "verses": "17",
+   "text": "Porque o reino de Deus não é comida nem bebida, mas justiça, e paz, e alegria no Espirito Sancto."
+  },
+  {
+   "ref": "MAT.6.33",
+   "book": "Mateus",
+   "chapter": 6,
+   "verses": "33",
+   "text": "Mas buscae primeiro o reino de Deus, e a sua justiça, e todas estas coisas vos serão accrescentadas."
+  },
+  {
+   "ref": "JER.29.11",
+   "book": "Jeremias",
+   "chapter": 29,
+   "verses": "11",
+   "text": "Porque eu bem sei os pensamentos que eu penso de vós, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperaes."
+  },
+  {
+   "ref": "ACT.16.31",
+   "book": "Atos",
+   "chapter": 16,
+   "verses": "31",
+   "text": "E elles disseram: Crê no Senhor Jesus Christo, e serás salvo, tu e a tua casa."
+  },
+  {
+   "ref": "2TI.3.16-17",
+   "book": "2 Timóteo",
+   "chapter": 3,
+   "verses": "16-17",
+   "text": "Toda a Escriptura divinamente inspirada é proveitosa para ensinar, para redarguir, para corrigir, para instruir em justiça; Para que o homem de Deus seja perfeito e perfeitamente instruido para toda a boa obra."
+  },
+  {
+   "ref": "JAS.4.10",
+   "book": "Tiago",
+   "chapter": 4,
+   "verses": "10",
+   "text": "Humilhae-vos perante o Senhor, e elle vos exaltará."
+  },
+  {
+   "ref": "MRK.11.24",
+   "book": "Marcos",
+   "chapter": 11,
+   "verses": "24",
+   "text": "Portanto vos digo que tudo o que pedirdes, orando, crêde que o recebereis, e tel-o-heis."
+  },
+  {
+   "ref": "EPH.5.19-20",
+   "book": "Efésios",
+   "chapter": 5,
+   "verses": "19-20",
+   "text": "Fallando entre vós em psalmos, e hymnos, e canticos espirituaes: cantando e psalmodiando ao Senhor no vosso coração: Dando sempre graças por todas as coisas a nosso Deus e Pae, em nome de nosso Senhor Jesus Christo."
+  },
+  {
+   "ref": "GEN.50.20",
+   "book": "Gênesis",
+   "chapter": 50,
+   "verses": "20",
+   "text": "Vós bem intentastes mal contra mim, porém Deus o intentou para bem, para fazer como está n’este dia, para conservar em vida a um povo grande."
+  },
+  {
+   "ref": "PRO.14.26",
+   "book": "Provérbios",
+   "chapter": 14,
+   "verses": "26",
+   "text": "No temor do Senhor ha firme confiança, e elle será um refugio para seus filhos."
+  },
+  {
+   "ref": "MAT.4.4",
+   "book": "Mateus",
+   "chapter": 4,
+   "verses": "4",
+   "text": "Elle, porém, respondendo, disse: Está escripto: Nem só de pão viverá o homem, mas de toda a palavra que sae da bocca de Deus."
+  },
+  {
+   "ref": "1JN.4.4",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "4",
+   "text": "Filhinhos, sois de Deus, e já o tendes vencido; porque maior é o que está em vós do que o que está no mundo."
+  },
+  {
+   "ref": "1CO.15.58",
+   "book": "1 Coríntios",
+   "chapter": 15,
+   "verses": "58",
+   "text": "Portanto, meus amados irmãos, sêde firmes e constantes, sempre abundantes na obra do Senhor, sabendo que o vosso trabalho não é vão no Senhor."
+  },
+  {
+   "ref": "JHN.15.16",
+   "book": "João",
+   "chapter": 15,
+   "verses": "16",
+   "text": "Não me escolhestes vós a mim, porém eu vos escolhi a vós, e vos constitui, para que vades e deis fructo, e o vosso fructo permaneça; para que tudo quanto em meu nome pedirdes ao Pae elle vol-o conceda."
+  },
+  {
+   "ref": "PRO.28.13",
+   "book": "Provérbios",
+   "chapter": 28,
+   "verses": "13",
+   "text": "O que encobre as suas transgressões nunca prosperará, mas o que as confessa e deixa alcançará misericordia."
+  },
+  {
+   "ref": "1CO.16.13-14",
+   "book": "1 Coríntios",
+   "chapter": 16,
+   "verses": "13-14",
+   "text": "Vigiae, estae firmes na fé: portae-vos varonilmente, e fortalecei-vos. Todas as vossas coisas sejam feitas com caridade."
+  },
+  {
+   "ref": "COL.3.17",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "17",
+   "text": "E, quanto fizerdes por palavras ou por obras, fazei tudo em nome do Senhor Jesus, dando por elle graças a Deus e ao Pae."
+  },
+  {
+   "ref": "PSA.46.10",
+   "book": "Salmos",
+   "chapter": 46,
+   "verses": "10",
+   "text": "Aquietae-vos, e sabei que eu sou Deus; serei exaltado entre as nações; serei exaltado sobre a terra."
+  },
+  {
+   "ref": "HEB.10.23",
+   "book": "Hebreus",
+   "chapter": 10,
+   "verses": "23",
+   "text": "Retenhamos firmes a confissão da nossa esperança; porque fiel é o que prometteu."
+  },
+  {
+   "ref": "JOS.1.8",
+   "book": "Josué",
+   "chapter": 1,
+   "verses": "8",
+   "text": "Não se aparte da tua bocca o livro d’esta lei; antes medita n’elle dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto n’elle está escripto; porque então farás prosperar o teu caminho, e então prudentemente te conduzirás."
+  },
+  {
+   "ref": "ROM.8.6",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "6",
+   "text": "Porque a inclinação da carne é morte; mas a inclinação do espirito é vida e paz."
+  },
+  {
+   "ref": "PSA.138.3",
+   "book": "Salmos",
+   "chapter": 138,
+   "verses": "3",
+   "text": "No dia em que eu clamei, me escutaste; e alentaste com força a minha alma."
+  },
+  {
+   "ref": "REV.21.4",
+   "book": "Apocalipse",
+   "chapter": 21,
+   "verses": "4",
+   "text": "E Deus alimpará de seus olhos toda a lagrima; e não haverá mais morte, nem pranto, nem clamor, nem dôr; porque já as primeiras coisas são passadas."
+  },
+  {
+   "ref": "HEB.13.5",
+   "book": "Hebreus",
+   "chapter": 13,
+   "verses": "5",
+   "text": "Sejam os vossos costumes sem avareza, contentando-vos com o presente; porque elle disse: Não te deixarei, nem te desampararei."
+  },
+  {
+   "ref": "1JN.1.5",
+   "book": "1 João",
+   "chapter": 1,
+   "verses": "5",
+   "text": "E esta é a annunciação que d’elle ouvimos, e vos annunciamos: que Deus é luz, e não ha n’elle trevas nenhumas."
+  },
+  {
+   "ref": "ISA.41.13",
+   "book": "Isaías",
+   "chapter": 41,
+   "verses": "13",
+   "text": "Porque eu, o Senhor teu Deus, te tomo pela tua mão direita; e te digo: Não temas, que eu te ajudo."
+  },
+  {
+   "ref": "PSA.90.2",
+   "book": "Salmos",
+   "chapter": 90,
+   "verses": "2",
+   "text": "Antes que os montes nascessem, ou que tu formasses a terra e o mundo, mesmo de eternidade em eternidade, tu és Deus."
+  },
+  {
+   "ref": "HAB.3.17-18",
+   "book": "Habacuque",
+   "chapter": 3,
+   "verses": "17-18",
+   "text": "Porque ainda que a figueira não floresça, nem haja fructo na vide; o producto da oliveira minta, e os campos não produzam mantimento; as ovelhas da malhada sejam arrebatadas, e nos curraes não haja vaccas: Todavia eu me alegrarei no Senhor: gozar-me-hei no Deus da minha salvação."
+  },
+  {
+   "ref": "LUK.2.10-11",
+   "book": "Lucas",
+   "chapter": 2,
+   "verses": "10-11",
+   "text": "E o anjo lhes disse: Não temaes, porque eis aqui vos dou novas de grande alegria, que será para todo o povo: Que hoje, na cidade de David, vos nasceu o Salvador, que é Christo, o Senhor."
+  },
+  {
+   "ref": "PSA.86.15",
+   "book": "Salmos",
+   "chapter": 86,
+   "verses": "15",
+   "text": "Porém tu, Senhor, és um Deus cheio de compaixão, e piedoso, soffredor, e grande em benignidade e em verdade."
+  },
+  {
+   "ref": "REV.3.20",
+   "book": "Apocalipse",
+   "chapter": 3,
+   "verses": "20",
+   "text": "Eis que estou á porta, e bato: se alguem ouvir a minha voz, e abrir a porta, entrarei em sua casa, e com elle cearei, e elle comigo."
+  },
+  {
+   "ref": "2CH.15.7",
+   "book": "2 Crônicas",
+   "chapter": 15,
+   "verses": "7",
+   "text": "Mas esforçae-vos, e não desfaleçam as vossas mãos; porque a vossa obra tem uma recompensa."
+  },
+  {
+   "ref": "COL.1.16-17",
+   "book": "Colossenses",
+   "chapter": 1,
+   "verses": "16-17",
+   "text": "Porque por elle foram creadas todas as coisas que ha nos céus e na terra, visiveis e invisiveis, sejam thronos, sejam dominações, sejam principados, sejam potestades: todas as coisas foram creadas por elle e para elle. E elle é antes de todas as coisas, e todas as coisas subsistem por elle."
+  },
+  {
+   "ref": "GEN.1.27",
+   "book": "Gênesis",
+   "chapter": 1,
+   "verses": "27",
+   "text": "E creou Deus o homem á sua imagem: á imagem de Deus o creou: macho e femea os creou."
+  },
+  {
+   "ref": "PHP.4.4",
+   "book": "Filipenses",
+   "chapter": 4,
+   "verses": "4",
+   "text": "Regozijae-vos sempre no Senhor; outra vez digo, regozijae-vos."
+  },
+  {
+   "ref": "MAT.5.14",
+   "book": "Mateus",
+   "chapter": 5,
+   "verses": "14",
+   "text": "Vós sois a luz do mundo: não se pode esconder uma cidade edificada sobre um monte."
+  },
+  {
+   "ref": "PSA.18.2",
+   "book": "Salmos",
+   "chapter": 18,
+   "verses": "2",
+   "text": "O Senhor é o meu rochedo, e o meu logar forte e o meu libertador; o meu Deus, a minha fortaleza, em quem confio, o meu escudo, a força da minha salvação, e o meu alto refugio."
+  },
+  {
+   "ref": "PSA.62.1-2",
+   "book": "Salmos",
+   "chapter": 62,
+   "verses": "1-2",
+   "text": "A minha alma espera sómente em Deus: d’elle vem a minha salvação. Só elle é a minha rocha e a minha salvação; é a minha defeza; não serei grandemente abalado."
+  },
+  {
+   "ref": "JHN.20.31",
+   "book": "João",
+   "chapter": 20,
+   "verses": "31",
+   "text": "Porém estes foram escriptos para que creiaes que Jesus é o Christo, o Filho de Deus, e para que, crendo, tenhaes vida em seu nome."
+  },
+  {
+   "ref": "1JN.4.16",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "16",
+   "text": "E nós conhecemos, e cremos o amor que Deus nos tem. Deus é caridade; e quem está em caridade está em Deus, e Deus n’elle."
+  },
+  {
+   "ref": "PSA.86.5",
+   "book": "Salmos",
+   "chapter": 86,
+   "verses": "5",
+   "text": "Pois tu, Senhor, és bom, e prompto a perdoar, e abundante em benignidade para todos os que te invocam."
+  },
+  {
+   "ref": "1CO.13.4-5",
+   "book": "1 Coríntios",
+   "chapter": 13,
+   "verses": "4-5",
+   "text": "A caridade é soffredora, é benigna: a caridade não é invejosa: a caridade não trata com leviandade, não se ensoberbece, Não trata com indecencia, não busca os seus interesses, não se irrita, não suspeita mal."
+  },
+  {
+   "ref": "HEB.13.8",
+   "book": "Hebreus",
+   "chapter": 13,
+   "verses": "8",
+   "text": "Jesus Christo é o mesmo hontem, e hoje, e eternamente."
+  },
+  {
+   "ref": "ROM.8.31",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "31",
+   "text": "Que diremos pois a estas coisas? Se Deus é por nós, quem será contra nós?"
+  },
+  {
+   "ref": "JHN.1.12",
+   "book": "João",
+   "chapter": 1,
+   "verses": "12",
+   "text": "Mas, a todos quantos o receberam, deu-lhes o poder de serem feitos filhos de Deus, a saber, aos que crêem no seu nome."
+  },
+  {
+   "ref": "DEU.33.27",
+   "book": "Deuteronômio",
+   "chapter": 33,
+   "verses": "27",
+   "text": "O Deus eterno te seja por habitação, e por baixo sejam os braços eternos: e elle lance o inimigo de diante de ti, e diga: Destroe-o."
+  },
+  {
+   "ref": "1TI.4.12",
+   "book": "1 Timóteo",
+   "chapter": 4,
+   "verses": "12",
+   "text": "Ninguem despreze a tua mocidade: mas sê o exemplo dos fieis, na palavra, no trato, na caridade, no espirito, na fé, na pureza."
+  },
+  {
+   "ref": "MAT.5.44",
+   "book": "Mateus",
+   "chapter": 5,
+   "verses": "44",
+   "text": "Eu vos digo, porém: Amae a vossos inimigos, bemdizei os que vos maldizem, fazei bem aos que vos odeiam, e orae pelos que vos maltratam e vos perseguem."
+  },
+  {
+   "ref": "2TH.3.3",
+   "book": "2 Tessalonicenses",
+   "chapter": 3,
+   "verses": "3",
+   "text": "Mas fiel é o Senhor, que vos confortará, e guardará do maligno."
+  },
+  {
+   "ref": "PRO.24.16",
+   "book": "Provérbios",
+   "chapter": 24,
+   "verses": "16",
+   "text": "Porque sete vezes cairá o justo, e se levantará; mas os impios tropeçarão no mal."
+  },
+  {
+   "ref": "JAS.4.8",
+   "book": "Tiago",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Chegae-vos a Deus, e elle se chegará a vós. Alimpae as mãos, peccadores; e, vós de duplo animo, purificae os corações."
+  },
+  {
+   "ref": "EPH.2.8-9",
+   "book": "Efésios",
+   "chapter": 2,
+   "verses": "8-9",
+   "text": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus. Não vem das obras, para que ninguem se glorie."
+  },
+  {
+   "ref": "ROM.8.18",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "18",
+   "text": "Porque para mim tenho por certo que as afflicções d’este tempo presente não são para comparar com a gloria que em nós ha de ser revelada."
+  },
+  {
+   "ref": "ECC.3.1",
+   "book": "Eclesiastes",
+   "chapter": 3,
+   "verses": "1",
+   "text": "Tudo tem o seu tempo determinado, e todo o proposito debaixo do céu tem o seu tempo."
+  },
+  {
+   "ref": "2TH.3.5",
+   "book": "2 Tessalonicenses",
+   "chapter": 3,
+   "verses": "5",
+   "text": "Ora o Senhor encaminhe os vossos corações na caridade de Deus, e na paciencia de Christo."
+  },
+  {
+   "ref": "ROM.8.28",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "28",
+   "text": "E sabemos que todas as coisas contribuem juntamente para o bem d’aquelles que amam a Deus, d’aquelles que são chamados por seu decreto."
+  },
+  {
+   "ref": "LUK.6.38",
+   "book": "Lucas",
+   "chapter": 6,
+   "verses": "38",
+   "text": "Dae, e ser-vos-ha dado; boa medida, recalcada, sacudida e trasbordando, vos deitarão no vosso regaço; porque com a mesma medida com que medirdes vos tornarão a medir."
+  },
+  {
+   "ref": "PSA.116.1-2",
+   "book": "Salmos",
+   "chapter": 116,
+   "verses": "1-2",
+   "text": "Amo ao Senhor, porque elle ouviu a minha voz e a minha supplica. Porque inclinou a mim os seus ouvidos; portanto o invocarei emquanto viver."
+  },
+  {
+   "ref": "PRO.15.1",
+   "book": "Provérbios",
+   "chapter": 15,
+   "verses": "1",
+   "text": "A resposta branda desvia o furor, mas a palavra de dôr suscita a ira."
+  },
+  {
+   "ref": "MAT.28.19-20",
+   "book": "Mateus",
+   "chapter": 28,
+   "verses": "19-20",
+   "text": "Portanto ide, ensinae todas as nações, baptizando-as em nome do Pae, e do Filho e do Espirito Sancto; Ensinando-as a guardar todas as coisas que eu vos tenho mandado; e eis que eu estou comvosco todos os dias, até á consummação do mundo. Amen."
+  },
+  {
+   "ref": "ECC.3.11",
+   "book": "Eclesiastes",
+   "chapter": 3,
+   "verses": "11",
+   "text": "Tudo fez formoso em seu tempo: tambem poz o seculo no coração d’elles, sem que o homem possa descobrir a obra que Deus fez desde o principio até ao fim."
+  },
+  {
+   "ref": "ISA.43.25",
+   "book": "Isaías",
+   "chapter": 43,
+   "verses": "25",
+   "text": "Eu, eu sou o que apago as tuas transgressões por amor de mim, e dos teus peccados me não lembro."
+  },
+  {
+   "ref": "COL.3.13",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "13",
+   "text": "Supportando-vos uns aos outros, e perdoando-vos uns aos outros, se algum tiver queixa contra outro: assim como Christo vos perdoou, assim o fazei vós tambem."
+  },
+  {
+   "ref": "1PE.5.6-7",
+   "book": "1 Pedro",
+   "chapter": 5,
+   "verses": "6-7",
+   "text": "Humilhae-vos pois debaixo da potente mão de Deus, para que a seu tempo vos exalte: Lançando sobre elle toda a vossa solicitude, porque elle tem cuidado de vós."
+  },
+  {
+   "ref": "EPH.3.20-21",
+   "book": "Efésios",
+   "chapter": 3,
+   "verses": "20-21",
+   "text": "Ora, áquelle que é poderoso para fazer tudo muito mais abundantemente do que pedimos ou pensamos, segundo o poder que em nós opéra, A esse gloria na egreja, por Jesus Christo, em todas as geracões, para todo o sempre. Amen."
+  },
+  {
+   "ref": "DAN.12.3",
+   "book": "Daniel",
+   "chapter": 12,
+   "verses": "3",
+   "text": "Os entendidos pois resplandecerão como o resplandor do firmamento, e os que a muitos ensinam a justiça como as estrellas sempre e eternamente."
+  },
+  {
+   "ref": "ROM.12.12",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "12",
+   "text": "Alegrae-vos na esperança, sêde pacientes na tribulação, perseverae na oração."
+  },
+  {
+   "ref": "JUD.1.24-25",
+   "book": "Judas",
+   "chapter": 1,
+   "verses": "24-25",
+   "text": "Ora, áquelle que é poderoso para vos guardar de tropeçar, e apresentar-vos irreprehensiveis, com alegria, perante a sua gloria, Ao unico Deus, Salvador nosso, por Jesus Christo, nosso Senhor, seja gloria e magestade, dominio e poder, antes de todos os seculos, agora, e para todo o sempre. Amen."
+  },
+  {
+   "ref": "ROM.10.13",
+   "book": "Romanos",
+   "chapter": 10,
+   "verses": "13",
+   "text": "Porque todo aquelle que invocar o nome do Senhor será salvo."
+  },
+  {
+   "ref": "PSA.51.10",
+   "book": "Salmos",
+   "chapter": 51,
+   "verses": "10",
+   "text": "Cria em mim, ó Deus, um coração puro, e renova em mim um espirito recto."
+  },
+  {
+   "ref": "PSA.34.8",
+   "book": "Salmos",
+   "chapter": 34,
+   "verses": "8",
+   "text": "Provae, e vêde que o Senhor é bom; bemaventurado o homem que n’elle confia."
+  },
+  {
+   "ref": "JAS.4.7",
+   "book": "Tiago",
+   "chapter": 4,
+   "verses": "7",
+   "text": "Sujeitae-vos pois a Deus, resisti ao diabo, e elle fugirá de vós."
+  },
+  {
+   "ref": "ISA.49.15-16",
+   "book": "Isaías",
+   "chapter": 49,
+   "verses": "15-16",
+   "text": "Porventura pode uma mulher esquecer-se tanto de seu filho que cria, que se não compadeça d’elle, do filho do seu ventre? ora ainda que esta se esquecesse d’elle, comtudo eu me não esquecerei de ti. Eis que em ambas as palmas das minhas mãos te tenho gravado: os teus muros estão continuamente perante mim."
+  },
+  {
+   "ref": "PSA.103.1-2",
+   "book": "Salmos",
+   "chapter": 103,
+   "verses": "1-2",
+   "text": "Bemdize, ó alma minha ao Senhor, e tudo o que ha em mim, bemdiga o seu sancto nome. Bemdize, ó alma minha, ao Senhor, e não te esqueças de nenhum de seus beneficios."
+  },
+  {
+   "ref": "2CO.5.7",
+   "book": "2 Coríntios",
+   "chapter": 5,
+   "verses": "7",
+   "text": "(Porque andamos por fé, e não por vista.)"
+  },
+  {
+   "ref": "JOB.42.2",
+   "book": "Jó",
+   "chapter": 42,
+   "verses": "2",
+   "text": "Bem sei eu que tudo podes, e nenhum dos teus pensamentos pode ser impedido."
+  },
+  {
+   "ref": "HEB.4.12",
+   "book": "Hebreus",
+   "chapter": 4,
+   "verses": "12",
+   "text": "Porque a palavra de Deus é viva e efficaz, e mais penetrante do que espada alguma de dois gumes, e penetra até á divisão da alma e do espirito, e das junturas e medullas, e é apta para discernir os pensamentos e intenções do coração."
+  },
+  {
+   "ref": "PSA.28.7",
+   "book": "Salmos",
+   "chapter": 28,
+   "verses": "7",
+   "text": "O Senhor é a minha força e o meu escudo; n’elle confiou o meu coração, e fui soccorrido: pelo que o meu coração salta de prazer, e com o meu canto o louvarei."
+  },
+  {
+   "ref": "LUK.2.14",
+   "book": "Lucas",
+   "chapter": 2,
+   "verses": "14",
+   "text": "Gloria a Deus nas alturas, paz na terra, boa vontade para os homens."
+  },
+  {
+   "ref": "2CO.4.16-17",
+   "book": "2 Coríntios",
+   "chapter": 4,
+   "verses": "16-17",
+   "text": "Por isso não desfallecemos: mas, ainda que o nosso homem exterior se corrompa, o interior, comtudo, se renova de dia em dia, Porque a nossa leve e momentanea tribulação produz-nos um peso eterno de gloria mui excellente."
+  },
+  {
+   "ref": "JHN.14.6",
+   "book": "João",
+   "chapter": 14,
+   "verses": "6",
+   "text": "Disse-lhe Jesus: Eu sou o caminho, e a verdade e a vida. Ninguem vem ao Pae, senão por mim."
+  },
+  {
+   "ref": "1SA.16.7",
+   "book": "1 Samuel",
+   "chapter": 16,
+   "verses": "7",
+   "text": "Porém o Senhor disse a Samuel: Não attentes para a sua apparencia, nem para a altura da sua estatura, porque o tenho rejeitado, porque o Senhor não vê como vê o homem, pois o homem vê o que está diante dos olhos, porém o Senhor olha para o coração."
+  },
+  {
+   "ref": "PSA.63.1",
+   "book": "Salmos",
+   "chapter": 63,
+   "verses": "1",
+   "text": "Ó Deus, tu és o meu Deus, de madrugada te buscarei: a minha alma tem sêde de ti; a minha carne te deseja muito em uma terra secca e cançada, onde não ha agua."
+  },
+  {
+   "ref": "PSA.133.1",
+   "book": "Salmos",
+   "chapter": 133,
+   "verses": "1",
+   "text": "Oh! quão bom e quão suave é que os irmãos habitem em união."
+  },
+  {
+   "ref": "PSA.30.5",
+   "book": "Salmos",
+   "chapter": 30,
+   "verses": "5",
+   "text": "Porque a sua ira dura só um momento; no seu favor está a vida: o choro pode durar uma noite, mas a alegria vem pela manhã."
+  },
+  {
+   "ref": "1PE.2.24",
+   "book": "1 Pedro",
+   "chapter": 2,
+   "verses": "24",
+   "text": "O qual levou elle mesmo em seu corpo os nossos peccados sobre o madeiro, para que, mortos para os peccados, vivamos para a justiça; por cuja ferida sarastes."
+  },
+  {
+   "ref": "PSA.136.1",
+   "book": "Salmos",
+   "chapter": 136,
+   "verses": "1",
+   "text": "Louvae ao Senhor, porque elle é bom; porque a sua benignidade dura para sempre."
+  },
+  {
+   "ref": "DEU.7.9",
+   "book": "Deuteronômio",
+   "chapter": 7,
+   "verses": "9",
+   "text": "Saberás pois que o Senhor teu Deus é Deus, o Deus fiel, que guarda o concerto e a misericordia até mil gerações aos que o amam e guardam os seus mandamentos."
+  },
+  {
+   "ref": "JAS.1.5",
+   "book": "Tiago",
+   "chapter": 1,
+   "verses": "5",
+   "text": "E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente, e o não lança em rosto, e ser-lhe-ha dada."
+  },
+  {
+   "ref": "JAS.1.17",
+   "book": "Tiago",
+   "chapter": 1,
+   "verses": "17",
+   "text": "Toda a boa dadiva e todo o dom perfeito é do alto, e desce do Pae das luzes, em quem não ha mudança nem sombra de variação."
+  },
+  {
+   "ref": "ECC.12.13",
+   "book": "Eclesiastes",
+   "chapter": 12,
+   "verses": "13",
+   "text": "De tudo o que se tem ouvido, o fim da coisa é: Teme a Deus, e guarda os seus mandamentos; porque isto é o dever de todo o homem."
+  },
+  {
+   "ref": "PSA.5.3",
+   "book": "Salmos",
+   "chapter": 5,
+   "verses": "3",
+   "text": "Pela manhã ouvirás a minha voz, ó Senhor; pela manhã me apresentarei a ti, e vigiarei."
+  },
+  {
+   "ref": "JHN.14.27",
+   "book": "João",
+   "chapter": 14,
+   "verses": "27",
+   "text": "Deixo-vos a paz, a minha paz vos dou: não vol-a dou como o mundo a dá. Não se turbe o vosso coração, nem se atemorize."
+  },
+  {
+   "ref": "ROM.8.32",
+   "book": "Romanos",
+   "chapter": 8,
+   "verses": "32",
+   "text": "Aquelle que nem mesmo a seu proprio Filho poupou, antes o entregou por todos nós, como nos não dará tambem com elle todas as coisas?"
+  },
+  {
+   "ref": "ROM.12.9-10",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "9-10",
+   "text": "O amor seja não fingido. Aborrecei o mal e apegae-vos ao bem. Amae-vos cordealmente uns aos outros com amor fraternal, preferindo-vos em honra uns aos outros."
+  },
+  {
+   "ref": "JER.32.17",
+   "book": "Jeremias",
+   "chapter": 32,
+   "verses": "17",
+   "text": "Ah SENHOR JEHOVAH! eis que tu fizeste os céus e a terra com a tua grande potencia, e com o teu braço estendido: não te é maravilhosa coisa alguma."
+  },
+  {
+   "ref": "1PE.3.15",
+   "book": "1 Pedro",
+   "chapter": 3,
+   "verses": "15",
+   "text": "Antes sanctificae o Senhor Deus em vossos corações; e estae sempre preparados para responder com mansidão e temor a qualquer que vos pedir a razão da esperança que ha em vós."
+  },
+  {
+   "ref": "JOS.1.9",
+   "book": "Josué",
+   "chapter": 1,
+   "verses": "9",
+   "text": "Não t’o mandei eu? esforça-te, e tem bom animo; não pasmes, nem te espantes: porque o Senhor teu Deus é comtigo, por onde quer que andares."
+  },
+  {
+   "ref": "PSA.84.11",
+   "book": "Salmos",
+   "chapter": 84,
+   "verses": "11",
+   "text": "Porque o Senhor Deus é um sol e escudo: o Senhor dará graça e gloria; não retirará bem algum aos que andam na rectidão."
+  },
+  {
+   "ref": "EPH.2.4-5",
+   "book": "Efésios",
+   "chapter": 2,
+   "verses": "4-5",
+   "text": "Porque Deus, que é riquissimo em misericordia, pelo seu muito amor com que nos amou, Estando nós ainda mortos em nossas offensas, nos vivificou juntamente com Christo (pela graça sois salvos)"
+  },
+  {
+   "ref": "EPH.5.1-2",
+   "book": "Efésios",
+   "chapter": 5,
+   "verses": "1-2",
+   "text": "Sêde pois imitadores de Deus, como filhos amados; E andae em amor, como tambem Christo nos amou, e se entregou a si mesmo por nós, em offerta e sacrificio a Deus, em cheiro suave."
+  },
+  {
+   "ref": "LUK.15.10",
+   "book": "Lucas",
+   "chapter": 15,
+   "verses": "10",
+   "text": "Assim vos digo que ha alegria diante dos anjos de Deus sobre um peccador que se arrepende."
+  },
+  {
+   "ref": "PSA.150.6",
+   "book": "Salmos",
+   "chapter": 150,
+   "verses": "6",
+   "text": "Tudo quanto tem folego louve ao Senhor. Louvae ao Senhor."
+  },
+  {
+   "ref": "2CO.13.11",
+   "book": "2 Coríntios",
+   "chapter": 13,
+   "verses": "11",
+   "text": "Quanto ao mais, irmãos, regozijae-vos, sêde perfeitos, sêde consolados, sêde de um mesmo parecer, vivei em paz; e o Deus do amor e da paz será comvosco."
+  },
+  {
+   "ref": "HEB.11.1",
+   "book": "Hebreus",
+   "chapter": 11,
+   "verses": "1",
+   "text": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não vêem."
+  },
+  {
+   "ref": "JER.31.3",
+   "book": "Jeremias",
+   "chapter": 31,
+   "verses": "3",
+   "text": "Ha muito que o Senhor me appareceu, dizendo: Porquanto com amor eterno te amei, por isso com benevolencia te attrahi."
+  },
+  {
+   "ref": "PSA.55.22",
+   "book": "Salmos",
+   "chapter": 55,
+   "verses": "22",
+   "text": "Lança a tua carga sobre o Senhor, e elle te susterá: não permittirá nunca que o justo seja abalado."
+  },
+  {
+   "ref": "ACT.4.12",
+   "book": "Atos",
+   "chapter": 4,
+   "verses": "12",
+   "text": "E em nenhum outro ha salvação, porque tambem debaixo do céu nenhum outro nome ha, dado entre os homens, em que devamos ser salvos."
+  },
+  {
+   "ref": "JHN.10.11",
+   "book": "João",
+   "chapter": 10,
+   "verses": "11",
+   "text": "Eu sou o bom Pastor: o bom Pastor dá a sua vida pelas ovelhas."
+  },
+  {
+   "ref": "PSA.23.4",
+   "book": "Salmos",
+   "chapter": 23,
+   "verses": "4",
+   "text": "Ainda que eu andasse pelo valle da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam."
+  },
+  {
+   "ref": "2CO.4.18",
+   "book": "2 Coríntios",
+   "chapter": 4,
+   "verses": "18",
+   "text": "Não attentando nós nas coisas que se vêem, mas nas que se não vêem; porque as que se vêem são temporaes, e as que se não vêem são eternas."
+  },
+  {
+   "ref": "PSA.119.130",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "130",
+   "text": "A entrada das tuas palavras dá luz, dá entendimento aos simplices."
+  },
+  {
+   "ref": "2CH.7.14",
+   "book": "2 Crônicas",
+   "chapter": 7,
+   "verses": "14",
+   "text": "E se o meu povo, que se chama pelo meu nome, se humilhar, e orar, e buscar a minha face e se converter dos seus maus caminhos, então eu ouvirei dos céus, e perdoarei os seus peccados, e sararei a sua terra."
+  },
+  {
+   "ref": "JHN.3.30",
+   "book": "João",
+   "chapter": 3,
+   "verses": "30",
+   "text": "A elle convem crescer, porém a mim diminuir."
+  },
+  {
+   "ref": "HEB.10.24-25",
+   "book": "Hebreus",
+   "chapter": 10,
+   "verses": "24-25",
+   "text": "E consideremo-nos uns aos outros, para nos estimularmos á caridade e boas obras: Não deixando a nossa reunião, como é o costume de alguns, antes admoestando-nos uns aos outros; e tanto mais, quando virdes que se vae chegando aquelle dia."
+  },
+  {
+   "ref": "PRO.16.24",
+   "book": "Provérbios",
+   "chapter": 16,
+   "verses": "24",
+   "text": "Favo de mel são as palavras suaves, doces para a alma, e saude para os ossos."
+  },
+  {
+   "ref": "HEB.12.11",
+   "book": "Hebreus",
+   "chapter": 12,
+   "verses": "11",
+   "text": "E, na verdade, toda a correcção, ao presente, não parece ser causa de gozo, senão de tristeza, mas depois produz um fructo pacifico de justiça aos exercitados por ella."
+  },
+  {
+   "ref": "HEB.13.15-16",
+   "book": "Hebreus",
+   "chapter": 13,
+   "verses": "15-16",
+   "text": "Portanto offereçamos sempre por elle a Deus sacrificio de louvor, isto é, o fructo dos labios que confessam o seu nome. E não vos esqueçaes da beneficencia e communicação, porque com taes sacrificios Deus se agrada."
+  },
+  {
+   "ref": "PSA.143.10",
+   "book": "Salmos",
+   "chapter": 143,
+   "verses": "10",
+   "text": "Ensina-me a fazer a tua vontade, pois és o meu Deus: o teu Espirito é bom; guia-me por terra plana."
+  },
+  {
+   "ref": "ROM.5.5",
+   "book": "Romanos",
+   "chapter": 5,
+   "verses": "5",
+   "text": "E a esperança não confunde, porquanto o amor de Deus está derramado em nossos corações pelo Espirito Sancto que nos foi dado."
+  },
+  {
+   "ref": "JHN.1.5",
+   "book": "João",
+   "chapter": 1,
+   "verses": "5",
+   "text": "E a luz resplandece nas trevas, e as trevas não a comprehenderam."
+  },
+  {
+   "ref": "PRO.17.17",
+   "book": "Provérbios",
+   "chapter": 17,
+   "verses": "17",
+   "text": "Em todo o tempo ama o amigo; e para a angustia nasce o irmão."
+  },
+  {
+   "ref": "2TH.3.16",
+   "book": "2 Tessalonicenses",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Ora o mesmo Senhor da paz vos dê sempre paz em toda a maneira. O Senhor seja com todos vós."
+  },
+  {
+   "ref": "PRO.3.9-10",
+   "book": "Provérbios",
+   "chapter": 3,
+   "verses": "9-10",
+   "text": "Honra ao Senhor com a tua fazenda, e com as primicias de toda a tua renda. E se encherão os teus celleiros de fartura, e trasbordarão de mosto os teus lagares."
+  },
+  {
+   "ref": "LUK.1.37",
+   "book": "Lucas",
+   "chapter": 1,
+   "verses": "37",
+   "text": "Porque para Deus nada será impossivel."
+  },
+  {
+   "ref": "JHN.10.10",
+   "book": "João",
+   "chapter": 10,
+   "verses": "10",
+   "text": "O ladrão não vem senão a roubar, a matar, e a destruir: eu vim para que tenham vida, e a tenham com abundancia."
+  },
+  {
+   "ref": "LUK.6.27-28",
+   "book": "Lucas",
+   "chapter": 6,
+   "verses": "27-28",
+   "text": "Mas a vós, que ouvis isto, digo: Amae a vossos inimigos, fazei bem aos que vos aborrecem; Bemdizei os que vos maldizem, e orae pelos que vos calumniam."
+  },
+  {
+   "ref": "COL.3.16",
+   "book": "Colossenses",
+   "chapter": 3,
+   "verses": "16",
+   "text": "A palavra de Christo habite em vós abundantemente, em toda a sabedoria, ensinando-vos e admoestando-vos uns aos outros, com palavras, hymnos e canticos espirituaes, cantando ao Senhor com graça em vosso coração."
+  },
+  {
+   "ref": "MAT.24.35",
+   "book": "Mateus",
+   "chapter": 24,
+   "verses": "35",
+   "text": "O céu e a terra passarão, mas as minhas palavras não hão de passar."
+  },
+  {
+   "ref": "GAL.3.28",
+   "book": "Gálatas",
+   "chapter": 3,
+   "verses": "28",
+   "text": "N’isto não ha judeo nem grego; não ha servo nem livre; não ha macho nem femea; porque todos vós sois um em Christo Jesus."
+  },
+  {
+   "ref": "PSA.126.3",
+   "book": "Salmos",
+   "chapter": 126,
+   "verses": "3",
+   "text": "Grandes coisas fez o Senhor por nós, pelas quaes estamos alegres."
+  },
+  {
+   "ref": "JHN.17.3",
+   "book": "João",
+   "chapter": 17,
+   "verses": "3",
+   "text": "E a vida eterna é esta: que te conheçam, a ti só, por unico Deus verdadeiro, e a Jesus Christo, a quem enviaste."
+  },
+  {
+   "ref": "PRO.3.11-12",
+   "book": "Provérbios",
+   "chapter": 3,
+   "verses": "11-12",
+   "text": "Filho meu, não rejeites a correcção do Senhor, nem te enojes da sua reprehensão. Porque o Senhor reprehende aquelle a quem ama, assim como o pae ao filho a quem quer bem."
+  },
+  {
+   "ref": "EPH.5.8",
+   "book": "Efésios",
+   "chapter": 5,
+   "verses": "8",
+   "text": "Porque d’antes ereis trevas, mas agora sois luz no Senhor: andae como filhos da luz."
+  },
+  {
+   "ref": "1CO.3.16",
+   "book": "1 Coríntios",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Não sabeis vós que sois o templo de Deus, e que o Espirito de Deus habita em vós?"
+  },
+  {
+   "ref": "PSA.119.11",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "11",
+   "text": "A tua palavra tenho eu escondido no meu coração, para não peccar contra ti."
+  },
+  {
+   "ref": "JOS.24.15",
+   "book": "Josué",
+   "chapter": 24,
+   "verses": "15",
+   "text": "Porém, se vos parece mal aos vossos olhos servir ao Senhor, escolhei-vos hoje a quem sirvaes: se os deuses a quem serviram vossos paes, que estavam d’além do rio, ou os deuses dos amorrheos, em cuja terra habitaes: porém eu e a minha casa serviremos ao Senhor."
+  },
+  {
+   "ref": "1TI.4.8",
+   "book": "1 Timóteo",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Porque o exercicio corporal para pouco aproveita, mas a piedade para tudo é proveitosa, tendo a promessa da vida presente e da que ha de vir."
+  },
+  {
+   "ref": "LUK.18.27",
+   "book": "Lucas",
+   "chapter": 18,
+   "verses": "27",
+   "text": "E elle disse: As coisas que são impossiveis aos homens são possiveis a Deus."
+  },
+  {
+   "ref": "1TI.6.6-7",
+   "book": "1 Timóteo",
+   "chapter": 6,
+   "verses": "6-7",
+   "text": "Grande ganho é, porém, a piedade com contentamento. Porque nada trouxemos para este mundo, e manifesto é que nada podemos levar d’elle."
+  },
+  {
+   "ref": "PHP.4.13",
+   "book": "Filipenses",
+   "chapter": 4,
+   "verses": "13",
+   "text": "Posso todas as coisas n’aquelle que me fortalece."
+  },
+  {
+   "ref": "PSA.91.1-2",
+   "book": "Salmos",
+   "chapter": 91,
+   "verses": "1-2",
+   "text": "Aquelle que habita no esconderijo do Altissimo, á sombra do Omnipotente descançará. Direi do Senhor: Elle é o meu Deus, o meu refugio, a minha fortaleza, e n’elle confiarei."
+  },
+  {
+   "ref": "1CO.13.6-7",
+   "book": "1 Coríntios",
+   "chapter": 13,
+   "verses": "6-7",
+   "text": "Não folga com a injustiça, porém folga com a verdade; Tudo soffre, tudo crê, tudo espera, tudo supporta."
+  },
+  {
+   "ref": "ISA.26.3",
+   "book": "Isaías",
+   "chapter": 26,
+   "verses": "3",
+   "text": "Tu conservarás em paz aquelle cuja mente está firme em ti, porque confiará em ti."
+  },
+  {
+   "ref": "JAS.3.17",
+   "book": "Tiago",
+   "chapter": 3,
+   "verses": "17",
+   "text": "Mas a sabedoria que do alto vem é, primeiramente, pura, depois pacifica, moderada, tratavel, cheia de misericordia e de bons fructos, sem parcialidade, e sem hypocrisia."
+  },
+  {
+   "ref": "EPH.5.15-16",
+   "book": "Efésios",
+   "chapter": 5,
+   "verses": "15-16",
+   "text": "Portanto, vêde como andaes prudentemente, não como nescios, mas como sabios, Remindo o tempo; porquanto os dias são maus."
+  },
+  {
+   "ref": "1CO.15.57",
+   "book": "1 Coríntios",
+   "chapter": 15,
+   "verses": "57",
+   "text": "Mas graças a Deus que nos dá a victoria por nosso Senhor Jesus Christo."
+  },
+  {
+   "ref": "1SA.2.2",
+   "book": "1 Samuel",
+   "chapter": 2,
+   "verses": "2",
+   "text": "Não ha sancto como é o Senhor; porque não ha outro fóra de ti: e rocha nenhuma ha como o nosso Deus."
+  },
+  {
+   "ref": "RUT.1.16",
+   "book": "Rute",
+   "chapter": 1,
+   "verses": "16",
+   "text": "Disse porém Ruth: Não me instes para que te deixe, e me torne de detraz de ti; porque aonde quer que tu fores irei eu, e onde quer que pousares á noite ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus."
+  },
+  {
+   "ref": "PSA.4.8",
+   "book": "Salmos",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Em paz tambem me deitarei e dormirei, porque só tu, Senhor, me fazes habitar em segurança."
+  },
+  {
+   "ref": "ZEC.4.6",
+   "book": "Zacarias",
+   "chapter": 4,
+   "verses": "6",
+   "text": "E respondeu, e me fallou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violencia, mas sim pelo meu Espirito, diz o Senhor dos Exercitos."
+  },
+  {
+   "ref": "ROM.3.23-24",
+   "book": "Romanos",
+   "chapter": 3,
+   "verses": "23-24",
+   "text": "Porque todos peccaram e destituidos estão da gloria de Deus; Sendo justificados gratuitamente pela sua graça, pela redempção que ha em Christo Jesus."
+  },
+  {
+   "ref": "MAT.17.20",
+   "book": "Mateus",
+   "chapter": 17,
+   "verses": "20",
+   "text": "E Jesus lhes disse: Por causa da vossa pouca fé; porque em verdade vos digo que, se tivesseis fé como um grão de mostarda, dirieis a este monte: Passa d’aqui para acolá: e havia de passar; e nada vos seria impossivel."
+  },
+  {
+   "ref": "MAT.5.16",
+   "book": "Mateus",
+   "chapter": 5,
+   "verses": "16",
+   "text": "Assim resplandeça a vossa luz diante dos homens, para que vejam as vossas boas obras, e glorifiquem a vosso Pae, que está nos céus."
+  },
+  {
+   "ref": "PRO.13.20",
+   "book": "Provérbios",
+   "chapter": 13,
+   "verses": "20",
+   "text": "O que anda com os sabios, ficará sabio, mas o companheiro dos tolos soffrerá severamente."
+  },
+  {
+   "ref": "EPH.1.3",
+   "book": "Efésios",
+   "chapter": 1,
+   "verses": "3",
+   "text": "Bemdito o Deus e Pae de nosso Senhor Jesus Christo, o qual nos abençoou com todas as bençãos espirituaes nos logares celestiaes em Christo."
+  },
+  {
+   "ref": "ISA.30.15",
+   "book": "Isaías",
+   "chapter": 30,
+   "verses": "15",
+   "text": "Porque assim diz o Senhor JEHOVAH, o Sancto d’Israel: Tornando-vos e descançando, ficarieis livres, e no socego e na confiança estaria a vossa força, porém não quizestes."
+  },
+  {
+   "ref": "1CO.13.13",
+   "book": "1 Coríntios",
+   "chapter": 13,
+   "verses": "13",
+   "text": "Agora, pois, permanecem estas tres: a fé, a esperança e a caridade; porém a maior d’estas é a caridade."
+  },
+  {
+   "ref": "GAL.5.22-23",
+   "book": "Gálatas",
+   "chapter": 5,
+   "verses": "22-23",
+   "text": "Mas o fructo do Espirito é caridade, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança. Contra estas coisas não ha lei."
+  },
+  {
+   "ref": "ACT.17.28",
+   "book": "Atos",
+   "chapter": 17,
+   "verses": "28",
+   "text": "Porque n’elle vivemos, e nos movemos, e existimos; como tambem alguns dos vossos poetas disseram: Porque somos tambem sua geração."
+  },
+  {
+   "ref": "PHP.3.13-14",
+   "book": "Filipenses",
+   "chapter": 3,
+   "verses": "13-14",
+   "text": "Irmãos, quanto a mim, não julgo que o haja alcançado; Porém uma coisa faço, e é que, esquecendo-me das coisas que atraz ficam, e avançando para as que estão diante de mim, prosigo para o alvo, ao premio da soberana vocação de Deus em Christo Jesus."
+  },
+  {
+   "ref": "JOB.23.10",
+   "book": "Jó",
+   "chapter": 23,
+   "verses": "10",
+   "text": "Porém elle sabe o meu caminho: prove-me, e sairei como o oiro."
+  },
+  {
+   "ref": "JHN.1.14",
+   "book": "João",
+   "chapter": 1,
+   "verses": "14",
+   "text": "E o Verbo se fez carne, e habitou entre nós, e vimos a sua gloria, como a gloria do unigenito do Pae, cheio de graça e de verdade."
+  },
+  {
+   "ref": "1PE.5.10",
+   "book": "1 Pedro",
+   "chapter": 5,
+   "verses": "10",
+   "text": "Ora o Deus de toda a graça, que em Christo Jesus nos chamou á sua eterna gloria, depois de haverdes padecido um pouco, o mesmo vos aperfeiçoe, confirme, fortifique e estabeleça."
+  },
+  {
+   "ref": "ROM.12.1",
+   "book": "Romanos",
+   "chapter": 12,
+   "verses": "1",
+   "text": "Rogo-vos pois, irmãos, pela compaixão de Deus, que apresenteis os vossos corpos em sacrificio vivo, sancto e agradavel a Deus, que é o vosso culto racional."
+  },
+  {
+   "ref": "2PE.3.18",
+   "book": "2 Pedro",
+   "chapter": 3,
+   "verses": "18",
+   "text": "Antes crescei na graça e conhecimento de nosso Senhor e Salvador, Jesus Christo. A elle seja a gloria, assim agora, como no dia da eternidade. Amen."
+  },
+  {
+   "ref": "HEB.11.6",
+   "book": "Hebreus",
+   "chapter": 11,
+   "verses": "6",
+   "text": "Ora, sem fé é impossivel agradar a Deus: porque é necessario que aquelle que se approxima de Deus creia que elle existe, e que é galardoador dos que o buscam."
+  },
+  {
+   "ref": "LAM.3.25-26",
+   "book": "Lamentações",
+   "chapter": 3,
+   "verses": "25-26",
+   "text": "Bom é o Senhor para os que se ateem a elle, para a alma que o busca. Bom é esperar, e aguardar em silencio a salvação do Senhor."
+  },
+  {
+   "ref": "PSA.33.4",
+   "book": "Salmos",
+   "chapter": 33,
+   "verses": "4",
+   "text": "Porque a palavra do Senhor é recta, e todas as suas obras são fieis."
+  },
+  {
+   "ref": "1JN.4.7-8",
+   "book": "1 João",
+   "chapter": 4,
+   "verses": "7-8",
+   "text": "Amados, amemo-nos uns aos outros; porque a caridade é de Deus; e qualquer que ama é nascido de Deus e conhece a Deus. Aquelle que não ama não tem conhecido a Deus; porque Deus é caridade."
+  },
+  {
+   "ref": "PRO.31.30",
+   "book": "Provérbios",
+   "chapter": 31,
+   "verses": "30",
+   "text": "Sin. Enganosa é a graça e vaidade a formosura, mas a mulher que teme ao Senhor essa será louvada."
+  },
+  {
+   "ref": "1JN.3.1",
+   "book": "1 João",
+   "chapter": 3,
+   "verses": "1",
+   "text": "Vêde quão grande caridade nos tem dado o Pae, que fossemos chamados filhos de Deus. Por isso o mundo nos não conhece; porque o não conhece a elle."
+  },
+  {
+   "ref": "PHP.2.13",
+   "book": "Filipenses",
+   "chapter": 2,
+   "verses": "13",
+   "text": "Porque Deus é o que opera em vós tanto o querer como o effectuar, segundo a sua boa vontade."
+  },
+  {
+   "ref": "JHN.11.25-26",
+   "book": "João",
+   "chapter": 11,
+   "verses": "25-26",
+   "text": "Disse-lhe Jesus: Eu sou a resurreição e a vida; quem crê em mim, ainda que esteja morto, viverá; E todo aquelle que vive, e crê em mim, nunca morrerá. Crês tu isto?"
+  },
+  {
+   "ref": "JHN.14.15",
+   "book": "João",
+   "chapter": 14,
+   "verses": "15",
+   "text": "Se me amaes, guardae os meus mandamentos."
+  },
+  {
+   "ref": "PSA.61.2",
+   "book": "Salmos",
+   "chapter": 61,
+   "verses": "2",
+   "text": "Desde o fim da terra clamarei a ti, quando o meu coração estiver desmaiado; leva-me para a rocha que é mais alta do que eu."
+  },
+  {
+   "ref": "2SA.22.31",
+   "book": "2 Samuel",
+   "chapter": 22,
+   "verses": "31",
+   "text": "O caminho de Deus é perfeito, e a palavra do Senhor refinada; e é o escudo de todos os que n’elle confiam."
+  },
+  {
+   "ref": "JHN.6.35",
+   "book": "João",
+   "chapter": 6,
+   "verses": "35",
+   "text": "E Jesus lhes disse: Eu sou o pão da vida; aquelle que vem a mim não terá fome, e quem crê em mim nunca terá sêde."
+  },
+  {
+   "ref": "EPH.4.2-3",
+   "book": "Efésios",
+   "chapter": 4,
+   "verses": "2-3",
+   "text": "Com toda a humildade e mansidão, com longanimidade, supportando-vos uns aos outros em amor, Procurando guardar a unidade de Espirito pelo vinculo da paz."
+  },
+  {
+   "ref": "LUK.6.31",
+   "book": "Lucas",
+   "chapter": 6,
+   "verses": "31",
+   "text": "E, como vós quereis que os homens vos façam, tambem da mesma maneira lhes fazei vós."
+  },
+  {
+   "ref": "1CH.16.11",
+   "book": "1 Crônicas",
+   "chapter": 16,
+   "verses": "11",
+   "text": "Buscae ao Senhor, e a sua força; buscae a sua face continuamente."
+  },
+  {
+   "ref": "MAT.6.14",
+   "book": "Mateus",
+   "chapter": 6,
+   "verses": "14",
+   "text": "Porque, se perdoardes aos homens as suas offensas, tambem vosso Pae celestial vos perdoará a vós."
+  },
+  {
+   "ref": "LUK.11.28",
+   "book": "Lucas",
+   "chapter": 11,
+   "verses": "28",
+   "text": "Mas elle disse: Antes bemaventurados os que ouvem a palavra de Deus e a guardam."
+  },
+  {
+   "ref": "NEH.8.10",
+   "book": "Neemias",
+   "chapter": 8,
+   "verses": "10",
+   "text": "Disse-lhes mais: Ide, comei as gorduras, e bebei as doçuras, e enviae porções aos que não teem nada preparado para si; porque este dia é consagrado ao nosso Senhor: portanto não vos entristeçaes: porque a alegria do Senhor é a vossa força."
+  },
+  {
+   "ref": "PSA.119.114",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "114",
+   "text": "Tu és o meu refugio e o meu escudo; espero na tua palavra."
+  },
+  {
+   "ref": "PRO.22.6",
+   "book": "Provérbios",
+   "chapter": 22,
+   "verses": "6",
+   "text": "Instrue ao menino conforme o seu caminho; e até quando envelhecer não se desviará d’elle."
+  },
+  {
+   "ref": "JAS.1.19-20",
+   "book": "Tiago",
+   "chapter": 1,
+   "verses": "19-20",
+   "text": "Assim que, meus amados irmãos, todo o homem seja prompto para ouvir, tardio para fallar, tardio para se irar. Porque a ira do homem não opéra a justiça de Deus."
+  },
+  {
+   "ref": "ISA.43.18-19",
+   "book": "Isaías",
+   "chapter": 43,
+   "verses": "18-19",
+   "text": "Não vos lembreis das coisas passadas, nem considereis as antigas. Eis que farei uma coisa nova, agora sairá á luz: porventura não a sabereis? porque porei um caminho no deserto, e rios no ermo."
+  },
+  {
+   "ref": "1CO.10.13",
+   "book": "1 Coríntios",
+   "chapter": 10,
+   "verses": "13",
+   "text": "Não vos tomou tentação, senão humana; porém fiel é Deus, que vos não deixará tentar acima do que podeis, antes com a tentação dará tambem saida, para que a possaes supportar."
+  },
+  {
+   "ref": "PSA.139.23-24",
+   "book": "Salmos",
+   "chapter": 139,
+   "verses": "23-24",
+   "text": "Sonda-me, ó Deus, e conhece o meu coração: prova-me, e conhece os meus pensamentos. E vê se ha em mim algum caminho mau, e guia-me pelo caminho eterno."
+  },
+  {
+   "ref": "PSA.51.12",
+   "book": "Salmos",
+   "chapter": 51,
+   "verses": "12",
+   "text": "Torna a dar-me a alegria da tua salvação, e sustem-me com o teu Espirito voluntario."
+  },
+  {
+   "ref": "JHN.13.34-35",
+   "book": "João",
+   "chapter": 13,
+   "verses": "34-35",
+   "text": "Um novo mandamento vos dou: Que vos ameis uns aos outros, como eu vos amei a vós, que tambem vós uns a outros vos ameis. N’isto todos conhecerão que sois meus discipulos, se vós tiverdes amor uns aos outros."
+  },
+  {
+   "ref": "JER.33.3",
+   "book": "Jeremias",
+   "chapter": 33,
+   "verses": "3",
+   "text": "Clama a mim, e responder-te-hei, e annunciar-te-hei coisas grandes e firmes que não sabes."
+  },
+  {
+   "ref": "GAL.6.10",
+   "book": "Gálatas",
+   "chapter": 6,
+   "verses": "10",
+   "text": "De sorte que, emquanto temos tempo, façamos bem a todos, mas principalmente aos domesticos da fé."
+  },
+  {
+   "ref": "PHP.4.6-7",
+   "book": "Filipenses",
+   "chapter": 4,
+   "verses": "6-7",
+   "text": "De nada estejaes solicitos: antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e supplicas com acção de graças. E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Christo Jesus."
+  },
+  {
+   "ref": "ISA.53.6",
+   "book": "Isaías",
+   "chapter": 53,
+   "verses": "6",
+   "text": "Todos nós andavamos desgarrados como ovelhas; cada um se desviava pelo seu caminho: porém o Senhor fez cair sobre elle a iniquidade de nós todos."
+  },
+  {
+   "ref": "ISA.58.11",
+   "book": "Isaías",
+   "chapter": 58,
+   "verses": "11",
+   "text": "E o Senhor te guiará continuamente, e fartará a tua alma em grandes sequidões, e fortificará os teus ossos; e serás como um jardim regado, e como um manancial de aguas, cujas aguas nunca faltam."
+  },
+  {
+   "ref": "PRO.3.3-4",
+   "book": "Provérbios",
+   "chapter": 3,
+   "verses": "3-4",
+   "text": "Não te desamparem a benignidade e a fidelidade: ata-as ao teu pescoço; escreve-as na taboa do teu coração. E acharás graça e bom entendimento aos olhos de Deus e dos homens."
+  },
+  {
+   "ref": "1JN.1.9",
+   "book": "1 João",
+   "chapter": 1,
+   "verses": "9",
+   "text": "Se confessarmos os nossos peccados, elle é fiel e justo, para nos perdoar os peccados, e purificar-nos de toda a injustiça."
+  },
+  {
+   "ref": "PSA.91.11",
+   "book": "Salmos",
+   "chapter": 91,
+   "verses": "11",
+   "text": "Porque aos seus anjos dará ordem a teu respeito para te guardarem em todos os teus caminhos."
+  },
+  {
+   "ref": "2CH.20.15",
+   "book": "2 Crônicas",
+   "chapter": 20,
+   "verses": "15",
+   "text": "E disse: Dae ouvidos todo o Judah, e vós, moradores de Jerusalem, e tu, ó rei Josaphat: assim o Senhor vos diz: Não temaes, nem vos assusteis por causa d’esta grande multidão; pois a peleja não é vossa, senão de Deus."
+  },
+  {
+   "ref": "COL.2.6-7",
+   "book": "Colossenses",
+   "chapter": 2,
+   "verses": "6-7",
+   "text": "Pois, como recebestes o Senhor Jesus Christo, assim tambem andae n’elle, Arraigados e sobreedificados n’elle, e confirmados na fé, assim como fostes ensinados, abundando em acção de graças."
+  },
+  {
+   "ref": "PRO.15.13",
+   "book": "Provérbios",
+   "chapter": 15,
+   "verses": "13",
+   "text": "O coração alegre aformosea o rosto, mas pela dôr do coração o espirito se abate."
+  },
+  {
+   "ref": "JHN.3.17",
+   "book": "João",
+   "chapter": 3,
+   "verses": "17",
+   "text": "Porque Deus enviou o seu Filho ao mundo, não para que condemnasse o mundo, mas para que o mundo fosse salvo por elle."
+  },
+  {
+   "ref": "PSA.138.8",
+   "book": "Salmos",
+   "chapter": 138,
+   "verses": "8",
+   "text": "O Senhor aperfeiçoará o que me toca; a tua benignidade, ó Senhor, dura para sempre; não desampares as obras das tuas mãos."
+  },
+  {
+   "ref": "LUK.19.10",
+   "book": "Lucas",
+   "chapter": 19,
+   "verses": "10",
+   "text": "Porque o Filho do homem veiu buscar e salvar o que se havia perdido."
+  },
+  {
+   "ref": "PRO.2.6",
+   "book": "Provérbios",
+   "chapter": 2,
+   "verses": "6",
+   "text": "Porque o Senhor é o que dá a sabedoria: da sua bocca é que sae o conhecimento e o entendimento."
+  },
+  {
+   "ref": "MAT.21.22",
+   "book": "Mateus",
+   "chapter": 21,
+   "verses": "22",
+   "text": "E tudo o que pedirdes na oração, crendo, o recebereis."
+  },
+  {
+   "ref": "ROM.15.4",
+   "book": "Romanos",
+   "chapter": 15,
+   "verses": "4",
+   "text": "Porque todas as coisas que d’antes foram escriptas, para nosso ensino foram escriptas, para que pela paciencia e consolação das Escripturas tenhamos esperança."
+  },
+  {
+   "ref": "PRO.27.17",
+   "book": "Provérbios",
+   "chapter": 27,
+   "verses": "17",
+   "text": "Como o ferro com o ferro se aguça, assim o homem aguça o rosto do seu amigo."
+  },
+  {
+   "ref": "MIC.7.7",
+   "book": "Miquéias",
+   "chapter": 7,
+   "verses": "7",
+   "text": "Eu, porém, esperarei no Senhor; esperei no Deus da minha salvação: o meu Deus me ouvirá."
+  },
+  {
+   "ref": "PSA.119.50",
+   "book": "Salmos",
+   "chapter": 119,
+   "verses": "50",
+   "text": "Isto é a minha consolação na minha afflicção, porque a tua palavra me vivificou."
+  },
+  {
+   "ref": "PSA.16.8",
+   "book": "Salmos",
+   "chapter": 16,
+   "verses": "8",
+   "text": "Tenho posto o Senhor continuamente diante de mim: por isso que elle está á minha mão direita, nunca vacillarei."
+  },
+  {
+   "ref": "GEN.1.1",
+   "book": "Gênesis",
+   "chapter": 1,
+   "verses": "1",
+   "text": "No principio creou Deus os céus e a terra."
+  },
+  {
+   "ref": "PSA.27.14",
+   "book": "Salmos",
+   "chapter": 27,
+   "verses": "14",
+   "text": "Espera no Senhor, anima-te, e elle fortalecerá o teu coração; espera pois no Senhor."
+  },
+  {
+   "ref": "MRK.9.23",
+   "book": "Marcos",
+   "chapter": 9,
+   "verses": "23",
+   "text": "E Jesus disse-lhe: Se tu podes crêr; tudo é possível ao que crê."
+  },
+  {
+   "ref": "GAL.6.7",
+   "book": "Gálatas",
+   "chapter": 6,
+   "verses": "7",
+   "text": "Não erreis: Deus não se deixa escarnecer; porque tudo o que o homem semear, isso tambem ceifará."
+  },
+  {
+   "ref": "MRK.12.30-31",
+   "book": "Marcos",
+   "chapter": 12,
+   "verses": "30-31",
+   "text": "Amarás, pois, o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu entendimento, e de todas as tuas forças: este é o primeiro mandamento. E o segundo, similhante a este, é: Amarás o teu proximo como a ti mesmo. Não ha outro mandamento maior do que estes."
+  },
+  {
+   "ref": "ROM.5.3-4",
+   "book": "Romanos",
+   "chapter": 5,
+   "verses": "3-4",
+   "text": "E não sómente isto, mas tambem nos gloriamos nas tribulações; sabendo que a tribulação produz a paciencia, E a paciencia a experiencia, e a experiencia a esperança."
+  },
+  {
+   "ref": "PHP.4.8",
+   "book": "Filipenses",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Quanto ao mais, irmãos, tudo o que é verdadeiro, tudo o que é honesto, tudo o que é justo, tudo o que é puro, tudo o que é amavel, tudo o que é de boa fama, se ha alguma virtude, e se ha algum louvor, n’isso pensae."
+  },
+  {
+   "ref": "1CH.29.11",
+   "book": "1 Crônicas",
+   "chapter": 29,
+   "verses": "11",
+   "text": "Tua é, Senhor, a magnificencia, e o poder, e a honra, e a victoria, e a magestade; porque teu é tudo quanto ha nos céus e na terra; teu é, Senhor, o reino, e tu te exaltaste sobre todos por chefe."
+  },
+  {
+   "ref": "EPH.2.10",
+   "book": "Efésios",
+   "chapter": 2,
+   "verses": "10",
+   "text": "Porque somos feitura sua, creados em Christo Jesus para as boas obras, as quaes Deus preparou para que andassemos n’ellas."
+  },
+  {
+   "ref": "PSA.27.1",
+   "book": "Salmos",
+   "chapter": 27,
+   "verses": "1",
+   "text": "O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força da minha vida; de quem me receiarei?"
+  },
+  {
+   "ref": "ISA.61.1",
+   "book": "Isaías",
+   "chapter": 61,
+   "verses": "1",
+   "text": "O Espirito do Senhor JEHOVAH está sobre mim; porque o Senhor me ungiu, para prégar boas novas aos mansos: enviou-me a restaurar os contritos de coração, a apregoar liberdade aos captivos, e a abertura de prisão aos presos."
+  },
+  {
+   "ref": "LUK.9.23",
+   "book": "Lucas",
+   "chapter": 9,
+   "verses": "23",
+   "text": "E dizia a todos: Se alguem quer vir após mim, negue-se a si mesmo, e tome cada dia a sua cruz, e siga-me."
+  },
+  {
+   "ref": "GAL.5.13",
+   "book": "Gálatas",
+   "chapter": 5,
+   "verses": "13",
+   "text": "Porque vós, irmãos, fostes chamados á liberdade. Não useis da liberdade só para dar occasião á carne, porém servi-vos uns aos outros pela caridade."
+  },
+  {
+   "ref": "ROM.5.1",
+   "book": "Romanos",
+   "chapter": 5,
+   "verses": "1",
+   "text": "Sendo pois justificados pela fé, temos paz com Deus, por nosso Senhor Jesus Christo."
+  },
+  {
+   "ref": "JAS.1.2-3",
+   "book": "Tiago",
+   "chapter": 1,
+   "verses": "2-3",
+   "text": "Meus irmãos, tende grande gozo quando cairdes em varias tentações: Sabendo que a prova da vossa fé obra a paciencia."
+  },
+  {
+   "ref": "PSA.19.1",
+   "book": "Salmos",
+   "chapter": 19,
+   "verses": "1",
+   "text": "Os céus declararam a gloria de Deus e o firmamento annuncia a obra das suas mãos."
+  },
+  {
+   "ref": "GEN.28.15",
+   "book": "Gênesis",
+   "chapter": 28,
+   "verses": "15",
+   "text": "E eis que estou comtigo, e te guardarei por onde quer que fores, e te farei tornar a esta terra: porque te não deixarei, até que te haja feito o que te tenho dito."
+  },
+  {
+   "ref": "ROM.10.9",
+   "book": "Romanos",
+   "chapter": 10,
+   "verses": "9",
+   "text": "A saber: Se com a tua bocca confessares ao Senhor Jesus, e em teu coração crêres que Deus o resuscitou dos mortos, serás salvo."
+  },
+  {
+   "ref": "JAS.5.16",
+   "book": "Tiago",
+   "chapter": 5,
+   "verses": "16",
+   "text": "Confessae as vossas culpas uns aos outros, e orae uns pelos outros para que sareis: a oração efficaz do justo pode muito."
+  },
+  {
+   "ref": "PSA.56.3-4",
+   "book": "Salmos",
+   "chapter": 56,
+   "verses": "3-4",
+   "text": "Em qualquer tempo que eu temer, me confiarei de ti. Em Deus louvarei a sua palavra, em Deus puz a minha confiança; não temerei o que me possa fazer a carne."
+  },
+  {
+   "ref": "MAT.19.14",
+   "book": "Mateus",
+   "chapter": 19,
+   "verses": "14",
+   "text": "Jesus, porém, disse: Deixae os meninos, e não os estorveis de vir a mim; porque de taes é o reino dos céus."
+  },
+  {
+   "ref": "2CO.12.10",
+   "book": "2 Coríntios",
+   "chapter": 12,
+   "verses": "10",
+   "text": "Pelo que sinto prazer nas fraquezas, nas injurias, nas necessidades, nas perseguições, nas angustias por amor de Christo. Porque quando estou fraco então sou forte."
+  },
+  {
+   "ref": "PSA.31.24",
+   "book": "Salmos",
+   "chapter": 31,
+   "verses": "24",
+   "text": "Esforçae-vos, e elle fortalecerá o vosso coração, vós todos que esperaes no Senhor."
+  },
+  {
+   "ref": "PSA.130.5",
+   "book": "Salmos",
+   "chapter": 130,
+   "verses": "5",
+   "text": "Aguardo ao Senhor; a minha alma o aguarda, e espero na sua palavra."
+  },
+  {
+   "ref": "PRO.11.25",
+   "book": "Provérbios",
+   "chapter": 11,
+   "verses": "25",
+   "text": "A alma abençoante engordará, e o que regar, elle tambem será regado."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["VerseWidgetModule"]
+  },
+  "android": {
+    "modules": ["com.cscouto.versewidget.VerseWidgetModule"]
+  }
+}

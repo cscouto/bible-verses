@@ -1,0 +1,3423 @@
+{
+ "id": "bsb",
+ "name": "Berean Standard Bible",
+ "language": "English",
+ "verses": [
+  {
+   "ref": "2TI.1.7",
+   "book": "2 Timothy",
+   "chapter": 1,
+   "verses": "7",
+   "text": "For God has not given us a spirit of fear, but of power, love, and self-control."
+  },
+  {
+   "ref": "PSA.37.5",
+   "book": "Psalms",
+   "chapter": 37,
+   "verses": "5",
+   "text": "Commit your way to the LORD; trust in Him, and He will do it."
+  },
+  {
+   "ref": "ECC.4.9-10",
+   "book": "Ecclesiastes",
+   "chapter": 4,
+   "verses": "9-10",
+   "text": "Two are better than one, because they have a good return for their labor. For if one falls down, his companion can lift him up; but pity the one who falls without another to help him up!"
+  },
+  {
+   "ref": "MAT.6.34",
+   "book": "Matthew",
+   "chapter": 6,
+   "verses": "34",
+   "text": "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Today has enough trouble of its own."
+  },
+  {
+   "ref": "JOL.2.13",
+   "book": "Joel",
+   "chapter": 2,
+   "verses": "13",
+   "text": "So rend your hearts and not your garments, and return to the LORD your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster."
+  },
+  {
+   "ref": "MAT.18.20",
+   "book": "Matthew",
+   "chapter": 18,
+   "verses": "20",
+   "text": "For where two or three gather together in My name, there am I with them."
+  },
+  {
+   "ref": "COL.4.6",
+   "book": "Colossians",
+   "chapter": 4,
+   "verses": "6",
+   "text": "Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone."
+  },
+  {
+   "ref": "PSA.118.24",
+   "book": "Psalms",
+   "chapter": 118,
+   "verses": "24",
+   "text": "This is the day that the LORD has made; we will rejoice and be glad in it."
+  },
+  {
+   "ref": "JHN.16.33",
+   "book": "John",
+   "chapter": 16,
+   "verses": "33",
+   "text": "I have told you these things so that in Me you may have peace. In the world you will have tribulation. But take courage; I have overcome the world!"
+  },
+  {
+   "ref": "PSA.42.1-2",
+   "book": "Psalms",
+   "chapter": 42,
+   "verses": "1-2",
+   "text": "As the deer pants for streams of water, so my soul longs after You, O God. My soul thirsts for God, the living God. When shall I come and appear in God’s presence?"
+  },
+  {
+   "ref": "1PE.2.9",
+   "book": "1 Peter",
+   "chapter": 2,
+   "verses": "9",
+   "text": "But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of Him who called you out of darkness into His marvelous light."
+  },
+  {
+   "ref": "ISA.65.24",
+   "book": "Isaiah",
+   "chapter": 65,
+   "verses": "24",
+   "text": "Even before they call, I will answer, and while they are still speaking, I will hear."
+  },
+  {
+   "ref": "ZEP.3.17",
+   "book": "Zephaniah",
+   "chapter": 3,
+   "verses": "17",
+   "text": "The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing."
+  },
+  {
+   "ref": "PSA.121.7-8",
+   "book": "Psalms",
+   "chapter": 121,
+   "verses": "7-8",
+   "text": "The LORD will guard you from all evil; He will preserve your soul. The LORD will watch over your coming and going, both now and forevermore."
+  },
+  {
+   "ref": "MAT.6.19-21",
+   "book": "Matthew",
+   "chapter": 6,
+   "verses": "19-21",
+   "text": "Do not store up for yourselves treasures on earth, where moth and rust destroy, and where thieves break in and steal. But store up for yourselves treasures in heaven, where moth and rust do not destroy, and where thieves do not break in and steal. For where your treasure is, there your heart will be also."
+  },
+  {
+   "ref": "COL.3.14",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "14",
+   "text": "And over all these virtues put on love, which is the bond of perfect unity."
+  },
+  {
+   "ref": "ISA.41.10",
+   "book": "Isaiah",
+   "chapter": 41,
+   "verses": "10",
+   "text": "Do not fear, for I am with you; do not be afraid, for I am your God. I will strengthen you; I will surely help you; I will uphold you with My right hand of righteousness."
+  },
+  {
+   "ref": "2TI.4.7-8",
+   "book": "2 Timothy",
+   "chapter": 4,
+   "verses": "7-8",
+   "text": "I have fought the good fight, I have finished the race, I have kept the faith. From now on there is laid up for me the crown of righteousness, which the Lord, the righteous Judge, will award to me on that day—and not only to me, but to all who crave His appearing."
+  },
+  {
+   "ref": "COL.3.1-2",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "1-2",
+   "text": "Therefore, since you have been raised with Christ, strive for the things above, where Christ is seated at the right hand of God. Set your minds on things above, not on earthly things."
+  },
+  {
+   "ref": "JER.17.7-8",
+   "book": "Jeremiah",
+   "chapter": 17,
+   "verses": "7-8",
+   "text": "But blessed is the man who trusts in the LORD, whose confidence is in Him. He is like a tree planted by the waters that sends out its roots toward the stream. It does not fear when the heat comes, and its leaves are always green. It does not worry in a year of drought, nor does it cease to produce fruit."
+  },
+  {
+   "ref": "PSA.119.105",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "105",
+   "text": "Your word is a lamp to my feet and a light to my path."
+  },
+  {
+   "ref": "ACT.20.24",
+   "book": "Acts",
+   "chapter": 20,
+   "verses": "24",
+   "text": "But I consider my life of no value to me, if only I may finish my course and complete the ministry I have received from the Lord Jesus—the ministry of testifying to the good news of God’s grace."
+  },
+  {
+   "ref": "TIT.2.11-12",
+   "book": "Titus",
+   "chapter": 2,
+   "verses": "11-12",
+   "text": "For the grace of God has appeared, bringing salvation to everyone. It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age."
+  },
+  {
+   "ref": "1JN.3.16",
+   "book": "1 John",
+   "chapter": 3,
+   "verses": "16",
+   "text": "By this we know what love is: Jesus laid down His life for us, and we ought to lay down our lives for our brothers."
+  },
+  {
+   "ref": "1JN.1.7",
+   "book": "1 John",
+   "chapter": 1,
+   "verses": "7",
+   "text": "But if we walk in the light as He is in the light, we have fellowship with one another, and the blood of Jesus His Son cleanses us from all sin."
+  },
+  {
+   "ref": "ROM.15.13",
+   "book": "Romans",
+   "chapter": 15,
+   "verses": "13",
+   "text": "Now may the God of hope fill you with all joy and peace as you believe in Him, so that you may overflow with hope by the power of the Holy Spirit."
+  },
+  {
+   "ref": "GAL.2.20",
+   "book": "Galatians",
+   "chapter": 2,
+   "verses": "20",
+   "text": "I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me."
+  },
+  {
+   "ref": "2CO.5.21",
+   "book": "2 Corinthians",
+   "chapter": 5,
+   "verses": "21",
+   "text": "God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God."
+  },
+  {
+   "ref": "ISA.53.5",
+   "book": "Isaiah",
+   "chapter": 53,
+   "verses": "5",
+   "text": "But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed."
+  },
+  {
+   "ref": "PSA.119.18",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "18",
+   "text": "Open my eyes that I may see wondrous things from Your law."
+  },
+  {
+   "ref": "1TI.2.5",
+   "book": "1 Timothy",
+   "chapter": 2,
+   "verses": "5",
+   "text": "For there is one God, and there is one mediator between God and men, the man Christ Jesus."
+  },
+  {
+   "ref": "PSA.119.165",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "165",
+   "text": "Abundant peace belongs to those who love Your instruction; nothing can make them stumble."
+  },
+  {
+   "ref": "PSA.16.11",
+   "book": "Psalms",
+   "chapter": 16,
+   "verses": "11",
+   "text": "You have made known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand."
+  },
+  {
+   "ref": "COL.3.23-24",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "23-24",
+   "text": "Whatever you do, work at it with your whole being, for the Lord and not for men, because you know that you will receive an inheritance from the Lord as your reward. It is the Lord Christ you are serving."
+  },
+  {
+   "ref": "HAB.3.19",
+   "book": "Habakkuk",
+   "chapter": 3,
+   "verses": "19",
+   "text": "GOD the Lord is my strength; He makes my feet like those of a deer; He makes me walk upon the heights! For the choirmaster. With stringed instruments."
+  },
+  {
+   "ref": "ROM.8.37",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "37",
+   "text": "No, in all these things we are more than conquerors through Him who loved us."
+  },
+  {
+   "ref": "PSA.111.10",
+   "book": "Psalms",
+   "chapter": 111,
+   "verses": "10",
+   "text": "The fear of the LORD is the beginning of wisdom; all who follow His precepts gain rich understanding. His praise endures forever!"
+  },
+  {
+   "ref": "MRK.16.15",
+   "book": "Mark",
+   "chapter": 16,
+   "verses": "15",
+   "text": "And He said to them, Go into all the world and preach the gospel to every creature."
+  },
+  {
+   "ref": "PRO.16.3",
+   "book": "Proverbs",
+   "chapter": 16,
+   "verses": "3",
+   "text": "Commit your works to the LORD and your plans will be achieved."
+  },
+  {
+   "ref": "ISA.55.6",
+   "book": "Isaiah",
+   "chapter": 55,
+   "verses": "6",
+   "text": "Seek the LORD while He may be found; call on Him while He is near."
+  },
+  {
+   "ref": "PSA.143.8",
+   "book": "Psalms",
+   "chapter": 143,
+   "verses": "8",
+   "text": "Let me hear Your loving devotion in the morning, for I have put my trust in You. Teach me the way I should walk, for to You I lift up my soul."
+  },
+  {
+   "ref": "JHN.15.12-13",
+   "book": "John",
+   "chapter": 15,
+   "verses": "12-13",
+   "text": "This is My commandment, that you love one another as I have loved you. Greater love has no one than this, that he lay down his life for his friends."
+  },
+  {
+   "ref": "1PE.1.3",
+   "book": "1 Peter",
+   "chapter": 1,
+   "verses": "3",
+   "text": "Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead."
+  },
+  {
+   "ref": "2CO.12.9",
+   "book": "2 Corinthians",
+   "chapter": 12,
+   "verses": "9",
+   "text": "But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me."
+  },
+  {
+   "ref": "PSA.147.3",
+   "book": "Psalms",
+   "chapter": 147,
+   "verses": "3",
+   "text": "He heals the brokenhearted and binds up their wounds."
+  },
+  {
+   "ref": "LUK.12.32",
+   "book": "Luke",
+   "chapter": 12,
+   "verses": "32",
+   "text": "Do not be afraid, little flock, for your Father is pleased to give you the kingdom."
+  },
+  {
+   "ref": "DAN.2.20-21",
+   "book": "Daniel",
+   "chapter": 2,
+   "verses": "20-21",
+   "text": "And declared: Blessed be the name of God forever and ever, for wisdom and power belong to Him. He changes the times and seasons; He removes kings and establishes them. He gives wisdom to the wise and knowledge to the discerning."
+  },
+  {
+   "ref": "MAT.7.7-8",
+   "book": "Matthew",
+   "chapter": 7,
+   "verses": "7-8",
+   "text": "Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you. For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be opened."
+  },
+  {
+   "ref": "MIC.6.8",
+   "book": "Micah",
+   "chapter": 6,
+   "verses": "8",
+   "text": "He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?"
+  },
+  {
+   "ref": "JHN.8.36",
+   "book": "John",
+   "chapter": 8,
+   "verses": "36",
+   "text": "So if the Son sets you free, you will be free indeed."
+  },
+  {
+   "ref": "MRK.10.27",
+   "book": "Mark",
+   "chapter": 10,
+   "verses": "27",
+   "text": "Jesus looked at them and said, “With man this is impossible, but not with God. For all things are possible with God.”"
+  },
+  {
+   "ref": "ROM.12.21",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "21",
+   "text": "Do not be overcome by evil, but overcome evil with good."
+  },
+  {
+   "ref": "2CO.1.3-4",
+   "book": "2 Corinthians",
+   "chapter": 1,
+   "verses": "3-4",
+   "text": "Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and the God of all comfort, who comforts us in all our troubles, so that we can comfort those in any trouble with the comfort we ourselves have received from God."
+  },
+  {
+   "ref": "1JN.4.19",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "19",
+   "text": "We love because He first loved us."
+  },
+  {
+   "ref": "EPH.6.10-11",
+   "book": "Ephesians",
+   "chapter": 6,
+   "verses": "10-11",
+   "text": "Finally, be strong in the Lord and in His mighty power. Put on the full armor of God, so that you can make your stand against the devil’s schemes."
+  },
+  {
+   "ref": "MAL.3.6",
+   "book": "Malachi",
+   "chapter": 3,
+   "verses": "6",
+   "text": "Because I, the LORD, do not change, you descendants of Jacob have not been destroyed."
+  },
+  {
+   "ref": "PSA.121.1-2",
+   "book": "Psalms",
+   "chapter": 121,
+   "verses": "1-2",
+   "text": "I lift up my eyes to the hills. From where does my help come? My help comes from the LORD, the Maker of heaven and earth."
+  },
+  {
+   "ref": "PHP.4.19",
+   "book": "Philippians",
+   "chapter": 4,
+   "verses": "19",
+   "text": "And my God will supply all your needs according to His glorious riches in Christ Jesus."
+  },
+  {
+   "ref": "1CH.16.34",
+   "book": "1 Chronicles",
+   "chapter": 16,
+   "verses": "34",
+   "text": "Give thanks to the LORD, for He is good; His loving devotion endures forever."
+  },
+  {
+   "ref": "ISA.25.1",
+   "book": "Isaiah",
+   "chapter": 25,
+   "verses": "1",
+   "text": "O LORD, You are my God! I will exalt You; I will praise Your name. For You have worked wonders— plans formed long ago— in perfect faithfulness."
+  },
+  {
+   "ref": "MAT.5.9",
+   "book": "Matthew",
+   "chapter": 5,
+   "verses": "9",
+   "text": "Blessed are the peacemakers, for they will be called sons of God."
+  },
+  {
+   "ref": "GAL.5.1",
+   "book": "Galatians",
+   "chapter": 5,
+   "verses": "1",
+   "text": "It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery."
+  },
+  {
+   "ref": "ISA.54.10",
+   "book": "Isaiah",
+   "chapter": 54,
+   "verses": "10",
+   "text": "Though the mountains may be removed and the hills may be shaken, My loving devotion will not depart from you, and My covenant of peace will not be broken, says the LORD, who has compassion on you."
+  },
+  {
+   "ref": "2CH.16.9",
+   "book": "2 Chronicles",
+   "chapter": 16,
+   "verses": "9",
+   "text": "For the eyes of the LORD roam to and fro over all the earth, to show Himself strong on behalf of those whose hearts are fully devoted to Him. You have acted foolishly in this matter. From now on, therefore, you will be at war."
+  },
+  {
+   "ref": "PSA.71.5",
+   "book": "Psalms",
+   "chapter": 71,
+   "verses": "5",
+   "text": "For You are my hope, O Lord GOD, my confidence from my youth."
+  },
+  {
+   "ref": "PHP.2.14-15",
+   "book": "Philippians",
+   "chapter": 2,
+   "verses": "14-15",
+   "text": "Do everything without complaining or arguing, so that you may be blameless and pure, children of God without fault in a crooked and perverse generation, in which you shine as lights in the world."
+  },
+  {
+   "ref": "PSA.29.11",
+   "book": "Psalms",
+   "chapter": 29,
+   "verses": "11",
+   "text": "The LORD gives His people strength; the LORD blesses His people with peace."
+  },
+  {
+   "ref": "NAM.1.7",
+   "book": "Nahum",
+   "chapter": 1,
+   "verses": "7",
+   "text": "The LORD is good, a stronghold in the day of distress; He cares for those who trust in Him."
+  },
+  {
+   "ref": "PHP.1.6",
+   "book": "Philippians",
+   "chapter": 1,
+   "verses": "6",
+   "text": "Being confident of this, that He who began a good work in you will carry it on to completion until the day of Christ Jesus."
+  },
+  {
+   "ref": "JHN.15.4",
+   "book": "John",
+   "chapter": 15,
+   "verses": "4",
+   "text": "Remain in Me, and I will remain in you. Just as no branch can bear fruit by itself unless it remains in the vine, neither can you bear fruit unless you remain in Me."
+  },
+  {
+   "ref": "MAT.5.8",
+   "book": "Matthew",
+   "chapter": 5,
+   "verses": "8",
+   "text": "Blessed are the pure in heart, for they will see God."
+  },
+  {
+   "ref": "MAT.25.40",
+   "book": "Matthew",
+   "chapter": 25,
+   "verses": "40",
+   "text": "And the King will reply, ‘Truly I tell you, whatever you did for one of the least of these brothers of Mine, you did for Me.’"
+  },
+  {
+   "ref": "PSA.100.4-5",
+   "book": "Psalms",
+   "chapter": 100,
+   "verses": "4-5",
+   "text": "Enter His gates with thanksgiving and His courts with praise; give thanks to Him and bless His name. For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations."
+  },
+  {
+   "ref": "PSA.34.4",
+   "book": "Psalms",
+   "chapter": 34,
+   "verses": "4",
+   "text": "I sought the LORD, and He answered me; He delivered me from all my fears."
+  },
+  {
+   "ref": "DEU.6.4-5",
+   "book": "Deuteronomy",
+   "chapter": 6,
+   "verses": "4-5",
+   "text": "Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+  },
+  {
+   "ref": "PSA.33.20-22",
+   "book": "Psalms",
+   "chapter": 33,
+   "verses": "20-22",
+   "text": "Our soul waits for the LORD; He is our help and our shield. For our hearts rejoice in Him, since we trust in His holy name. May Your loving devotion rest on us, O LORD, as we put our hope in You."
+  },
+  {
+   "ref": "JHN.20.29",
+   "book": "John",
+   "chapter": 20,
+   "verses": "29",
+   "text": "Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.”"
+  },
+  {
+   "ref": "PSA.90.12",
+   "book": "Psalms",
+   "chapter": 90,
+   "verses": "12",
+   "text": "So teach us to number our days, that we may present a heart of wisdom."
+  },
+  {
+   "ref": "ROM.6.23",
+   "book": "Romans",
+   "chapter": 6,
+   "verses": "23",
+   "text": "For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord."
+  },
+  {
+   "ref": "HEB.13.6",
+   "book": "Hebrews",
+   "chapter": 13,
+   "verses": "6",
+   "text": "So we say with confidence: “The Lord is my helper; I will not be afraid. What can man do to me?”"
+  },
+  {
+   "ref": "PRO.3.24",
+   "book": "Proverbs",
+   "chapter": 3,
+   "verses": "24",
+   "text": "When you lie down, you will not be afraid; when you rest, your sleep will be sweet."
+  },
+  {
+   "ref": "PRO.21.21",
+   "book": "Proverbs",
+   "chapter": 21,
+   "verses": "21",
+   "text": "He who pursues righteousness and loving devotion finds life, righteousness, and honor."
+  },
+  {
+   "ref": "PSA.118.14",
+   "book": "Psalms",
+   "chapter": 118,
+   "verses": "14",
+   "text": "The LORD is my strength and my song, and He has become my salvation."
+  },
+  {
+   "ref": "HEB.12.1-2",
+   "book": "Hebrews",
+   "chapter": 12,
+   "verses": "1-2",
+   "text": "Therefore, since we are surrounded by such a great cloud of witnesses, let us throw off every encumbrance and the sin that so easily entangles, and let us run with endurance the race set out for us. Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God."
+  },
+  {
+   "ref": "PSA.127.1",
+   "book": "Psalms",
+   "chapter": 127,
+   "verses": "1",
+   "text": "Unless the LORD builds the house, its builders labor in vain; unless the LORD protects the city, its watchmen stand guard in vain."
+  },
+  {
+   "ref": "ISA.26.4",
+   "book": "Isaiah",
+   "chapter": 26,
+   "verses": "4",
+   "text": "Trust in the LORD forever, because GOD the LORD is the Rock eternal."
+  },
+  {
+   "ref": "MAT.7.24",
+   "book": "Matthew",
+   "chapter": 7,
+   "verses": "24",
+   "text": "Therefore everyone who hears these words of Mine and acts on them is like a wise man who built his house on the rock."
+  },
+  {
+   "ref": "PRO.30.5",
+   "book": "Proverbs",
+   "chapter": 30,
+   "verses": "5",
+   "text": "Every word of God is flawless; He is a shield to those who take refuge in Him."
+  },
+  {
+   "ref": "JHN.15.5",
+   "book": "John",
+   "chapter": 15,
+   "verses": "5",
+   "text": "I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing."
+  },
+  {
+   "ref": "2PE.1.3",
+   "book": "2 Peter",
+   "chapter": 1,
+   "verses": "3",
+   "text": "His divine power has given us everything we need for life and godliness through the knowledge of Him who called us by His own glory and excellence."
+  },
+  {
+   "ref": "MRK.10.45",
+   "book": "Mark",
+   "chapter": 10,
+   "verses": "45",
+   "text": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many."
+  },
+  {
+   "ref": "LUK.12.34",
+   "book": "Luke",
+   "chapter": 12,
+   "verses": "34",
+   "text": "For where your treasure is, there your heart will be also."
+  },
+  {
+   "ref": "ROM.13.10",
+   "book": "Romans",
+   "chapter": 13,
+   "verses": "10",
+   "text": "Love does no wrong to its neighbor. Therefore love is the fulfillment of the law."
+  },
+  {
+   "ref": "PSA.107.8-9",
+   "book": "Psalms",
+   "chapter": 107,
+   "verses": "8-9",
+   "text": "Let them give thanks to the LORD for His loving devotion and His wonders to the sons of men. For He satisfies the thirsty and fills the hungry with good things."
+  },
+  {
+   "ref": "PSA.40.1-2",
+   "book": "Psalms",
+   "chapter": 40,
+   "verses": "1-2",
+   "text": "I waited patiently for the LORD; He inclined to me and heard my cry. He lifted me up from the pit of despair, out of the miry clay; He set my feet upon a rock, and made my footsteps firm."
+  },
+  {
+   "ref": "PRO.18.10",
+   "book": "Proverbs",
+   "chapter": 18,
+   "verses": "10",
+   "text": "The name of the LORD is a strong tower; the righteous run to it and are safe."
+  },
+  {
+   "ref": "ISA.9.6",
+   "book": "Isaiah",
+   "chapter": 9,
+   "verses": "6",
+   "text": "For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+  },
+  {
+   "ref": "2CO.9.6",
+   "book": "2 Corinthians",
+   "chapter": 9,
+   "verses": "6",
+   "text": "Remember this: Whoever sows sparingly will also reap sparingly, and whoever sows generously will also reap generously."
+  },
+  {
+   "ref": "PRO.16.9",
+   "book": "Proverbs",
+   "chapter": 16,
+   "verses": "9",
+   "text": "A man’s heart plans his course, but the LORD determines his steps."
+  },
+  {
+   "ref": "EPH.4.32",
+   "book": "Ephesians",
+   "chapter": 4,
+   "verses": "32",
+   "text": "Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you."
+  },
+  {
+   "ref": "ISA.40.28-29",
+   "book": "Isaiah",
+   "chapter": 40,
+   "verses": "28-29",
+   "text": "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth. He will not grow tired or weary; His understanding is beyond searching out. He gives power to the faint and increases the strength of the weak."
+  },
+  {
+   "ref": "1CO.10.31",
+   "book": "1 Corinthians",
+   "chapter": 10,
+   "verses": "31",
+   "text": "So whether you eat or drink or whatever you do, do it all to the glory of God."
+  },
+  {
+   "ref": "LAM.3.22-23",
+   "book": "Lamentations",
+   "chapter": 3,
+   "verses": "22-23",
+   "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!"
+  },
+  {
+   "ref": "2CO.9.7",
+   "book": "2 Corinthians",
+   "chapter": 9,
+   "verses": "7",
+   "text": "Each one should give what he has decided in his heart to give, not out of regret or compulsion. For God loves a cheerful giver."
+  },
+  {
+   "ref": "ISA.30.21",
+   "book": "Isaiah",
+   "chapter": 30,
+   "verses": "21",
+   "text": "And whether you turn to the right or to the left, your ears will hear this command behind you: “This is the way. Walk in it.”"
+  },
+  {
+   "ref": "ISA.60.1",
+   "book": "Isaiah",
+   "chapter": 60,
+   "verses": "1",
+   "text": "Arise, shine, for your light has come, and the glory of the LORD rises upon you."
+  },
+  {
+   "ref": "LUK.6.37",
+   "book": "Luke",
+   "chapter": 6,
+   "verses": "37",
+   "text": "Do not judge, and you will not be judged. Do not condemn, and you will not be condemned. Forgive, and you will be forgiven."
+  },
+  {
+   "ref": "1JN.2.17",
+   "book": "1 John",
+   "chapter": 2,
+   "verses": "17",
+   "text": "The world is passing away, along with its desires; but whoever does the will of God remains forever."
+  },
+  {
+   "ref": "ISA.40.8",
+   "book": "Isaiah",
+   "chapter": 40,
+   "verses": "8",
+   "text": "The grass withers and the flowers fall, but the word of our God stands forever."
+  },
+  {
+   "ref": "JHN.15.9",
+   "book": "John",
+   "chapter": 15,
+   "verses": "9",
+   "text": "As the Father has loved Me, so have I loved you. Remain in My love."
+  },
+  {
+   "ref": "1JN.5.4",
+   "book": "1 John",
+   "chapter": 5,
+   "verses": "4",
+   "text": "Because everyone born of God overcomes the world. And this is the victory that has overcome the world: our faith."
+  },
+  {
+   "ref": "JHN.17.17",
+   "book": "John",
+   "chapter": 17,
+   "verses": "17",
+   "text": "Sanctify them by the truth; Your word is truth."
+  },
+  {
+   "ref": "PSA.95.1-2",
+   "book": "Psalms",
+   "chapter": 95,
+   "verses": "1-2",
+   "text": "Come, let us sing for joy to the LORD; let us shout to the Rock of our salvation! Let us enter His presence with thanksgiving; let us make a joyful noise to Him in song."
+  },
+  {
+   "ref": "ROM.8.38-39",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "38-39",
+   "text": "For I am convinced that neither death nor life, neither angels nor principalities, neither the present nor the future, nor any powers, neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord."
+  },
+  {
+   "ref": "JHN.14.1",
+   "book": "John",
+   "chapter": 14,
+   "verses": "1",
+   "text": "Do not let your hearts be troubled. You believe in God; believe in Me as well."
+  },
+  {
+   "ref": "1JN.3.18",
+   "book": "1 John",
+   "chapter": 3,
+   "verses": "18",
+   "text": "Little children, let us love not in word and speech, but in action and truth."
+  },
+  {
+   "ref": "MAT.16.26",
+   "book": "Matthew",
+   "chapter": 16,
+   "verses": "26",
+   "text": "What will it profit a man if he gains the whole world, yet forfeits his soul? Or what can a man give in exchange for his soul?"
+  },
+  {
+   "ref": "ROM.1.16",
+   "book": "Romans",
+   "chapter": 1,
+   "verses": "16",
+   "text": "I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek."
+  },
+  {
+   "ref": "PSA.9.9-10",
+   "book": "Psalms",
+   "chapter": 9,
+   "verses": "9-10",
+   "text": "The LORD is a refuge for the oppressed, a stronghold in times of trouble. Those who know Your name trust in You, for You, O LORD, have not forsaken those who seek You."
+  },
+  {
+   "ref": "JOB.12.10",
+   "book": "Job",
+   "chapter": 12,
+   "verses": "10",
+   "text": "The life of every living thing is in His hand, as well as the breath of all mankind."
+  },
+  {
+   "ref": "ROM.12.18",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "18",
+   "text": "If it is possible on your part, live at peace with everyone."
+  },
+  {
+   "ref": "PRO.3.5-6",
+   "book": "Proverbs",
+   "chapter": 3,
+   "verses": "5-6",
+   "text": "Trust in the LORD with all your heart, and lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight."
+  },
+  {
+   "ref": "PSA.68.19",
+   "book": "Psalms",
+   "chapter": 68,
+   "verses": "19",
+   "text": "Blessed be the Lord, who daily bears our burden, the God of our salvation. Selah."
+  },
+  {
+   "ref": "PRO.12.25",
+   "book": "Proverbs",
+   "chapter": 12,
+   "verses": "25",
+   "text": "Anxiety weighs down the heart of a man, but a good word cheers it up."
+  },
+  {
+   "ref": "1CO.9.24",
+   "book": "1 Corinthians",
+   "chapter": 9,
+   "verses": "24",
+   "text": "Do you not know that in a race all the runners run, but only one receives the prize? Run in such a way as to take the prize."
+  },
+  {
+   "ref": "PSA.84.10",
+   "book": "Psalms",
+   "chapter": 84,
+   "verses": "10",
+   "text": "For better is one day in Your courts than a thousand elsewhere. I would rather be a doorkeeper in the house of my God than dwell in the tents of the wicked."
+  },
+  {
+   "ref": "ISA.44.22",
+   "book": "Isaiah",
+   "chapter": 44,
+   "verses": "22",
+   "text": "I have blotted out your transgressions like a cloud, and your sins like a mist. Return to Me, for I have redeemed you."
+  },
+  {
+   "ref": "1TI.1.15",
+   "book": "1 Timothy",
+   "chapter": 1,
+   "verses": "15",
+   "text": "This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst."
+  },
+  {
+   "ref": "JAS.1.22",
+   "book": "James",
+   "chapter": 1,
+   "verses": "22",
+   "text": "Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves."
+  },
+  {
+   "ref": "PSA.34.18",
+   "book": "Psalms",
+   "chapter": 34,
+   "verses": "18",
+   "text": "The LORD is near to the brokenhearted; He saves the contrite in spirit."
+  },
+  {
+   "ref": "NUM.6.24-26",
+   "book": "Numbers",
+   "chapter": 6,
+   "verses": "24-26",
+   "text": "‘May the LORD bless you and keep you; may the LORD cause His face to shine upon you and be gracious to you; may the LORD lift up His countenance toward you and give you peace.’"
+  },
+  {
+   "ref": "REV.22.13",
+   "book": "Revelation",
+   "chapter": 22,
+   "verses": "13",
+   "text": "I am the Alpha and the Omega, the First and the Last, the Beginning and the End."
+  },
+  {
+   "ref": "2CO.3.17",
+   "book": "2 Corinthians",
+   "chapter": 3,
+   "verses": "17",
+   "text": "Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom."
+  },
+  {
+   "ref": "PSA.103.8",
+   "book": "Psalms",
+   "chapter": 103,
+   "verses": "8",
+   "text": "The LORD is compassionate and gracious, slow to anger, abounding in loving devotion."
+  },
+  {
+   "ref": "EZK.36.26",
+   "book": "Ezekiel",
+   "chapter": 36,
+   "verses": "26",
+   "text": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh."
+  },
+  {
+   "ref": "1CO.13.1",
+   "book": "1 Corinthians",
+   "chapter": 13,
+   "verses": "1",
+   "text": "If I speak in the tongues of men and of angels, but have not love, I am only a ringing gong or a clanging cymbal."
+  },
+  {
+   "ref": "JAS.1.12",
+   "book": "James",
+   "chapter": 1,
+   "verses": "12",
+   "text": "Blessed is the man who perseveres under trial, because when he has stood the test, he will receive the crown of life that God has promised to those who love Him."
+  },
+  {
+   "ref": "HOS.6.3",
+   "book": "Hosea",
+   "chapter": 6,
+   "verses": "3",
+   "text": "So let us know— let us press on to know the LORD. As surely as the sun rises, He will appear; He will come to us like the rain, like the spring showers that water the earth."
+  },
+  {
+   "ref": "ROM.12.2",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "2",
+   "text": "Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God."
+  },
+  {
+   "ref": "JHN.8.12",
+   "book": "John",
+   "chapter": 8,
+   "verses": "12",
+   "text": "Once again, Jesus spoke to the people and said, “I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.”"
+  },
+  {
+   "ref": "MAT.7.12",
+   "book": "Matthew",
+   "chapter": 7,
+   "verses": "12",
+   "text": "In everything, then, do to others as you would have them do to you. For this is the essence of the Law and the Prophets."
+  },
+  {
+   "ref": "MAT.11.28-30",
+   "book": "Matthew",
+   "chapter": 11,
+   "verses": "28-30",
+   "text": "Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me; for I am gentle and humble in heart, and you will find rest for your souls. For My yoke is easy and My burden is light."
+  },
+  {
+   "ref": "COL.4.2",
+   "book": "Colossians",
+   "chapter": 4,
+   "verses": "2",
+   "text": "Devote yourselves to prayer, being watchful and thankful."
+  },
+  {
+   "ref": "1JN.5.14-15",
+   "book": "1 John",
+   "chapter": 5,
+   "verses": "14-15",
+   "text": "And this is the confidence that we have before Him: If we ask anything according to His will, He hears us. And if we know that He hears us in whatever we ask, we know that we already possess what we have asked of Him."
+  },
+  {
+   "ref": "PRO.10.12",
+   "book": "Proverbs",
+   "chapter": 10,
+   "verses": "12",
+   "text": "Hatred stirs up dissension, but love covers all transgressions."
+  },
+  {
+   "ref": "PSA.118.6",
+   "book": "Psalms",
+   "chapter": 118,
+   "verses": "6",
+   "text": "The LORD is on my side; I will not be afraid. What can man do to me?"
+  },
+  {
+   "ref": "PSA.23.6",
+   "book": "Psalms",
+   "chapter": 23,
+   "verses": "6",
+   "text": "Surely goodness and mercy will follow me all the days of my life, and I will dwell in the house of the LORD forever."
+  },
+  {
+   "ref": "PSA.1.1-2",
+   "book": "Psalms",
+   "chapter": 1,
+   "verses": "1-2",
+   "text": "Blessed is the man who does not walk in the counsel of the wicked, or set foot on the path of sinners, or sit in the seat of mockers. But his delight is in the Law of the LORD, and on His law he meditates day and night."
+  },
+  {
+   "ref": "PSA.50.15",
+   "book": "Psalms",
+   "chapter": 50,
+   "verses": "15",
+   "text": "Call upon Me in the day of trouble; I will deliver you, and you will honor Me."
+  },
+  {
+   "ref": "PSA.139.13-14",
+   "book": "Psalms",
+   "chapter": 139,
+   "verses": "13-14",
+   "text": "For You formed my inmost being; You knit me together in my mother’s womb. I praise You, for I am fearfully and wonderfully made. Marvelous are Your works, and I know this very well."
+  },
+  {
+   "ref": "EPH.4.29",
+   "book": "Ephesians",
+   "chapter": 4,
+   "verses": "29",
+   "text": "Let no unwholesome talk come out of your mouths, but only what is helpful for building up the one in need and bringing grace to those who listen."
+  },
+  {
+   "ref": "MAT.19.26",
+   "book": "Matthew",
+   "chapter": 19,
+   "verses": "26",
+   "text": "Jesus looked at them and said, “With man this is impossible, but with God all things are possible.”"
+  },
+  {
+   "ref": "MAT.6.26",
+   "book": "Matthew",
+   "chapter": 6,
+   "verses": "26",
+   "text": "Look at the birds of the air: They do not sow or reap or gather into barns—and yet your heavenly Father feeds them. Are you not much more valuable than they?"
+  },
+  {
+   "ref": "ROM.14.8",
+   "book": "Romans",
+   "chapter": 14,
+   "verses": "8",
+   "text": "If we live, we live to the Lord, and if we die, we die to the Lord. So whether we live or die, we belong to the Lord."
+  },
+  {
+   "ref": "DEU.31.8",
+   "book": "Deuteronomy",
+   "chapter": 31,
+   "verses": "8",
+   "text": "The LORD Himself goes before you; He will be with you. He will never leave you nor forsake you. Do not be afraid or discouraged."
+  },
+  {
+   "ref": "PSA.37.23-24",
+   "book": "Psalms",
+   "chapter": 37,
+   "verses": "23-24",
+   "text": "The steps of a man are ordered by the LORD who takes delight in his journey. Though he falls, he will not be overwhelmed, for the LORD is holding his hand."
+  },
+  {
+   "ref": "JHN.8.31-32",
+   "book": "John",
+   "chapter": 8,
+   "verses": "31-32",
+   "text": "So He said to the Jews who had believed Him, “If you continue in My word, you are truly My disciples. Then you will know the truth, and the truth will set you free.”"
+  },
+  {
+   "ref": "2SA.22.2-3",
+   "book": "2 Samuel",
+   "chapter": 22,
+   "verses": "2-3",
+   "text": "He said: The LORD is my rock, my fortress, and my deliverer. My God is my rock, in whom I take refuge, my shield, and the horn of my salvation. My stronghold, my refuge, and my Savior, You save me from violence."
+  },
+  {
+   "ref": "HEB.4.16",
+   "book": "Hebrews",
+   "chapter": 4,
+   "verses": "16",
+   "text": "Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need."
+  },
+  {
+   "ref": "EXO.33.14",
+   "book": "Exodus",
+   "chapter": 33,
+   "verses": "14",
+   "text": "And the LORD answered, “My Presence will go with you, and I will give you rest.”"
+  },
+  {
+   "ref": "ROM.5.8",
+   "book": "Romans",
+   "chapter": 5,
+   "verses": "8",
+   "text": "But God proves His love for us in this: While we were still sinners, Christ died for us."
+  },
+  {
+   "ref": "EPH.1.7",
+   "book": "Ephesians",
+   "chapter": 1,
+   "verses": "7",
+   "text": "In Him we have redemption through His blood, the forgiveness of our trespasses, according to the riches of His grace."
+  },
+  {
+   "ref": "JHN.4.24",
+   "book": "John",
+   "chapter": 4,
+   "verses": "24",
+   "text": "God is Spirit, and His worshipers must worship Him in spirit and in truth."
+  },
+  {
+   "ref": "PSA.32.8",
+   "book": "Psalms",
+   "chapter": 32,
+   "verses": "8",
+   "text": "I will instruct you and teach you the way you should go; I will give you counsel and watch over you."
+  },
+  {
+   "ref": "GAL.6.2",
+   "book": "Galatians",
+   "chapter": 6,
+   "verses": "2",
+   "text": "Carry one another’s burdens, and in this way you will fulfill the law of Christ."
+  },
+  {
+   "ref": "TIT.3.4-5",
+   "book": "Titus",
+   "chapter": 3,
+   "verses": "4-5",
+   "text": "But when the kindness of God our Savior and His love for mankind appeared, He saved us, not by the righteous deeds we had done, but according to His mercy, through the washing of new birth and renewal by the Holy Spirit."
+  },
+  {
+   "ref": "PSA.62.8",
+   "book": "Psalms",
+   "chapter": 62,
+   "verses": "8",
+   "text": "Trust in Him at all times, O people; pour out your hearts before Him. God is our refuge. Selah."
+  },
+  {
+   "ref": "ROM.12.15",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "15",
+   "text": "Rejoice with those who rejoice; weep with those who weep."
+  },
+  {
+   "ref": "2CO.5.17",
+   "book": "2 Corinthians",
+   "chapter": 5,
+   "verses": "17",
+   "text": "Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!"
+  },
+  {
+   "ref": "1PE.4.10",
+   "book": "1 Peter",
+   "chapter": 4,
+   "verses": "10",
+   "text": "As good stewards of the manifold grace of God, each of you should use whatever gift he has received to serve one another."
+  },
+  {
+   "ref": "ISA.64.8",
+   "book": "Isaiah",
+   "chapter": 64,
+   "verses": "8",
+   "text": "But now, O LORD, You are our Father; we are the clay, and You are the potter; we are all the work of Your hand."
+  },
+  {
+   "ref": "1CO.1.18",
+   "book": "1 Corinthians",
+   "chapter": 1,
+   "verses": "18",
+   "text": "For the message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God."
+  },
+  {
+   "ref": "PRO.19.21",
+   "book": "Proverbs",
+   "chapter": 19,
+   "verses": "21",
+   "text": "Many plans are in a man’s heart, but the purpose of the LORD will prevail."
+  },
+  {
+   "ref": "LUK.1.46-47",
+   "book": "Luke",
+   "chapter": 1,
+   "verses": "46-47",
+   "text": "Then Mary said: My soul magnifies the Lord, and my spirit rejoices in God my Savior!"
+  },
+  {
+   "ref": "MAT.6.6",
+   "book": "Matthew",
+   "chapter": 6,
+   "verses": "6",
+   "text": "But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you."
+  },
+  {
+   "ref": "JOB.19.25",
+   "book": "Job",
+   "chapter": 19,
+   "verses": "25",
+   "text": "But I know that my Redeemer lives, and in the end He will stand upon the earth."
+  },
+  {
+   "ref": "PSA.37.4",
+   "book": "Psalms",
+   "chapter": 37,
+   "verses": "4",
+   "text": "Delight yourself in the LORD, and He will give you the desires of your heart."
+  },
+  {
+   "ref": "JER.32.27",
+   "book": "Jeremiah",
+   "chapter": 32,
+   "verses": "27",
+   "text": "Behold, I am the LORD, the God of all flesh. Is anything too difficult for Me?"
+  },
+  {
+   "ref": "JHN.1.1",
+   "book": "John",
+   "chapter": 1,
+   "verses": "1",
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+  },
+  {
+   "ref": "JHN.4.14",
+   "book": "John",
+   "chapter": 4,
+   "verses": "14",
+   "text": "But whoever drinks the water I give him will never thirst. Indeed, the water I give him will become in him a fount of water springing up to eternal life."
+  },
+  {
+   "ref": "ISA.55.8-9",
+   "book": "Isaiah",
+   "chapter": 55,
+   "verses": "8-9",
+   "text": "For My thoughts are not your thoughts, neither are your ways My ways,” declares the LORD. “For as the heavens are higher than the earth, so My ways are higher than your ways and My thoughts than your thoughts."
+  },
+  {
+   "ref": "ROM.10.17",
+   "book": "Romans",
+   "chapter": 10,
+   "verses": "17",
+   "text": "Consequently, faith comes by hearing, and hearing by the word of Christ."
+  },
+  {
+   "ref": "ACT.1.8",
+   "book": "Acts",
+   "chapter": 1,
+   "verses": "8",
+   "text": "But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth."
+  },
+  {
+   "ref": "1TH.5.23-24",
+   "book": "1 Thessalonians",
+   "chapter": 5,
+   "verses": "23-24",
+   "text": "Now may the God of peace Himself sanctify you completely, and may your entire spirit, soul, and body be kept blameless at the coming of our Lord Jesus Christ. The One who calls you is faithful, and He will do it."
+  },
+  {
+   "ref": "PSA.42.11",
+   "book": "Psalms",
+   "chapter": 42,
+   "verses": "11",
+   "text": "Why are you downcast, O my soul? Why the unease within me? Put your hope in God, for I will yet praise Him, my Savior and my God."
+  },
+  {
+   "ref": "EXO.14.14",
+   "book": "Exodus",
+   "chapter": 14,
+   "verses": "14",
+   "text": "The LORD will fight for you; you need only to be still."
+  },
+  {
+   "ref": "ROM.8.26",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "26",
+   "text": "In the same way, the Spirit helps us in our weakness. For we do not know how we ought to pray, but the Spirit Himself intercedes for us with groans too deep for words."
+  },
+  {
+   "ref": "PSA.145.18",
+   "book": "Psalms",
+   "chapter": 145,
+   "verses": "18",
+   "text": "The LORD is near to all who call on Him, to all who call out to Him in truth."
+  },
+  {
+   "ref": "REV.1.8",
+   "book": "Revelation",
+   "chapter": 1,
+   "verses": "8",
+   "text": "“I am the Alpha and the Omega,” says the Lord God, who is and was and is to come—the Almighty."
+  },
+  {
+   "ref": "1JN.4.18",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "18",
+   "text": "There is no fear in love, but perfect love drives out fear, because fear involves punishment. The one who fears has not been perfected in love."
+  },
+  {
+   "ref": "2TI.2.15",
+   "book": "2 Timothy",
+   "chapter": 2,
+   "verses": "15",
+   "text": "Make every effort to present yourself approved to God, an unashamed workman who accurately handles the word of truth."
+  },
+  {
+   "ref": "JHN.6.37",
+   "book": "John",
+   "chapter": 6,
+   "verses": "37",
+   "text": "Everyone the Father gives Me will come to Me, and the one who comes to Me I will never drive away."
+  },
+  {
+   "ref": "PRO.18.24",
+   "book": "Proverbs",
+   "chapter": 18,
+   "verses": "24",
+   "text": "A man of many companions may come to ruin, but there is a friend who stays closer than a brother."
+  },
+  {
+   "ref": "EXO.15.2",
+   "book": "Exodus",
+   "chapter": 15,
+   "verses": "2",
+   "text": "The LORD is my strength and my song, and He has become my salvation. He is my God, and I will praise Him, my father’s God, and I will exalt Him."
+  },
+  {
+   "ref": "JHN.15.7",
+   "book": "John",
+   "chapter": 15,
+   "verses": "7",
+   "text": "If you remain in Me and My words remain in you, ask whatever you wish, and it will be done for you."
+  },
+  {
+   "ref": "1TH.5.11",
+   "book": "1 Thessalonians",
+   "chapter": 5,
+   "verses": "11",
+   "text": "Therefore encourage and build one another up, just as you are already doing."
+  },
+  {
+   "ref": "1PE.4.8",
+   "book": "1 Peter",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Above all, love one another deeply, because love covers over a multitude of sins."
+  },
+  {
+   "ref": "PSA.46.1",
+   "book": "Psalms",
+   "chapter": 46,
+   "verses": "1",
+   "text": "God is our refuge and strength, an ever-present help in times of trouble."
+  },
+  {
+   "ref": "MAT.22.37-39",
+   "book": "Matthew",
+   "chapter": 22,
+   "verses": "37-39",
+   "text": "Jesus declared, ‘Love the Lord your God with all your heart and with all your soul and with all your mind.’ This is the first and greatest commandment. And the second is like it: ‘Love your neighbor as yourself.’"
+  },
+  {
+   "ref": "PSA.19.14",
+   "book": "Psalms",
+   "chapter": 19,
+   "verses": "14",
+   "text": "May the words of my mouth and the meditation of my heart be pleasing in Your sight, O LORD, my Rock and my Redeemer."
+  },
+  {
+   "ref": "ACT.20.35",
+   "book": "Acts",
+   "chapter": 20,
+   "verses": "35",
+   "text": "In everything, I showed you that by this kind of hard work we must help the weak, remembering the words of the Lord Jesus Himself: ‘It is more blessed to give than to receive.’"
+  },
+  {
+   "ref": "JER.29.12-13",
+   "book": "Jeremiah",
+   "chapter": 29,
+   "verses": "12-13",
+   "text": "Then you will call upon Me and come and pray to Me, and I will listen to you. You will seek Me and find Me when you search for Me with all your heart."
+  },
+  {
+   "ref": "2CO.9.8",
+   "book": "2 Corinthians",
+   "chapter": 9,
+   "verses": "8",
+   "text": "And God is able to make all grace abound to you, so that in all things, at all times, having all that you need, you will abound in every good work."
+  },
+  {
+   "ref": "PSA.91.4",
+   "book": "Psalms",
+   "chapter": 91,
+   "verses": "4",
+   "text": "He will cover you with His feathers; under His wings you will find refuge; His faithfulness is a shield and rampart."
+  },
+  {
+   "ref": "ROM.13.8",
+   "book": "Romans",
+   "chapter": 13,
+   "verses": "8",
+   "text": "Be indebted to no one, except to one another in love. For he who loves his neighbor has fulfilled the law."
+  },
+  {
+   "ref": "ISA.43.2",
+   "book": "Isaiah",
+   "chapter": 43,
+   "verses": "2",
+   "text": "When you pass through the waters, I will be with you; and when you go through the rivers, they will not overwhelm you. When you walk through the fire, you will not be scorched; the flames will not set you ablaze."
+  },
+  {
+   "ref": "1CO.2.9",
+   "book": "1 Corinthians",
+   "chapter": 2,
+   "verses": "9",
+   "text": "Rather, as it is written: “No eye has seen, no ear has heard, no heart has imagined, what God has prepared for those who love Him.”"
+  },
+  {
+   "ref": "COL.3.12",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "12",
+   "text": "Therefore, as the elect of God, holy and beloved, clothe yourselves with hearts of compassion, kindness, humility, gentleness, and patience."
+  },
+  {
+   "ref": "PSA.145.8-9",
+   "book": "Psalms",
+   "chapter": 145,
+   "verses": "8-9",
+   "text": "The LORD is gracious and compassionate, slow to anger and abounding in loving devotion. The LORD is good to all; His compassion rests on all He has made."
+  },
+  {
+   "ref": "PSA.112.7",
+   "book": "Psalms",
+   "chapter": 112,
+   "verses": "7",
+   "text": "He does not fear bad news; his heart is steadfast, trusting in the LORD."
+  },
+  {
+   "ref": "PSA.63.3",
+   "book": "Psalms",
+   "chapter": 63,
+   "verses": "3",
+   "text": "Because Your loving devotion is better than life, my lips will glorify You."
+  },
+  {
+   "ref": "1TI.6.12",
+   "book": "1 Timothy",
+   "chapter": 6,
+   "verses": "12",
+   "text": "Fight the good fight of the faith. Take hold of the eternal life to which you were called when you made the good confession before many witnesses."
+  },
+  {
+   "ref": "PHP.2.3-4",
+   "book": "Philippians",
+   "chapter": 2,
+   "verses": "3-4",
+   "text": "Do nothing out of selfish ambition or empty pride, but in humility consider others more important than yourselves. Each of you should look not only to your own interests, but also to the interests of others."
+  },
+  {
+   "ref": "ISA.12.2",
+   "book": "Isaiah",
+   "chapter": 12,
+   "verses": "2",
+   "text": "Surely God is my salvation; I will trust and not be afraid. For the LORD GOD is my strength and my song, and He also has become my salvation."
+  },
+  {
+   "ref": "PHP.3.20",
+   "book": "Philippians",
+   "chapter": 3,
+   "verses": "20",
+   "text": "But our citizenship is in heaven, and we eagerly await a Savior from there, the Lord Jesus Christ."
+  },
+  {
+   "ref": "ISA.46.4",
+   "book": "Isaiah",
+   "chapter": 46,
+   "verses": "4",
+   "text": "Even to your old age, I will be the same, and I will bear you up when you turn gray. I have made you, and I will carry you; I will sustain you and deliver you."
+  },
+  {
+   "ref": "PSA.139.9-10",
+   "book": "Psalms",
+   "chapter": 139,
+   "verses": "9-10",
+   "text": "If I rise on the wings of the dawn, if I settle by the farthest sea, even there Your hand will guide me; Your right hand will hold me fast."
+  },
+  {
+   "ref": "PRO.31.25",
+   "book": "Proverbs",
+   "chapter": 31,
+   "verses": "25",
+   "text": "Strength and honor are her clothing, and she can laugh at the days to come."
+  },
+  {
+   "ref": "ACT.2.38",
+   "book": "Acts",
+   "chapter": 2,
+   "verses": "38",
+   "text": "Peter replied, Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit."
+  },
+  {
+   "ref": "AMO.5.24",
+   "book": "Amos",
+   "chapter": 5,
+   "verses": "24",
+   "text": "But let justice roll on like a river, and righteousness like an ever-flowing stream."
+  },
+  {
+   "ref": "PHP.4.11",
+   "book": "Philippians",
+   "chapter": 4,
+   "verses": "11",
+   "text": "I am not saying this out of need, for I have learned to be content regardless of my circumstances."
+  },
+  {
+   "ref": "ROM.8.1",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "1",
+   "text": "Therefore, there is now no condemnation for those who are in Christ Jesus."
+  },
+  {
+   "ref": "PSA.103.11-12",
+   "book": "Psalms",
+   "chapter": 103,
+   "verses": "11-12",
+   "text": "For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us."
+  },
+  {
+   "ref": "JER.1.5",
+   "book": "Jeremiah",
+   "chapter": 1,
+   "verses": "5",
+   "text": "“Before I formed you in the womb I knew you, and before you were born I set you apart and appointed you as a prophet to the nations.”"
+  },
+  {
+   "ref": "1CO.6.19-20",
+   "book": "1 Corinthians",
+   "chapter": 6,
+   "verses": "19-20",
+   "text": "Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have received from God? You are not your own; you were bought at a price. Therefore glorify God with your body."
+  },
+  {
+   "ref": "NUM.23.19",
+   "book": "Numbers",
+   "chapter": 23,
+   "verses": "19",
+   "text": "God is not a man, that He should lie, or a son of man, that He should change His mind. Does He speak and not act? Does He promise and not fulfill?"
+  },
+  {
+   "ref": "COL.3.15",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "15",
+   "text": "Let the peace of Christ rule in your hearts, for to this you were called as members of one body. And be thankful."
+  },
+  {
+   "ref": "PHP.1.21",
+   "book": "Philippians",
+   "chapter": 1,
+   "verses": "21",
+   "text": "For to me, to live is Christ, and to die is gain."
+  },
+  {
+   "ref": "PSA.107.1",
+   "book": "Psalms",
+   "chapter": 107,
+   "verses": "1",
+   "text": "Give thanks to the LORD, for He is good; His loving devotion endures forever."
+  },
+  {
+   "ref": "MIC.7.18-19",
+   "book": "Micah",
+   "chapter": 7,
+   "verses": "18-19",
+   "text": "Who is a God like You, who pardons iniquity and passes over the transgression of the remnant of His inheritance— who does not retain His anger forever, because He delights in loving devotion? He will again have compassion on us; He will vanquish our iniquities. You will cast out all our sins into the depths of the sea."
+  },
+  {
+   "ref": "PSA.23.1-3",
+   "book": "Psalms",
+   "chapter": 23,
+   "verses": "1-3",
+   "text": "The LORD is my shepherd; I shall not want. He makes me lie down in green pastures; He leads me beside quiet waters. He restores my soul; He guides me in the paths of righteousness for the sake of His name."
+  },
+  {
+   "ref": "2PE.3.9",
+   "book": "2 Peter",
+   "chapter": 3,
+   "verses": "9",
+   "text": "The Lord is not slow in keeping His promise as some understand slowness, but is patient with you, not wanting anyone to perish but everyone to come to repentance."
+  },
+  {
+   "ref": "PRO.1.7",
+   "book": "Proverbs",
+   "chapter": 1,
+   "verses": "7",
+   "text": "The fear of the LORD is the beginning of knowledge, but fools despise wisdom and discipline."
+  },
+  {
+   "ref": "MAT.5.6",
+   "book": "Matthew",
+   "chapter": 5,
+   "verses": "6",
+   "text": "Blessed are those who hunger and thirst for righteousness, for they will be filled."
+  },
+  {
+   "ref": "PSA.18.30",
+   "book": "Psalms",
+   "chapter": 18,
+   "verses": "30",
+   "text": "As for God, His way is perfect; the word of the LORD is flawless. He is a shield to all who take refuge in Him."
+  },
+  {
+   "ref": "1TH.5.16-18",
+   "book": "1 Thessalonians",
+   "chapter": 5,
+   "verses": "16-18",
+   "text": "Rejoice at all times. Pray without ceasing. Give thanks in every circumstance, for this is God’s will for you in Christ Jesus."
+  },
+  {
+   "ref": "1JN.4.11",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "11",
+   "text": "Beloved, if God so loved us, we also ought to love one another."
+  },
+  {
+   "ref": "ISA.40.31",
+   "book": "Isaiah",
+   "chapter": 40,
+   "verses": "31",
+   "text": "But those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint."
+  },
+  {
+   "ref": "MAL.3.10",
+   "book": "Malachi",
+   "chapter": 3,
+   "verses": "10",
+   "text": "Bring the full tithe into the storehouse, so that there may be food in My house. Test Me in this,” says the LORD of Hosts. “See if I will not open the windows of heaven and pour out for you blessing without measure."
+  },
+  {
+   "ref": "MAT.10.29-31",
+   "book": "Matthew",
+   "chapter": 10,
+   "verses": "29-31",
+   "text": "Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father. And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows."
+  },
+  {
+   "ref": "PSA.94.19",
+   "book": "Psalms",
+   "chapter": 94,
+   "verses": "19",
+   "text": "When anxiety overwhelms me, Your consolation delights my soul."
+  },
+  {
+   "ref": "1JN.4.10",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "10",
+   "text": "And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins."
+  },
+  {
+   "ref": "PRO.4.23",
+   "book": "Proverbs",
+   "chapter": 4,
+   "verses": "23",
+   "text": "Guard your heart with all diligence, for from it flow springs of life."
+  },
+  {
+   "ref": "JHN.16.24",
+   "book": "John",
+   "chapter": 16,
+   "verses": "24",
+   "text": "Until now you have not asked for anything in My name. Ask and you will receive, so that your joy may be complete."
+  },
+  {
+   "ref": "GAL.6.9",
+   "book": "Galatians",
+   "chapter": 6,
+   "verses": "9",
+   "text": "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up."
+  },
+  {
+   "ref": "PSA.73.26",
+   "book": "Psalms",
+   "chapter": 73,
+   "verses": "26",
+   "text": "My flesh and my heart may fail, but God is the strength of my heart and my portion forever."
+  },
+  {
+   "ref": "PRO.17.22",
+   "book": "Proverbs",
+   "chapter": 17,
+   "verses": "22",
+   "text": "A joyful heart is good medicine, but a broken spirit dries up the bones."
+  },
+  {
+   "ref": "JHN.3.16",
+   "book": "John",
+   "chapter": 3,
+   "verses": "16",
+   "text": "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life."
+  },
+  {
+   "ref": "DEU.31.6",
+   "book": "Deuteronomy",
+   "chapter": 31,
+   "verses": "6",
+   "text": "Be strong and courageous; do not be afraid or terrified of them, for it is the LORD your God who goes with you; He will never leave you nor forsake you."
+  },
+  {
+   "ref": "JHN.10.27-28",
+   "book": "John",
+   "chapter": 10,
+   "verses": "27-28",
+   "text": "My sheep listen to My voice; I know them, and they follow Me. I give them eternal life, and they will never perish. No one can snatch them out of My hand."
+  },
+  {
+   "ref": "ROM.14.17",
+   "book": "Romans",
+   "chapter": 14,
+   "verses": "17",
+   "text": "For the kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit."
+  },
+  {
+   "ref": "MAT.6.33",
+   "book": "Matthew",
+   "chapter": 6,
+   "verses": "33",
+   "text": "But seek first the kingdom of God and His righteousness, and all these things will be added unto you."
+  },
+  {
+   "ref": "JER.29.11",
+   "book": "Jeremiah",
+   "chapter": 29,
+   "verses": "11",
+   "text": "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, to give you a future and a hope."
+  },
+  {
+   "ref": "ACT.16.31",
+   "book": "Acts",
+   "chapter": 16,
+   "verses": "31",
+   "text": "They replied, “Believe in the Lord Jesus and you will be saved, you and your household.”"
+  },
+  {
+   "ref": "2TI.3.16-17",
+   "book": "2 Timothy",
+   "chapter": 3,
+   "verses": "16-17",
+   "text": "All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work."
+  },
+  {
+   "ref": "JAS.4.10",
+   "book": "James",
+   "chapter": 4,
+   "verses": "10",
+   "text": "Humble yourselves before the Lord, and He will exalt you."
+  },
+  {
+   "ref": "MRK.11.24",
+   "book": "Mark",
+   "chapter": 11,
+   "verses": "24",
+   "text": "Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours."
+  },
+  {
+   "ref": "EPH.5.19-20",
+   "book": "Ephesians",
+   "chapter": 5,
+   "verses": "19-20",
+   "text": "Speak to one another with psalms, hymns, and spiritual songs. Sing and make music in your hearts to the Lord, always giving thanks to God the Father for everything in the name of our Lord Jesus Christ."
+  },
+  {
+   "ref": "GEN.50.20",
+   "book": "Genesis",
+   "chapter": 50,
+   "verses": "20",
+   "text": "As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people."
+  },
+  {
+   "ref": "PRO.14.26",
+   "book": "Proverbs",
+   "chapter": 14,
+   "verses": "26",
+   "text": "He who fears the LORD is secure in confidence, and his children shall have a place of refuge."
+  },
+  {
+   "ref": "MAT.4.4",
+   "book": "Matthew",
+   "chapter": 4,
+   "verses": "4",
+   "text": "But Jesus answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’”"
+  },
+  {
+   "ref": "1JN.4.4",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "4",
+   "text": "You, little children, are from God and have overcome them, because greater is He who is in you than he who is in the world."
+  },
+  {
+   "ref": "1CO.15.58",
+   "book": "1 Corinthians",
+   "chapter": 15,
+   "verses": "58",
+   "text": "Therefore, my beloved brothers, be steadfast and immovable. Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain."
+  },
+  {
+   "ref": "JHN.15.16",
+   "book": "John",
+   "chapter": 15,
+   "verses": "16",
+   "text": "You did not choose Me, but I chose you. And I appointed you to go and bear fruit—fruit that will remain—so that whatever you ask the Father in My name, He will give you."
+  },
+  {
+   "ref": "PRO.28.13",
+   "book": "Proverbs",
+   "chapter": 28,
+   "verses": "13",
+   "text": "He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy."
+  },
+  {
+   "ref": "1CO.16.13-14",
+   "book": "1 Corinthians",
+   "chapter": 16,
+   "verses": "13-14",
+   "text": "Be on the alert. Stand firm in the faith. Be men of courage. Be strong. Do everything in love."
+  },
+  {
+   "ref": "COL.3.17",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "17",
+   "text": "And whatever you do, in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father through Him."
+  },
+  {
+   "ref": "PSA.46.10",
+   "book": "Psalms",
+   "chapter": 46,
+   "verses": "10",
+   "text": "“Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.”"
+  },
+  {
+   "ref": "HEB.10.23",
+   "book": "Hebrews",
+   "chapter": 10,
+   "verses": "23",
+   "text": "Let us hold resolutely to the hope we profess, for He who promised is faithful."
+  },
+  {
+   "ref": "JOS.1.8",
+   "book": "Joshua",
+   "chapter": 1,
+   "verses": "8",
+   "text": "This Book of the Law must not depart from your mouth; meditate on it day and night, so that you may be careful to do everything written in it. For then you will prosper and succeed in all you do."
+  },
+  {
+   "ref": "ROM.8.6",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "6",
+   "text": "The mind of the flesh is death, but the mind of the Spirit is life and peace."
+  },
+  {
+   "ref": "PSA.138.3",
+   "book": "Psalms",
+   "chapter": 138,
+   "verses": "3",
+   "text": "On the day I called, You answered me; You emboldened me and strengthened my soul."
+  },
+  {
+   "ref": "REV.21.4",
+   "book": "Revelation",
+   "chapter": 21,
+   "verses": "4",
+   "text": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away."
+  },
+  {
+   "ref": "HEB.13.5",
+   "book": "Hebrews",
+   "chapter": 13,
+   "verses": "5",
+   "text": "Keep your lives free from the love of money and be content with what you have, for God has said: “Never will I leave you, never will I forsake you.”"
+  },
+  {
+   "ref": "1JN.1.5",
+   "book": "1 John",
+   "chapter": 1,
+   "verses": "5",
+   "text": "And this is the message we have heard from Him and announce to you: God is light, and in Him there is no darkness at all."
+  },
+  {
+   "ref": "ISA.41.13",
+   "book": "Isaiah",
+   "chapter": 41,
+   "verses": "13",
+   "text": "For I am the LORD your God, who takes hold of your right hand and tells you: Do not fear, I will help you."
+  },
+  {
+   "ref": "PSA.90.2",
+   "book": "Psalms",
+   "chapter": 90,
+   "verses": "2",
+   "text": "Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God."
+  },
+  {
+   "ref": "HAB.3.17-18",
+   "book": "Habakkuk",
+   "chapter": 3,
+   "verses": "17-18",
+   "text": "Though the fig tree does not bud and no fruit is on the vines, though the olive crop fails and the fields produce no food, though the sheep are cut off from the fold and no cattle are in the stalls, yet I will exult in the LORD; I will rejoice in the God of my salvation!"
+  },
+  {
+   "ref": "LUK.2.10-11",
+   "book": "Luke",
+   "chapter": 2,
+   "verses": "10-11",
+   "text": "But the angel said to them, Do not be afraid! For behold, I bring you good news of great joy that will be for all the people: Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+  },
+  {
+   "ref": "PSA.86.15",
+   "book": "Psalms",
+   "chapter": 86,
+   "verses": "15",
+   "text": "But You, O Lord, are a compassionate and gracious God, slow to anger, abounding in loving devotion and faithfulness."
+  },
+  {
+   "ref": "REV.3.20",
+   "book": "Revelation",
+   "chapter": 3,
+   "verses": "20",
+   "text": "Behold, I stand at the door and knock. If anyone hears My voice and opens the door, I will come in and dine with him, and he with Me."
+  },
+  {
+   "ref": "2CH.15.7",
+   "book": "2 Chronicles",
+   "chapter": 15,
+   "verses": "7",
+   "text": "But as for you, be strong; do not be discouraged, for your work will be rewarded."
+  },
+  {
+   "ref": "COL.1.16-17",
+   "book": "Colossians",
+   "chapter": 1,
+   "verses": "16-17",
+   "text": "For in Him all things were created, things in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities. All things were created through Him and for Him. He is before all things, and in Him all things hold together."
+  },
+  {
+   "ref": "GEN.1.27",
+   "book": "Genesis",
+   "chapter": 1,
+   "verses": "27",
+   "text": "So God created man in His own image; in the image of God He created him; male and female He created them."
+  },
+  {
+   "ref": "PHP.4.4",
+   "book": "Philippians",
+   "chapter": 4,
+   "verses": "4",
+   "text": "Rejoice in the Lord always. I will say it again: Rejoice!"
+  },
+  {
+   "ref": "MAT.5.14",
+   "book": "Matthew",
+   "chapter": 5,
+   "verses": "14",
+   "text": "You are the light of the world. A city on a hill cannot be hidden."
+  },
+  {
+   "ref": "PSA.18.2",
+   "book": "Psalms",
+   "chapter": 18,
+   "verses": "2",
+   "text": "The LORD is my rock, my fortress, and my deliverer. My God is my rock, in whom I take refuge, my shield, and the horn of my salvation, my stronghold."
+  },
+  {
+   "ref": "PSA.62.1-2",
+   "book": "Psalms",
+   "chapter": 62,
+   "verses": "1-2",
+   "text": "In God alone my soul finds rest; my salvation comes from Him. He alone is my rock and my salvation. He is my fortress; I will never be shaken."
+  },
+  {
+   "ref": "JHN.20.31",
+   "book": "John",
+   "chapter": 20,
+   "verses": "31",
+   "text": "But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+  },
+  {
+   "ref": "1JN.4.16",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "16",
+   "text": "And we have come to know and believe the love that God has for us. God is love; whoever abides in love abides in God, and God in him."
+  },
+  {
+   "ref": "PSA.86.5",
+   "book": "Psalms",
+   "chapter": 86,
+   "verses": "5",
+   "text": "For You, O Lord, are kind and forgiving, rich in loving devotion to all who call on You."
+  },
+  {
+   "ref": "1CO.13.4-5",
+   "book": "1 Corinthians",
+   "chapter": 13,
+   "verses": "4-5",
+   "text": "Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs."
+  },
+  {
+   "ref": "HEB.13.8",
+   "book": "Hebrews",
+   "chapter": 13,
+   "verses": "8",
+   "text": "Jesus Christ is the same yesterday and today and forever."
+  },
+  {
+   "ref": "ROM.8.31",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "31",
+   "text": "What then shall we say in response to these things? If God is for us, who can be against us?"
+  },
+  {
+   "ref": "JHN.1.12",
+   "book": "John",
+   "chapter": 1,
+   "verses": "12",
+   "text": "But to all who did receive Him, to those who believed in His name, He gave the right to become children of God."
+  },
+  {
+   "ref": "DEU.33.27",
+   "book": "Deuteronomy",
+   "chapter": 33,
+   "verses": "27",
+   "text": "The eternal God is your dwelling place, and underneath are the everlasting arms. He drives out the enemy before you, giving the command, ‘Destroy him!’"
+  },
+  {
+   "ref": "1TI.4.12",
+   "book": "1 Timothy",
+   "chapter": 4,
+   "verses": "12",
+   "text": "Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity."
+  },
+  {
+   "ref": "MAT.5.44",
+   "book": "Matthew",
+   "chapter": 5,
+   "verses": "44",
+   "text": "But I tell you, love your enemies and pray for those who persecute you."
+  },
+  {
+   "ref": "2TH.3.3",
+   "book": "2 Thessalonians",
+   "chapter": 3,
+   "verses": "3",
+   "text": "But the Lord is faithful, and He will strengthen you and guard you from the evil one."
+  },
+  {
+   "ref": "PRO.24.16",
+   "book": "Proverbs",
+   "chapter": 24,
+   "verses": "16",
+   "text": "For though a righteous man may fall seven times, he still gets up; but the wicked stumble in bad times."
+  },
+  {
+   "ref": "JAS.4.8",
+   "book": "James",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded."
+  },
+  {
+   "ref": "EPH.2.8-9",
+   "book": "Ephesians",
+   "chapter": 2,
+   "verses": "8-9",
+   "text": "For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast."
+  },
+  {
+   "ref": "ROM.8.18",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "18",
+   "text": "I consider that our present sufferings are not comparable to the glory that will be revealed in us."
+  },
+  {
+   "ref": "ECC.3.1",
+   "book": "Ecclesiastes",
+   "chapter": 3,
+   "verses": "1",
+   "text": "To everything there is a season, and a time for every purpose under heaven."
+  },
+  {
+   "ref": "2TH.3.5",
+   "book": "2 Thessalonians",
+   "chapter": 3,
+   "verses": "5",
+   "text": "May the Lord direct your hearts into God’s love and Christ’s perseverance."
+  },
+  {
+   "ref": "ROM.8.28",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "28",
+   "text": "And we know that God works all things together for the good of those who love Him, who are called according to His purpose."
+  },
+  {
+   "ref": "LUK.6.38",
+   "book": "Luke",
+   "chapter": 6,
+   "verses": "38",
+   "text": "Give, and it will be given to you. A good measure, pressed down, shaken together, and running over will be poured into your lap. For with the measure you use, it will be measured back to you."
+  },
+  {
+   "ref": "PSA.116.1-2",
+   "book": "Psalms",
+   "chapter": 116,
+   "verses": "1-2",
+   "text": "I love the LORD, for He has heard my voice— my appeal for mercy. Because He has inclined His ear to me, I will call on Him as long as I live."
+  },
+  {
+   "ref": "PRO.15.1",
+   "book": "Proverbs",
+   "chapter": 15,
+   "verses": "1",
+   "text": "A gentle answer turns away wrath, but a harsh word stirs up anger."
+  },
+  {
+   "ref": "MAT.28.19-20",
+   "book": "Matthew",
+   "chapter": 28,
+   "verses": "19-20",
+   "text": "Therefore go and make disciples of all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age."
+  },
+  {
+   "ref": "ECC.3.11",
+   "book": "Ecclesiastes",
+   "chapter": 3,
+   "verses": "11",
+   "text": "He has made everything beautiful in its time. He has also set eternity in the hearts of men, yet they cannot fathom the work that God has done from beginning to end."
+  },
+  {
+   "ref": "ISA.43.25",
+   "book": "Isaiah",
+   "chapter": 43,
+   "verses": "25",
+   "text": "I, yes I, am He who blots out your transgressions for My own sake and remembers your sins no more."
+  },
+  {
+   "ref": "COL.3.13",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "13",
+   "text": "Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you."
+  },
+  {
+   "ref": "1PE.5.6-7",
+   "book": "1 Peter",
+   "chapter": 5,
+   "verses": "6-7",
+   "text": "Humble yourselves, therefore, under God’s mighty hand, so that in due time He may exalt you. Cast all your anxiety on Him, because He cares for you."
+  },
+  {
+   "ref": "EPH.3.20-21",
+   "book": "Ephesians",
+   "chapter": 3,
+   "verses": "20-21",
+   "text": "Now to Him who is able to do so much more than all we ask or imagine, according to His power that is at work within us, to Him be the glory in the church and in Christ Jesus throughout all generations, forever and ever. Amen."
+  },
+  {
+   "ref": "DAN.12.3",
+   "book": "Daniel",
+   "chapter": 12,
+   "verses": "3",
+   "text": "Then the wise will shine like the brightness of the heavens, and those who lead many to righteousness will shine like the stars forever and ever."
+  },
+  {
+   "ref": "ROM.12.12",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "12",
+   "text": "Be joyful in hope, patient in affliction, persistent in prayer."
+  },
+  {
+   "ref": "JUD.1.24-25",
+   "book": "Jude",
+   "chapter": 1,
+   "verses": "24-25",
+   "text": "Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy— to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord before all time, and now, and for all eternity. Amen."
+  },
+  {
+   "ref": "ROM.10.13",
+   "book": "Romans",
+   "chapter": 10,
+   "verses": "13",
+   "text": "For, “Everyone who calls on the name of the Lord will be saved.”"
+  },
+  {
+   "ref": "PSA.51.10",
+   "book": "Psalms",
+   "chapter": 51,
+   "verses": "10",
+   "text": "Create in me a clean heart, O God, and renew a right spirit within me."
+  },
+  {
+   "ref": "PSA.34.8",
+   "book": "Psalms",
+   "chapter": 34,
+   "verses": "8",
+   "text": "Taste and see that the LORD is good; blessed is the man who takes refuge in Him!"
+  },
+  {
+   "ref": "JAS.4.7",
+   "book": "James",
+   "chapter": 4,
+   "verses": "7",
+   "text": "Submit yourselves, then, to God. Resist the devil, and he will flee from you."
+  },
+  {
+   "ref": "ISA.49.15-16",
+   "book": "Isaiah",
+   "chapter": 49,
+   "verses": "15-16",
+   "text": "Can a woman forget her nursing child, or lack compassion for the son of her womb? Even if she could forget, I will not forget you! Behold, I have inscribed you on the palms of My hands; your walls are ever before Me."
+  },
+  {
+   "ref": "PSA.103.1-2",
+   "book": "Psalms",
+   "chapter": 103,
+   "verses": "1-2",
+   "text": "Bless the LORD, O my soul; all that is within me, bless His holy name. Bless the LORD, O my soul, and do not forget all His kind deeds."
+  },
+  {
+   "ref": "2CO.5.7",
+   "book": "2 Corinthians",
+   "chapter": 5,
+   "verses": "7",
+   "text": "For we walk by faith, not by sight."
+  },
+  {
+   "ref": "JOB.42.2",
+   "book": "Job",
+   "chapter": 42,
+   "verses": "2",
+   "text": "I know that You can do all things and that no plan of Yours can be thwarted."
+  },
+  {
+   "ref": "HEB.4.12",
+   "book": "Hebrews",
+   "chapter": 4,
+   "verses": "12",
+   "text": "For the word of God is living and active. Sharper than any double-edged sword, it pierces even to dividing soul and spirit, joints and marrow. It judges the thoughts and intentions of the heart."
+  },
+  {
+   "ref": "PSA.28.7",
+   "book": "Psalms",
+   "chapter": 28,
+   "verses": "7",
+   "text": "The LORD is my strength and my shield; my heart trusts in Him, and I am helped. Therefore my heart rejoices, and I give thanks to Him with my song."
+  },
+  {
+   "ref": "LUK.2.14",
+   "book": "Luke",
+   "chapter": 2,
+   "verses": "14",
+   "text": "“Glory to God in the highest, and on earth peace to men on whom His favor rests!”"
+  },
+  {
+   "ref": "2CO.4.16-17",
+   "book": "2 Corinthians",
+   "chapter": 4,
+   "verses": "16-17",
+   "text": "Therefore we do not lose heart. Though our outer self is wasting away, yet our inner self is being renewed day by day. For our light and momentary affliction is producing for us an eternal glory that is far beyond comparison."
+  },
+  {
+   "ref": "JHN.14.6",
+   "book": "John",
+   "chapter": 14,
+   "verses": "6",
+   "text": "Jesus answered, I am the way and the truth and the life. No one comes to the Father except through Me."
+  },
+  {
+   "ref": "1SA.16.7",
+   "book": "1 Samuel",
+   "chapter": 16,
+   "verses": "7",
+   "text": "But the LORD said to Samuel, “Do not consider his appearance or height, for I have rejected him; the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+  },
+  {
+   "ref": "PSA.63.1",
+   "book": "Psalms",
+   "chapter": 63,
+   "verses": "1",
+   "text": "O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water."
+  },
+  {
+   "ref": "PSA.133.1",
+   "book": "Psalms",
+   "chapter": 133,
+   "verses": "1",
+   "text": "Behold, how good and pleasant it is when brothers live together in harmony!"
+  },
+  {
+   "ref": "PSA.30.5",
+   "book": "Psalms",
+   "chapter": 30,
+   "verses": "5",
+   "text": "For His anger is fleeting, but His favor lasts a lifetime. Weeping may stay the night, but joy comes in the morning."
+  },
+  {
+   "ref": "1PE.2.24",
+   "book": "1 Peter",
+   "chapter": 2,
+   "verses": "24",
+   "text": "He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”"
+  },
+  {
+   "ref": "PSA.136.1",
+   "book": "Psalms",
+   "chapter": 136,
+   "verses": "1",
+   "text": "Give thanks to the LORD, for He is good. His loving devotion endures forever."
+  },
+  {
+   "ref": "DEU.7.9",
+   "book": "Deuteronomy",
+   "chapter": 7,
+   "verses": "9",
+   "text": "Know therefore that the LORD your God is God, the faithful God who keeps His covenant of loving devotion for a thousand generations of those who love Him and keep His commandments."
+  },
+  {
+   "ref": "JAS.1.5",
+   "book": "James",
+   "chapter": 1,
+   "verses": "5",
+   "text": "Now if any of you lacks wisdom, he should ask God, who gives generously to all without finding fault, and it will be given to him."
+  },
+  {
+   "ref": "JAS.1.17",
+   "book": "James",
+   "chapter": 1,
+   "verses": "17",
+   "text": "Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow."
+  },
+  {
+   "ref": "ECC.12.13",
+   "book": "Ecclesiastes",
+   "chapter": 12,
+   "verses": "13",
+   "text": "When all has been heard, the conclusion of the matter is this: Fear God and keep His commandments, because this is the whole duty of man."
+  },
+  {
+   "ref": "PSA.5.3",
+   "book": "Psalms",
+   "chapter": 5,
+   "verses": "3",
+   "text": "In the morning, O LORD, You hear my voice; at daybreak I lay my plea before You and wait in expectation."
+  },
+  {
+   "ref": "JHN.14.27",
+   "book": "John",
+   "chapter": 14,
+   "verses": "27",
+   "text": "Peace I leave with you; My peace I give to you. I do not give to you as the world gives. Do not let your hearts be troubled; do not be afraid."
+  },
+  {
+   "ref": "ROM.8.32",
+   "book": "Romans",
+   "chapter": 8,
+   "verses": "32",
+   "text": "He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?"
+  },
+  {
+   "ref": "ROM.12.9-10",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "9-10",
+   "text": "Love must be sincere. Detest what is evil; cling to what is good. Be devoted to one another in brotherly love. Outdo yourselves in honoring one another."
+  },
+  {
+   "ref": "JER.32.17",
+   "book": "Jeremiah",
+   "chapter": 32,
+   "verses": "17",
+   "text": "Oh, Lord GOD! You have made the heavens and the earth by Your great power and outstretched arm. Nothing is too difficult for You!"
+  },
+  {
+   "ref": "1PE.3.15",
+   "book": "1 Peter",
+   "chapter": 3,
+   "verses": "15",
+   "text": "But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect."
+  },
+  {
+   "ref": "JOS.1.9",
+   "book": "Joshua",
+   "chapter": 1,
+   "verses": "9",
+   "text": "Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go."
+  },
+  {
+   "ref": "PSA.84.11",
+   "book": "Psalms",
+   "chapter": 84,
+   "verses": "11",
+   "text": "For the LORD God is a sun and a shield; the LORD gives grace and glory; He withholds no good thing from those who walk with integrity."
+  },
+  {
+   "ref": "EPH.2.4-5",
+   "book": "Ephesians",
+   "chapter": 2,
+   "verses": "4-5",
+   "text": "But because of His great love for us, God, who is rich in mercy, made us alive with Christ even when we were dead in our trespasses. It is by grace you have been saved!"
+  },
+  {
+   "ref": "EPH.5.1-2",
+   "book": "Ephesians",
+   "chapter": 5,
+   "verses": "1-2",
+   "text": "Be imitators of God, therefore, as beloved children, and walk in love, just as Christ loved us and gave Himself up for us as a fragrant sacrificial offering to God."
+  },
+  {
+   "ref": "LUK.15.10",
+   "book": "Luke",
+   "chapter": 15,
+   "verses": "10",
+   "text": "In the same way, I tell you, there is joy in the presence of God’s angels over one sinner who repents."
+  },
+  {
+   "ref": "PSA.150.6",
+   "book": "Psalms",
+   "chapter": 150,
+   "verses": "6",
+   "text": "Let everything that has breath praise the LORD! Hallelujah!"
+  },
+  {
+   "ref": "2CO.13.11",
+   "book": "2 Corinthians",
+   "chapter": 13,
+   "verses": "11",
+   "text": "Finally, brothers, rejoice! Aim for perfect harmony, encourage one another, be of one mind, live in peace. And the God of love and peace will be with you."
+  },
+  {
+   "ref": "HEB.11.1",
+   "book": "Hebrews",
+   "chapter": 11,
+   "verses": "1",
+   "text": "Now faith is the assurance of what we hope for and the certainty of what we do not see."
+  },
+  {
+   "ref": "JER.31.3",
+   "book": "Jeremiah",
+   "chapter": 31,
+   "verses": "3",
+   "text": "The LORD appeared to us in the past, saying: I have loved you with an everlasting love; therefore I have drawn you with loving devotion."
+  },
+  {
+   "ref": "PSA.55.22",
+   "book": "Psalms",
+   "chapter": 55,
+   "verses": "22",
+   "text": "Cast your burden upon the LORD and He will sustain you; He will never let the righteous be shaken."
+  },
+  {
+   "ref": "ACT.4.12",
+   "book": "Acts",
+   "chapter": 4,
+   "verses": "12",
+   "text": "Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved."
+  },
+  {
+   "ref": "JHN.10.11",
+   "book": "John",
+   "chapter": 10,
+   "verses": "11",
+   "text": "I am the good shepherd. The good shepherd lays down His life for the sheep."
+  },
+  {
+   "ref": "PSA.23.4",
+   "book": "Psalms",
+   "chapter": 23,
+   "verses": "4",
+   "text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me."
+  },
+  {
+   "ref": "2CO.4.18",
+   "book": "2 Corinthians",
+   "chapter": 4,
+   "verses": "18",
+   "text": "So we fix our eyes not on what is seen, but on what is unseen. For what is seen is temporary, but what is unseen is eternal."
+  },
+  {
+   "ref": "PSA.119.130",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "130",
+   "text": "The unfolding of Your words gives light; it informs the simple."
+  },
+  {
+   "ref": "2CH.7.14",
+   "book": "2 Chronicles",
+   "chapter": 7,
+   "verses": "14",
+   "text": "And if My people who are called by My name humble themselves and pray and seek My face and turn from their wicked ways, then I will hear from heaven, forgive their sin, and heal their land."
+  },
+  {
+   "ref": "JHN.3.30",
+   "book": "John",
+   "chapter": 3,
+   "verses": "30",
+   "text": "He must increase; I must decrease."
+  },
+  {
+   "ref": "HEB.10.24-25",
+   "book": "Hebrews",
+   "chapter": 10,
+   "verses": "24-25",
+   "text": "And let us consider how to spur one another on to love and good deeds. Let us not neglect meeting together, as some have made a habit, but let us encourage one another, and all the more as you see the Day approaching."
+  },
+  {
+   "ref": "PRO.16.24",
+   "book": "Proverbs",
+   "chapter": 16,
+   "verses": "24",
+   "text": "Pleasant words are a honeycomb, sweet to the soul and healing to the bones."
+  },
+  {
+   "ref": "HEB.12.11",
+   "book": "Hebrews",
+   "chapter": 12,
+   "verses": "11",
+   "text": "No discipline seems enjoyable at the time, but painful. Later on, however, it yields a harvest of righteousness and peace to those who have been trained by it."
+  },
+  {
+   "ref": "HEB.13.15-16",
+   "book": "Hebrews",
+   "chapter": 13,
+   "verses": "15-16",
+   "text": "Through Jesus, therefore, let us continually offer to God a sacrifice of praise, the fruit of lips that confess His name. And do not neglect to do good and to share with others, for with such sacrifices God is pleased."
+  },
+  {
+   "ref": "PSA.143.10",
+   "book": "Psalms",
+   "chapter": 143,
+   "verses": "10",
+   "text": "Teach me to do Your will, for You are my God. May Your good Spirit lead me on level ground."
+  },
+  {
+   "ref": "ROM.5.5",
+   "book": "Romans",
+   "chapter": 5,
+   "verses": "5",
+   "text": "And hope does not disappoint us, because God has poured out His love into our hearts through the Holy Spirit, whom He has given us."
+  },
+  {
+   "ref": "JHN.1.5",
+   "book": "John",
+   "chapter": 1,
+   "verses": "5",
+   "text": "The Light shines in the darkness, and the darkness has not overcome it."
+  },
+  {
+   "ref": "PRO.17.17",
+   "book": "Proverbs",
+   "chapter": 17,
+   "verses": "17",
+   "text": "A friend loves at all times, and a brother is born for adversity."
+  },
+  {
+   "ref": "2TH.3.16",
+   "book": "2 Thessalonians",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Now may the Lord of peace Himself give you peace at all times and in every way. The Lord be with all of you."
+  },
+  {
+   "ref": "PRO.3.9-10",
+   "book": "Proverbs",
+   "chapter": 3,
+   "verses": "9-10",
+   "text": "Honor the LORD with your wealth and with the firstfruits of all your harvest; then your barns will be filled with plenty, and your vats will overflow with new wine."
+  },
+  {
+   "ref": "LUK.1.37",
+   "book": "Luke",
+   "chapter": 1,
+   "verses": "37",
+   "text": "For no word from God will ever fail."
+  },
+  {
+   "ref": "JHN.10.10",
+   "book": "John",
+   "chapter": 10,
+   "verses": "10",
+   "text": "The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness."
+  },
+  {
+   "ref": "LUK.6.27-28",
+   "book": "Luke",
+   "chapter": 6,
+   "verses": "27-28",
+   "text": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you, bless those who curse you, pray for those who mistreat you."
+  },
+  {
+   "ref": "COL.3.16",
+   "book": "Colossians",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Let the word of Christ richly dwell within you as you teach and admonish one another with all wisdom, and as you sing psalms, hymns, and spiritual songs with gratitude in your hearts to God."
+  },
+  {
+   "ref": "MAT.24.35",
+   "book": "Matthew",
+   "chapter": 24,
+   "verses": "35",
+   "text": "Heaven and earth will pass away, but My words will never pass away."
+  },
+  {
+   "ref": "GAL.3.28",
+   "book": "Galatians",
+   "chapter": 3,
+   "verses": "28",
+   "text": "There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus."
+  },
+  {
+   "ref": "PSA.126.3",
+   "book": "Psalms",
+   "chapter": 126,
+   "verses": "3",
+   "text": "The LORD has done great things for us; we are filled with joy."
+  },
+  {
+   "ref": "JHN.17.3",
+   "book": "John",
+   "chapter": 17,
+   "verses": "3",
+   "text": "Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent."
+  },
+  {
+   "ref": "PRO.3.11-12",
+   "book": "Proverbs",
+   "chapter": 3,
+   "verses": "11-12",
+   "text": "My son, do not reject the discipline of the LORD, and do not loathe His rebuke; for the LORD disciplines the one He loves, as does a father the son in whom he delights."
+  },
+  {
+   "ref": "EPH.5.8",
+   "book": "Ephesians",
+   "chapter": 5,
+   "verses": "8",
+   "text": "For you were once darkness, but now you are light in the Lord. Walk as children of light."
+  },
+  {
+   "ref": "1CO.3.16",
+   "book": "1 Corinthians",
+   "chapter": 3,
+   "verses": "16",
+   "text": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?"
+  },
+  {
+   "ref": "PSA.119.11",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "11",
+   "text": "I have hidden Your word in my heart that I might not sin against You."
+  },
+  {
+   "ref": "JOS.24.15",
+   "book": "Joshua",
+   "chapter": 24,
+   "verses": "15",
+   "text": "But if it is unpleasing in your sight to serve the LORD, then choose for yourselves this day whom you will serve, whether the gods your fathers served beyond the Euphrates, or the gods of the Amorites in whose land you are living. As for me and my house, we will serve the LORD!"
+  },
+  {
+   "ref": "1TI.4.8",
+   "book": "1 Timothy",
+   "chapter": 4,
+   "verses": "8",
+   "text": "For physical exercise is of limited value, but godliness is valuable in every way, holding promise for the present life and for the one to come."
+  },
+  {
+   "ref": "LUK.18.27",
+   "book": "Luke",
+   "chapter": 18,
+   "verses": "27",
+   "text": "But Jesus said, “What is impossible with man is possible with God.”"
+  },
+  {
+   "ref": "1TI.6.6-7",
+   "book": "1 Timothy",
+   "chapter": 6,
+   "verses": "6-7",
+   "text": "Of course, godliness with contentment is great gain. For we brought nothing into the world, so we cannot carry anything out of it."
+  },
+  {
+   "ref": "PHP.4.13",
+   "book": "Philippians",
+   "chapter": 4,
+   "verses": "13",
+   "text": "I can do all things through Christ who gives me strength."
+  },
+  {
+   "ref": "PSA.91.1-2",
+   "book": "Psalms",
+   "chapter": 91,
+   "verses": "1-2",
+   "text": "He who dwells in the shelter of the Most High will abide in the shadow of the Almighty. I will say to the LORD, “You are my refuge and my fortress, my God, in whom I trust.”"
+  },
+  {
+   "ref": "1CO.13.6-7",
+   "book": "1 Corinthians",
+   "chapter": 13,
+   "verses": "6-7",
+   "text": "Love takes no pleasure in evil, but rejoices in the truth. It bears all things, believes all things, hopes all things, endures all things."
+  },
+  {
+   "ref": "ISA.26.3",
+   "book": "Isaiah",
+   "chapter": 26,
+   "verses": "3",
+   "text": "You will keep in perfect peace the steadfast of mind, because he trusts in You."
+  },
+  {
+   "ref": "JAS.3.17",
+   "book": "James",
+   "chapter": 3,
+   "verses": "17",
+   "text": "But the wisdom from above is first of all pure, then peace-loving, gentle, accommodating, full of mercy and good fruit, impartial, and sincere."
+  },
+  {
+   "ref": "EPH.5.15-16",
+   "book": "Ephesians",
+   "chapter": 5,
+   "verses": "15-16",
+   "text": "Pay careful attention, then, to how you walk, not as unwise but as wise, redeeming the time, because the days are evil."
+  },
+  {
+   "ref": "1CO.15.57",
+   "book": "1 Corinthians",
+   "chapter": 15,
+   "verses": "57",
+   "text": "But thanks be to God, who gives us the victory through our Lord Jesus Christ!"
+  },
+  {
+   "ref": "1SA.2.2",
+   "book": "1 Samuel",
+   "chapter": 2,
+   "verses": "2",
+   "text": "There is no one holy like the LORD. Indeed, there is no one besides You! And there is no Rock like our God."
+  },
+  {
+   "ref": "RUT.1.16",
+   "book": "Ruth",
+   "chapter": 1,
+   "verses": "16",
+   "text": "But Ruth replied: Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God."
+  },
+  {
+   "ref": "PSA.4.8",
+   "book": "Psalms",
+   "chapter": 4,
+   "verses": "8",
+   "text": "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety."
+  },
+  {
+   "ref": "ZEC.4.6",
+   "book": "Zechariah",
+   "chapter": 4,
+   "verses": "6",
+   "text": "So he said to me, This is the word of the LORD to Zerubbabel: Not by might nor by power, but by My Spirit, says the LORD of Hosts."
+  },
+  {
+   "ref": "ROM.3.23-24",
+   "book": "Romans",
+   "chapter": 3,
+   "verses": "23-24",
+   "text": "For all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus."
+  },
+  {
+   "ref": "MAT.17.20",
+   "book": "Matthew",
+   "chapter": 17,
+   "verses": "20",
+   "text": "“Because you have so little faith,” He answered. “For truly I tell you, if you have faith the size of a mustard seed, you can say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”"
+  },
+  {
+   "ref": "MAT.5.16",
+   "book": "Matthew",
+   "chapter": 5,
+   "verses": "16",
+   "text": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven."
+  },
+  {
+   "ref": "PRO.13.20",
+   "book": "Proverbs",
+   "chapter": 13,
+   "verses": "20",
+   "text": "He who walks with the wise will become wise, but the companion of fools will be destroyed."
+  },
+  {
+   "ref": "EPH.1.3",
+   "book": "Ephesians",
+   "chapter": 1,
+   "verses": "3",
+   "text": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly realms."
+  },
+  {
+   "ref": "ISA.30.15",
+   "book": "Isaiah",
+   "chapter": 30,
+   "verses": "15",
+   "text": "For the Lord GOD, the Holy One of Israel, has said: “By repentance and rest you would be saved; your strength would lie in quiet confidence— but you were not willing.”"
+  },
+  {
+   "ref": "1CO.13.13",
+   "book": "1 Corinthians",
+   "chapter": 13,
+   "verses": "13",
+   "text": "And now these three remain: faith, hope, and love; but the greatest of these is love."
+  },
+  {
+   "ref": "GAL.5.22-23",
+   "book": "Galatians",
+   "chapter": 5,
+   "verses": "22-23",
+   "text": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law."
+  },
+  {
+   "ref": "ACT.17.28",
+   "book": "Acts",
+   "chapter": 17,
+   "verses": "28",
+   "text": "‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are His offspring.’"
+  },
+  {
+   "ref": "PHP.3.13-14",
+   "book": "Philippians",
+   "chapter": 3,
+   "verses": "13-14",
+   "text": "Brothers, I do not consider myself yet to have taken hold of it. But one thing I do: Forgetting what is behind and straining toward what is ahead, I press on toward the goal to win the prize of God’s heavenly calling in Christ Jesus."
+  },
+  {
+   "ref": "JOB.23.10",
+   "book": "Job",
+   "chapter": 23,
+   "verses": "10",
+   "text": "Yet He knows the way I have taken; when He has tested me, I will come forth as gold."
+  },
+  {
+   "ref": "JHN.1.14",
+   "book": "John",
+   "chapter": 1,
+   "verses": "14",
+   "text": "The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth."
+  },
+  {
+   "ref": "1PE.5.10",
+   "book": "1 Peter",
+   "chapter": 5,
+   "verses": "10",
+   "text": "And after you have suffered for a little while, the God of all grace, who has called you to His eternal glory in Christ, will Himself restore you, secure you, strengthen you, and establish you."
+  },
+  {
+   "ref": "ROM.12.1",
+   "book": "Romans",
+   "chapter": 12,
+   "verses": "1",
+   "text": "Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship."
+  },
+  {
+   "ref": "2PE.3.18",
+   "book": "2 Peter",
+   "chapter": 3,
+   "verses": "18",
+   "text": "But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To Him be the glory both now and to the day of eternity. Amen."
+  },
+  {
+   "ref": "HEB.11.6",
+   "book": "Hebrews",
+   "chapter": 11,
+   "verses": "6",
+   "text": "And without faith it is impossible to please God, because anyone who approaches Him must believe that He exists and that He rewards those who earnestly seek Him."
+  },
+  {
+   "ref": "LAM.3.25-26",
+   "book": "Lamentations",
+   "chapter": 3,
+   "verses": "25-26",
+   "text": "The LORD is good to those who wait for Him, to the soul who seeks Him. It is good to wait quietly for the salvation of the LORD."
+  },
+  {
+   "ref": "PSA.33.4",
+   "book": "Psalms",
+   "chapter": 33,
+   "verses": "4",
+   "text": "For the word of the LORD is upright, and all His work is trustworthy."
+  },
+  {
+   "ref": "1JN.4.7-8",
+   "book": "1 John",
+   "chapter": 4,
+   "verses": "7-8",
+   "text": "Beloved, let us love one another, because love comes from God. Everyone who loves has been born of God and knows God. Whoever does not love does not know God, because God is love."
+  },
+  {
+   "ref": "PRO.31.30",
+   "book": "Proverbs",
+   "chapter": 31,
+   "verses": "30",
+   "text": "Charm is deceptive and beauty is fleeting, but a woman who fears the LORD is to be praised."
+  },
+  {
+   "ref": "1JN.3.1",
+   "book": "1 John",
+   "chapter": 3,
+   "verses": "1",
+   "text": "Behold what manner of love the Father has given to us, that we should be called children of God. And that is what we are! The reason the world does not know us is that it did not know Him."
+  },
+  {
+   "ref": "PHP.2.13",
+   "book": "Philippians",
+   "chapter": 2,
+   "verses": "13",
+   "text": "For it is God who works in you to will and to act on behalf of His good purpose."
+  },
+  {
+   "ref": "JHN.11.25-26",
+   "book": "John",
+   "chapter": 11,
+   "verses": "25-26",
+   "text": "Jesus said to her, “I am the resurrection and the life. Whoever believes in Me will live, even though he dies. And everyone who lives and believes in Me will never die. Do you believe this?”"
+  },
+  {
+   "ref": "JHN.14.15",
+   "book": "John",
+   "chapter": 14,
+   "verses": "15",
+   "text": "If you love Me, you will keep My commandments."
+  },
+  {
+   "ref": "PSA.61.2",
+   "book": "Psalms",
+   "chapter": 61,
+   "verses": "2",
+   "text": "From the ends of the earth I call out to You whenever my heart is faint. Lead me to the rock that is higher than I."
+  },
+  {
+   "ref": "2SA.22.31",
+   "book": "2 Samuel",
+   "chapter": 22,
+   "verses": "31",
+   "text": "As for God, His way is perfect; the word of the LORD is flawless. He is a shield to all who take refuge in Him."
+  },
+  {
+   "ref": "JHN.6.35",
+   "book": "John",
+   "chapter": 6,
+   "verses": "35",
+   "text": "Jesus answered, I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst."
+  },
+  {
+   "ref": "EPH.4.2-3",
+   "book": "Ephesians",
+   "chapter": 4,
+   "verses": "2-3",
+   "text": "With all humility and gentleness, with patience, bearing with one another in love, and with diligence to preserve the unity of the Spirit through the bond of peace."
+  },
+  {
+   "ref": "LUK.6.31",
+   "book": "Luke",
+   "chapter": 6,
+   "verses": "31",
+   "text": "Do to others as you would have them do to you."
+  },
+  {
+   "ref": "1CH.16.11",
+   "book": "1 Chronicles",
+   "chapter": 16,
+   "verses": "11",
+   "text": "Seek out the LORD and His strength; seek His face always."
+  },
+  {
+   "ref": "MAT.6.14",
+   "book": "Matthew",
+   "chapter": 6,
+   "verses": "14",
+   "text": "For if you forgive men their trespasses, your heavenly Father will also forgive you."
+  },
+  {
+   "ref": "LUK.11.28",
+   "book": "Luke",
+   "chapter": 11,
+   "verses": "28",
+   "text": "But He replied, “Blessed rather are those who hear the word of God and obey it.”"
+  },
+  {
+   "ref": "NEH.8.10",
+   "book": "Nehemiah",
+   "chapter": 8,
+   "verses": "10",
+   "text": "Then Nehemiah told them, “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength.”"
+  },
+  {
+   "ref": "PSA.119.114",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "114",
+   "text": "You are my hiding place and my shield; I put my hope in Your word."
+  },
+  {
+   "ref": "PRO.22.6",
+   "book": "Proverbs",
+   "chapter": 22,
+   "verses": "6",
+   "text": "Train up a child in the way he should go, and when he is old he will not depart from it."
+  },
+  {
+   "ref": "JAS.1.19-20",
+   "book": "James",
+   "chapter": 1,
+   "verses": "19-20",
+   "text": "My beloved brothers, understand this: Everyone should be quick to listen, slow to speak, and slow to anger, for man’s anger does not bring about the righteousness that God desires."
+  },
+  {
+   "ref": "ISA.43.18-19",
+   "book": "Isaiah",
+   "chapter": 43,
+   "verses": "18-19",
+   "text": "Do not call to mind the former things; pay no attention to the things of old. Behold, I am about to do something new; even now it is coming. Do you not see it? Indeed, I will make a way in the wilderness and streams in the desert."
+  },
+  {
+   "ref": "1CO.10.13",
+   "book": "1 Corinthians",
+   "chapter": 10,
+   "verses": "13",
+   "text": "No temptation has seized you except what is common to man. And God is faithful; He will not let you be tempted beyond what you can bear. But when you are tempted, He will also provide an escape, so that you can stand up under it."
+  },
+  {
+   "ref": "PSA.139.23-24",
+   "book": "Psalms",
+   "chapter": 139,
+   "verses": "23-24",
+   "text": "Search me, O God, and know my heart; test me and know my concerns. See if there is any offensive way in me; lead me in the way everlasting."
+  },
+  {
+   "ref": "PSA.51.12",
+   "book": "Psalms",
+   "chapter": 51,
+   "verses": "12",
+   "text": "Restore to me the joy of Your salvation, and sustain me with a willing spirit."
+  },
+  {
+   "ref": "JHN.13.34-35",
+   "book": "John",
+   "chapter": 13,
+   "verses": "34-35",
+   "text": "A new commandment I give you: Love one another. As I have loved you, so you also must love one another. By this everyone will know that you are My disciples, if you love one another."
+  },
+  {
+   "ref": "JER.33.3",
+   "book": "Jeremiah",
+   "chapter": 33,
+   "verses": "3",
+   "text": "Call to Me, and I will answer and show you great and unsearchable things you do not know."
+  },
+  {
+   "ref": "GAL.6.10",
+   "book": "Galatians",
+   "chapter": 6,
+   "verses": "10",
+   "text": "Therefore, as we have opportunity, let us do good to everyone, and especially to the family of faith."
+  },
+  {
+   "ref": "PHP.4.6-7",
+   "book": "Philippians",
+   "chapter": 4,
+   "verses": "6-7",
+   "text": "Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+  },
+  {
+   "ref": "ISA.53.6",
+   "book": "Isaiah",
+   "chapter": 53,
+   "verses": "6",
+   "text": "We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all."
+  },
+  {
+   "ref": "ISA.58.11",
+   "book": "Isaiah",
+   "chapter": 58,
+   "verses": "11",
+   "text": "The LORD will always guide you; He will satisfy you in a sun-scorched land and strengthen your frame. You will be like a well-watered garden, like a spring whose waters never fail."
+  },
+  {
+   "ref": "PRO.3.3-4",
+   "book": "Proverbs",
+   "chapter": 3,
+   "verses": "3-4",
+   "text": "Never let loving devotion or faithfulness leave you; bind them around your neck, write them on the tablet of your heart. Then you will find favor and high regard in the sight of God and man."
+  },
+  {
+   "ref": "1JN.1.9",
+   "book": "1 John",
+   "chapter": 1,
+   "verses": "9",
+   "text": "If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness."
+  },
+  {
+   "ref": "PSA.91.11",
+   "book": "Psalms",
+   "chapter": 91,
+   "verses": "11",
+   "text": "For He will command His angels concerning you to guard you in all your ways."
+  },
+  {
+   "ref": "2CH.20.15",
+   "book": "2 Chronicles",
+   "chapter": 20,
+   "verses": "15",
+   "text": "And he said, Listen, all you people of Judah and Jerusalem! Listen, King Jehoshaphat! This is what the LORD says: ‘Do not be afraid or discouraged because of this vast army, for the battle does not belong to you, but to God."
+  },
+  {
+   "ref": "COL.2.6-7",
+   "book": "Colossians",
+   "chapter": 2,
+   "verses": "6-7",
+   "text": "Therefore, just as you have received Christ Jesus as Lord, continue to walk in Him, rooted and built up in Him, established in the faith as you were taught, and overflowing with thankfulness."
+  },
+  {
+   "ref": "PRO.15.13",
+   "book": "Proverbs",
+   "chapter": 15,
+   "verses": "13",
+   "text": "A joyful heart makes a cheerful countenance, but sorrow of the heart crushes the spirit."
+  },
+  {
+   "ref": "JHN.3.17",
+   "book": "John",
+   "chapter": 3,
+   "verses": "17",
+   "text": "For God did not send His Son into the world to condemn the world, but to save the world through Him."
+  },
+  {
+   "ref": "PSA.138.8",
+   "book": "Psalms",
+   "chapter": 138,
+   "verses": "8",
+   "text": "The LORD will fulfill His purpose for me. O LORD, Your loving devotion endures forever— do not abandon the works of Your hands."
+  },
+  {
+   "ref": "LUK.19.10",
+   "book": "Luke",
+   "chapter": 19,
+   "verses": "10",
+   "text": "For the Son of Man came to seek and to save the lost."
+  },
+  {
+   "ref": "PRO.2.6",
+   "book": "Proverbs",
+   "chapter": 2,
+   "verses": "6",
+   "text": "For the LORD gives wisdom; from His mouth come knowledge and understanding."
+  },
+  {
+   "ref": "MAT.21.22",
+   "book": "Matthew",
+   "chapter": 21,
+   "verses": "22",
+   "text": "If you believe, you will receive whatever you ask for in prayer."
+  },
+  {
+   "ref": "ROM.15.4",
+   "book": "Romans",
+   "chapter": 15,
+   "verses": "4",
+   "text": "For everything that was written in the past was written for our instruction, so that through endurance and the encouragement of the Scriptures, we might have hope."
+  },
+  {
+   "ref": "PRO.27.17",
+   "book": "Proverbs",
+   "chapter": 27,
+   "verses": "17",
+   "text": "As iron sharpens iron, so one man sharpens another."
+  },
+  {
+   "ref": "MIC.7.7",
+   "book": "Micah",
+   "chapter": 7,
+   "verses": "7",
+   "text": "But as for me, I will look to the LORD; I will wait for the God of my salvation. My God will hear me."
+  },
+  {
+   "ref": "PSA.119.50",
+   "book": "Psalms",
+   "chapter": 119,
+   "verses": "50",
+   "text": "This is my comfort in affliction, that Your promise has given me life."
+  },
+  {
+   "ref": "PSA.16.8",
+   "book": "Psalms",
+   "chapter": 16,
+   "verses": "8",
+   "text": "I have set the LORD always before me. Because He is at my right hand, I will not be shaken."
+  },
+  {
+   "ref": "GEN.1.1",
+   "book": "Genesis",
+   "chapter": 1,
+   "verses": "1",
+   "text": "In the beginning God created the heavens and the earth."
+  },
+  {
+   "ref": "PSA.27.14",
+   "book": "Psalms",
+   "chapter": 27,
+   "verses": "14",
+   "text": "Wait patiently for the LORD; be strong and courageous. Wait patiently for the LORD!"
+  },
+  {
+   "ref": "MRK.9.23",
+   "book": "Mark",
+   "chapter": 9,
+   "verses": "23",
+   "text": "“If You can?” echoed Jesus. “All things are possible to him who believes!”"
+  },
+  {
+   "ref": "GAL.6.7",
+   "book": "Galatians",
+   "chapter": 6,
+   "verses": "7",
+   "text": "Do not be deceived: God is not to be mocked. Whatever a man sows, he will reap in return."
+  },
+  {
+   "ref": "MRK.12.30-31",
+   "book": "Mark",
+   "chapter": 12,
+   "verses": "30-31",
+   "text": "Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.’ The second is this: ‘Love your neighbor as yourself.’ No other commandment is greater than these."
+  },
+  {
+   "ref": "ROM.5.3-4",
+   "book": "Romans",
+   "chapter": 5,
+   "verses": "3-4",
+   "text": "Not only that, but we also rejoice in our sufferings, because we know that suffering produces perseverance; perseverance, character; and character, hope."
+  },
+  {
+   "ref": "PHP.4.8",
+   "book": "Philippians",
+   "chapter": 4,
+   "verses": "8",
+   "text": "Finally, brothers, whatever is true, whatever is honorable, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think on these things."
+  },
+  {
+   "ref": "1CH.29.11",
+   "book": "1 Chronicles",
+   "chapter": 29,
+   "verses": "11",
+   "text": "Yours, O LORD, is the greatness and the power and the glory and the splendor and the majesty, for everything in heaven and on earth belongs to You. Yours, O LORD, is the kingdom, and You are exalted as head over all."
+  },
+  {
+   "ref": "EPH.2.10",
+   "book": "Ephesians",
+   "chapter": 2,
+   "verses": "10",
+   "text": "For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in advance as our way of life."
+  },
+  {
+   "ref": "PSA.27.1",
+   "book": "Psalms",
+   "chapter": 27,
+   "verses": "1",
+   "text": "The LORD is my light and my salvation— whom shall I fear? The LORD is the stronghold of my life— whom shall I dread?"
+  },
+  {
+   "ref": "ISA.61.1",
+   "book": "Isaiah",
+   "chapter": 61,
+   "verses": "1",
+   "text": "The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners."
+  },
+  {
+   "ref": "LUK.9.23",
+   "book": "Luke",
+   "chapter": 9,
+   "verses": "23",
+   "text": "Then Jesus said to all of them, If anyone wants to come after Me, he must deny himself and take up his cross daily and follow Me."
+  },
+  {
+   "ref": "GAL.5.13",
+   "book": "Galatians",
+   "chapter": 5,
+   "verses": "13",
+   "text": "For you, brothers, were called to freedom; but do not use your freedom as an opportunity for the flesh. Rather, serve one another in love."
+  },
+  {
+   "ref": "ROM.5.1",
+   "book": "Romans",
+   "chapter": 5,
+   "verses": "1",
+   "text": "Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ."
+  },
+  {
+   "ref": "JAS.1.2-3",
+   "book": "James",
+   "chapter": 1,
+   "verses": "2-3",
+   "text": "Consider it pure joy, my brothers, when you encounter trials of many kinds, because you know that the testing of your faith develops perseverance."
+  },
+  {
+   "ref": "PSA.19.1",
+   "book": "Psalms",
+   "chapter": 19,
+   "verses": "1",
+   "text": "The heavens declare the glory of God; the skies proclaim the work of His hands."
+  },
+  {
+   "ref": "GEN.28.15",
+   "book": "Genesis",
+   "chapter": 28,
+   "verses": "15",
+   "text": "Look, I am with you, and I will watch over you wherever you go, and I will bring you back to this land. For I will not leave you until I have done what I have promised you."
+  },
+  {
+   "ref": "ROM.10.9",
+   "book": "Romans",
+   "chapter": 10,
+   "verses": "9",
+   "text": "That if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved."
+  },
+  {
+   "ref": "JAS.5.16",
+   "book": "James",
+   "chapter": 5,
+   "verses": "16",
+   "text": "Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous man has great power to prevail."
+  },
+  {
+   "ref": "PSA.56.3-4",
+   "book": "Psalms",
+   "chapter": 56,
+   "verses": "3-4",
+   "text": "When I am afraid, I put my trust in You. In God, whose word I praise— in God I trust. I will not be afraid. What can man do to me?"
+  },
+  {
+   "ref": "MAT.19.14",
+   "book": "Matthew",
+   "chapter": 19,
+   "verses": "14",
+   "text": "But Jesus said, “Let the little children come to Me, and do not hinder them! For the kingdom of heaven belongs to such as these.”"
+  },
+  {
+   "ref": "2CO.12.10",
+   "book": "2 Corinthians",
+   "chapter": 12,
+   "verses": "10",
+   "text": "That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong."
+  },
+  {
+   "ref": "PSA.31.24",
+   "book": "Psalms",
+   "chapter": 31,
+   "verses": "24",
+   "text": "Be strong and courageous, all you who hope in the LORD."
+  },
+  {
+   "ref": "PSA.130.5",
+   "book": "Psalms",
+   "chapter": 130,
+   "verses": "5",
+   "text": "I wait for the LORD; my soul does wait, and in His word I put my hope."
+  },
+  {
+   "ref": "PRO.11.25",
+   "book": "Proverbs",
+   "chapter": 11,
+   "verses": "25",
+   "text": "A generous soul will prosper, and he who refreshes others will himself be refreshed."
+  }
+ ]
+}

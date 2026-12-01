@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The ribbon marker of the book, as in src/components/Ribbon.tsx. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+  android:width="14dp"
+  android:height="33dp"
+  android:viewportWidth="26"
+  android:viewportHeight="61">
+  <path
+    android:fillColor="@color/verse_widget_red"
+    android:pathData="M0,0H26V61L13,48L0,61Z" />
+  <path
+    android:fillColor="@color/verse_widget_red_deep"
+    android:pathData="M18.72,0H26V61L18.72,53.72Z" />
+</vector>

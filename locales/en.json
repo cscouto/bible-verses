@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "My Bible Verses"
+  },
+  "android": {
+    "app_name": "My Bible Verses"
+  }
+}

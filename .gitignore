@@ -77,3 +77,11 @@ yarn-error.*
 *.tsbuildinfo
 
 # @end expo-cli
+# Verse fetch cache
+tools/.cache/
+
+# Local builds
+.build/
+
+# Build output of the local native module
+modules/*/android/build/

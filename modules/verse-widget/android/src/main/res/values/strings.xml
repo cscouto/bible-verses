@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="verse_widget_name">Verse of the day</string>
+  <string name="verse_widget_description">The verse of today, in your translation.</string>
+  <!-- The list of widgets shows this text before the widget has a verse. -->
+  <string name="verse_widget_sample_text">The LORD is my shepherd; I shall not want.</string>
+  <string name="verse_widget_sample_reference">Psalm 23:1</string>
+</resources>

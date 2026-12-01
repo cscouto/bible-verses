@@ -1,0 +1,35 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.cscouto'
+version = '1.0.0'
+
+// The verses have one copy in the repository.
+// This task puts them where the widget finds them: `assets/verses`.
+def appRoot = file('../../..')
+def generated = layout.buildDirectory.dir('generated/verseWidget').get().asFile
+
+def copyWidgetFiles = tasks.register('copyVerseWidgetFiles', Sync) {
+  from(new File(appRoot, 'src/data')) {
+    include '*.json'
+    into 'assets/verses'
+  }
+  into generated
+}
+
+android {
+  namespace 'com.cscouto.versewidget'
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+  }
+  sourceSets {
+    main {
+      assets.srcDir(new File(generated, 'assets'))
+    }
+  }
+}
+
+preBuild.dependsOn(copyWidgetFiles)

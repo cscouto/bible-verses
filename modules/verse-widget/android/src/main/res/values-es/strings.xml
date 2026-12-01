@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="verse_widget_name">Versículo del día</string>
+  <string name="verse_widget_description">El versículo de hoy, en tu traducción.</string>
+  <string name="verse_widget_sample_text">Jehová es mi pastor; nada me faltará.</string>
+  <string name="verse_widget_sample_reference">Salmos 23:1</string>
+</resources>

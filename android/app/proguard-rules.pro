@@ -12,3 +12,9 @@
 -keep class com.facebook.react.turbomodule.** { *; }
 
 # Add any project specific keep options here:
+
+# @generated begin expo-build-properties - expo prebuild (DO NOT MODIFY)
+# The ads SDK starts WorkManager, and WorkManager makes its Room database by reflection.
+# Without this rule R8 removes the database class and the app stops when it starts.
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+# @generated end expo-build-properties

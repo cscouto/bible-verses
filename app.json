@@ -2,50 +2,92 @@
   "expo": {
     "name": "My Bible Verses",
     "slug": "mybibleverses",
-    "version": "1.0.4",
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "notification": {
-      "icon": "./assets/notification-icon.png",
-      "color": "#6C63FF"
+    "userInterfaceStyle": "automatic",
+    "scheme": "mybibleverses",
+    "locales": {
+      "en": "./locales/en.json",
+      "pt": "./locales/pt.json",
+      "es": "./locales/es.json"
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.cscouto.mybibleverses"
+      "bundleIdentifier": "com.cscouto.mybibleverses",
+      "buildNumber": "1",
+      "appleTeamId": "7TW6282C6A",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png",
+        "backgroundColor": "#F3ECDD"
       },
-      "manifest": {
-        "supports-screens": {
-          "android:smallScreens": true,
-          "android:normalScreens": true,
-          "android:largeScreens": false,
-          "android:xlargeScreens": false
-        }
-      },
-      "edgeToEdgeEnabled": true,
-      "package": "com.cscouto.mybibleverses"
+      "package": "com.cscouto.mybibleverses",
+      "versionCode": 6,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
     },
     "plugins": [
-      "expo-notifications",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#B2261C"
+        }
+      ],
       [
         "react-native-google-mobile-ads",
         {
           "androidAppId": "ca-app-pub-6187514198107367~1412166279",
-          "iosAppId": "ca-app-pub-6187514198107367~1997138566"
+          "iosAppId": "ca-app-pub-6187514198107367~1997138566",
+          "skAdNetworkItems": [
+            "cstr6suwn9.skadnetwork"
+          ]
         }
       ],
-      "expo-font"
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 8,
+          "backgroundColor": "#F3ECDD",
+          "dark": {
+            "image": "./assets/splash.png",
+            "backgroundColor": "#171411"
+          }
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "en",
+            "pt",
+            "es"
+          ]
+        }
+      ],
+      "expo-font",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      "./modules/verse-widget/app.plugin.js",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "extraProguardRules": "# The ads SDK starts WorkManager, and WorkManager makes its Room database by reflection.\n# Without this rule R8 removes the database class and the app stops when it starts.\n-keep class * extends androidx.room.RoomDatabase { <init>(); }"
+          }
+        }
+      ]
     ]
   }
 }

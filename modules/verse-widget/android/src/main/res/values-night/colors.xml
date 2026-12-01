@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The dark colors of src/theme.ts. -->
+<resources>
+  <color name="verse_widget_paper">#171411</color>
+  <color name="verse_widget_ink">#EBE3D2</color>
+  <color name="verse_widget_red">#E0594C</color>
+  <color name="verse_widget_red_deep">#B2382D</color>
+</resources>

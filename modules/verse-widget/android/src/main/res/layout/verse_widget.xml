@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The page of the app in the size of a widget: the ribbon, the day, the two rules, the verse and its reference. -->
+<!-- A widget can not have a plain View, so each rule is an empty FrameLayout. -->
+<!-- Android does not load a font of the app in a widget, so the text has the serif typeface of the device. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:id="@android:id/background"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="@drawable/verse_widget_page"
+  android:clipToOutline="true">
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="16dp"
+    android:paddingTop="11dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="12dp">
+
+    <TextView
+      android:id="@+id/verse_widget_day"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="24dp"
+      android:ellipsize="end"
+      android:fontFamily="serif"
+      android:letterSpacing="0.14"
+      android:maxLines="1"
+      android:textAllCaps="true"
+      android:textColor="@color/verse_widget_red"
+      android:textSize="11sp" />
+
+    <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="1.5dp"
+      android:layout_marginStart="24dp"
+      android:layout_marginTop="4dp"
+      android:background="@color/verse_widget_ink" />
+
+    <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:layout_marginStart="24dp"
+      android:layout_marginTop="2dp"
+      android:background="@color/verse_widget_ink" />
+
+    <TextView
+      android:id="@+id/verse_widget_text"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="6dp"
+      android:layout_weight="1"
+      android:autoSizeMaxTextSize="19sp"
+      android:autoSizeMinTextSize="11sp"
+      android:autoSizeStepGranularity="1sp"
+      android:autoSizeTextType="uniform"
+      android:ellipsize="end"
+      android:fontFamily="serif"
+      android:gravity="center_vertical|start"
+      android:text="@string/verse_widget_sample_text"
+      android:textColor="@color/verse_widget_ink"
+      android:textSize="15sp" />
+
+    <TextView
+      android:id="@+id/verse_widget_reference"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="2dp"
+      android:ellipsize="end"
+      android:fontFamily="serif"
+      android:gravity="end"
+      android:maxLines="1"
+      android:text="@string/verse_widget_sample_reference"
+      android:textColor="@color/verse_widget_ink"
+      android:textSize="14sp"
+      android:textStyle="italic" />
+  </LinearLayout>
+
+  <ImageView
+    android:layout_width="14dp"
+    android:layout_height="33dp"
+    android:layout_marginStart="16dp"
+    android:importantForAccessibility="no"
+    android:src="@drawable/verse_widget_ribbon" />
+</FrameLayout>
