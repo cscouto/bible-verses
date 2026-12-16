@@ -7,6 +7,18 @@
     "es-419": {
       "from": "es-MX",
       "short_description": "Un versículo de la Biblia cada mañana. La notificación trae el versículo."
+    },
+    "es-ES": {
+      "from": "es-MX",
+      "short_description": "Un versículo de la Biblia cada mañana. La notificación trae el versículo."
+    },
+    "pt-PT": {
+      "from": "pt-PT",
+      "short_description": "A Palavra de Deus todas as manhãs. A notificação traz o versículo."
     }
+  },
+  "pt-PT": {
+    "name": "Versículo do Dia - Bíblia Hoje",
+    "description": "Um versículo. Todas as manhãs.\n\nA app abre como uma Bíblia impressa: uma página, um versículo e uma fita vermelha que marca o dia de hoje. Não há nada para configurar nem para procurar. Abra a app e leia.\n\nO VERSÍCULO DO DIA\n• Um versículo novo todos os dias, de uma lista de 488 passagens escolhidas à mão.\n• Mais de um ano de manhãs antes de um versículo se repetir.\n• A página e a notificação mostram o mesmo versículo.\n• Um widget mostra o versículo do dia no ecrã principal.\n\nUM LEMBRETE QUE TRAZ O VERSÍCULO\n• A notificação mostra o próprio versículo. Pode lê-lo no ecrã de bloqueio.\n• É você que escolhe a hora.\n• Chega também nos dias em que não abre a app.\n\nVIRE A PÁGINA\n• Deslize para virar a página e ler outro versículo.\n• Toque na fita para voltar ao versículo de hoje.\n\nMARQUE E PARTILHE\n• Marque os versículos que quer guardar. Ficam juntos numa lista.\n• Partilhe um versículo como imagem, pronta para uma mensagem ou uma história.\n\nA SUA TRADUÇÃO\n• Português: Bíblia Portuguesa Mundial, Almeida Revista e Corrigida (1911)\n• English: Berean Standard Bible, King James Version (KJV), World English Bible\n• Español: Reina-Valera 1909\n\nFEITA PARA LER\n• Três tamanhos de texto.\n• Papel claro e papel escuro.\n• Todos os versículos estão na app. Funciona sem ligação à internet.\n\nA app é gratuita e mostra anúncios."
   }
 }
