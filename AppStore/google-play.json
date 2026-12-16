@@ -1,0 +1,12 @@
+{
+  "es-MX": {
+    "name": "Versículo del Día - Biblia Hoy",
+    "description": "Un versículo. Cada mañana.\n\nLa app se abre como una Biblia impresa: una página, un versículo y una cinta roja que marca el día de hoy. No hay nada que configurar ni que buscar. Abre la app y lee.\n\nEL VERSÍCULO DEL DÍA\n• Un versículo nuevo cada día, de una lista de 488 pasajes elegidos a mano.\n• Más de un año de mañanas antes de que un versículo se repita.\n• La página y la notificación muestran el mismo versículo.\n• Un widget muestra el versículo del día en la pantalla de inicio.\n\nUN RECORDATORIO QUE TRAE EL VERSÍCULO\n• La notificación muestra el versículo. Puedes leerlo en la pantalla de bloqueo.\n• Tú eliges la hora.\n• Llega también los días en que no abres la app.\n\nPASA LA PÁGINA\n• Desliza para pasar la página y leer otro versículo.\n• Toca la cinta para volver al versículo de hoy.\n\nMARCA Y COMPARTE\n• Marca los versículos que quieres guardar. Están juntos en una lista.\n• Comparte un versículo como imagen, lista para un mensaje o una historia.\n\nTU TRADUCCIÓN\n• Español: Reina-Valera 1909\n• English: Berean Standard Bible, King James Version (KJV), World English Bible\n• Português: Bíblia Portuguesa Mundial, Almeida Revista e Corrigida (1911)\n\nHECHA PARA LEER\n• Tres tamaños de texto.\n• Papel claro y papel oscuro.\n• Todos los versículos están en la app. Funciona sin conexión.\n\nLa app es gratuita y muestra anuncios."
+  },
+  "_play": {
+    "es-419": {
+      "from": "es-MX",
+      "short_description": "Un versículo de la Biblia cada mañana. La notificación trae el versículo."
+    }
+  }
+}
