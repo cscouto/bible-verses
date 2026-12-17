@@ -2,7 +2,7 @@
   "expo": {
     "name": "My Bible Verses",
     "slug": "mybibleverses",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -15,7 +15,7 @@
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.cscouto.mybibleverses",
-      "buildNumber": "1",
+      "buildNumber": "2",
       "appleTeamId": "7TW6282C6A",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
